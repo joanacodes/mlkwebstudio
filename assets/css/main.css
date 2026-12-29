@@ -286,10 +286,6 @@ a.card:hover { background: #fff; }
 .field input, .field textarea, .field select { width: 100%; padding: 14px; border: 1px solid var(--line-strong); border-radius: 2px; background: #fff; font: 400 16px/1.4 var(--font); color: var(--ink); }
 .field input:focus, .field textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent; }
 .form__note { font-size: 13px; color: var(--muted); }
-/* What the visitor sees when the form service does not answer: the message, ready to send by email (main.js). */
-.form__fallback { display: grid; gap: 12px; justify-items: start; padding: 16px; border: 1px solid var(--line-strong); border-radius: 2px; background: #fff; color: var(--ink); font-size: 15px; line-height: 1.45; }
-.form__fallback p { margin: 0; }
-.nl .form__fallback { padding: 0; border: 0; font-size: 14px; }
 
 /* ---------- CTA band ---------- */
 .cta { padding-block: clamp(72px, 10vw, 128px); }
