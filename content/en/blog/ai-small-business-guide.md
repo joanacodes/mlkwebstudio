@@ -5,7 +5,10 @@ description: "AI for small business, from someone who uses it every day: the tas
 slug: "ai-for-small-business"
 translationKey: "ai-small-business-guide"
 date: 2026-10-17T09:43:00+02:00
-lastmod: 2026-10-17T09:43:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Fable 5.2 (9 November 2026) and the Ultra plan added."
 category: "ai-automation"
 article_type: "pillar"
 keywords: ["AI for small business", "AI tools for small business", "how to use AI in a small business", "small business automation", "AI automation for small business"]
@@ -99,7 +102,7 @@ Both main assistants have a free plan that is enough to test a task. You pay whe
 
 These are US prices. Both companies charge in local currency in many countries, with tax added or included depending on where you are, so check the amount in £ at checkout before you subscribe. Current prices are on [Claude's pricing page](https://claude.com/pricing) and [ChatGPT's pricing page](https://chatgpt.com/pricing/).
 
-The model I rate most, Fable 5.1, is Anthropic's most capable. On Pro it is available through usage credits, billed at API rates on top of the subscription; the Max plans, from $100 a month, include it within weekly limits. Claude has no ads, and Anthropic said in February 2026 that it will stay that way. ChatGPT is the better choice if you want images made in the chat: Claude's feature list does not include image generation.
+The model I rate most, Fable 5.1, was Anthropic's most capable when I wrote this; since 9 November 2026 that is Fable 5.2, and Fable 5.1 is now a legacy model. On Pro it is available through usage credits, billed at API rates on top of the subscription; Max ($100 a month) and Ultra ($200 a month) include it, up to half of their weekly limits. Claude has no ads, and Anthropic said in February 2026 that it will stay that way. ChatGPT is the better choice if you want images made in the chat: Claude's feature list does not include image generation.
 
 Before paying for anything, check what you already have:
 

@@ -5,7 +5,10 @@ description: "RGPD application mobile : consentement avant les SDK, étiquettes
 slug: "rgpd-application-mobile"
 translationKey: "app-privacy-labels"
 date: 2026-10-18T22:54:00+02:00
-lastmod: 2026-10-18T22:54:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "État du Digital Omnibus mis à jour : les États membres ont arrêté leur position le 21 octobre 2026."
 category: "mobile-apps"
 article_type: "tutorial"
 keywords: ["RGPD application mobile", "étiquettes de confidentialité App Store", "section Sécurité des données Google Play", "consentement application mobile", "App Tracking Transparency", "recommandation CNIL applications mobiles"]
@@ -137,7 +140,7 @@ Un piège : les fenêtres de permission du téléphone ne valent pas consenteme
 
 {{< callout type="warning" >}}Testez votre écran de consentement : sur une installation neuve, refusez tout, puis vérifiez avec le mode debug de vos SDK qu’aucun événement de mesure d’audience ou de publicité ne quitte le téléphone.{{< /callout >}}
 
-Au 19 octobre 2026, la proposition européenne Digital Omnibus ajouterait des exemptions à ces règles de consentement, mais les États membres n’ont pas encore arrêté leur position : appliquez les règles actuelles.
+La proposition européenne Digital Omnibus ajouterait des exemptions à ces règles de consentement, mais elle n’est pas adoptée : les États membres ont arrêté leur position le 21 octobre 2026, le Parlement européen pas encore. Appliquez les règles actuelles.
 
 ## Étape 6 : la fenêtre de suivi d’Apple (ATT), si vous pistez
 

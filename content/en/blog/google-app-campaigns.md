@@ -5,7 +5,10 @@ description: "Google App campaigns explained: where the ads run, the three campa
 slug: "google-app-campaigns"
 translationKey: "google-app-campaigns"
 date: 2026-10-18T22:39:00+02:00
-lastmod: 2026-10-18T22:39:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Google's fee on ads shown in France rose from 2% to 3% on 1 January 2027."
 category: "mobile-apps"
 article_type: "guide"
 keywords: ["Google App campaigns", "Google Ads app campaign", "app install ads", "target CPI", "App campaign budget", "Universal App Campaigns"]
@@ -104,7 +107,7 @@ In money, that gives the table below. The targets are examples to show the arith
 | £2 per install | £100 | £3,040 |
 | £8 per sign-up (target CPA) | £80 | £2,432 |
 
-On top of these amounts, Google adds a 2% fee on ads served in the UK (and another 2% on ads served in France), plus VAT where it applies.
+On top of these amounts, Google adds a 2% fee on ads served in the UK (and 3% on ads served in France since 1 January 2027), plus VAT where it applies.
 
 The rule also works backwards: divide your daily budget by 50 to find the highest target CPI it supports. With £20 a day, that is £0.40 per install; if installs in your category cost more, the campaign is likely to struggle to spend and to learn.
 

@@ -5,7 +5,10 @@ description: "Bandeau cookies CNIL : quels cookies exigent un consentement, le 
 slug: "bandeau-cookies-cnil"
 translationKey: "cookie-banner-rules"
 date: 2026-10-18T21:06:00+02:00
-lastmod: 2026-10-18T21:06:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Digital Omnibus : les États membres ont arrêté leur position le 21 octobre 2026 ; le Parlement européen pas encore."
 category: "gdpr"
 article_type: "guide"
 keywords: ["bandeau cookies CNIL", "bandeau cookies obligatoire", "consentement cookies RGPD", "bouton tout refuser cookies", "mesure d’audience exemptée CNIL", "Consent Mode v2"]
@@ -124,7 +127,7 @@ J’utilise Microsoft Clarity pour voir où les visiteurs s’attardent et quell
 
 Au 19 octobre 2026, les règles ci-dessus sont celles qui s’appliquent. Le Digital Omnibus, proposé par la Commission européenne en novembre 2025, en modifierait plusieurs : davantage d’usages dispensés de consentement, un délai avant de redemander après un refus (six mois dans le texte de la Commission, quatre dans le dernier projet du Conseil) et des signaux du navigateur que les sites devraient respecter (un texte de compromis du Conseil les a supprimés en juin 2026).
 
-Ce n’est encore qu’une proposition. Le vote des ambassadeurs des États membres prévu le 7 octobre 2026 a été reporté, aucune position du Conseil n’a été confirmée depuis, et les commissions du Parlement examinent encore plus de 1 750 amendements. Tant qu’un texte n’est pas adopté et applicable, construisez votre bandeau selon les règles actuelles. Mon article sur le {{< a key="digital-omnibus-gdpr" >}}Digital Omnibus et le RGPD{{< /a >}} suit les négociations.
+Ce n’est encore qu’une proposition. Les États membres ont arrêté leur position de négociation le 21 octobre 2026, mais les commissions du Parlement examinent encore plus de 1 750 amendements : les négociations entre les deux n’ont pas commencé. Tant qu’un texte n’est pas adopté et applicable, construisez votre bandeau selon les règles actuelles. Mon article sur le {{< a key="digital-omnibus-gdpr" >}}Digital Omnibus et le RGPD{{< /a >}} suit les négociations.
 
 ## Bandeau cookies : la liste de contrôle 2026
 

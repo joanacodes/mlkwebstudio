@@ -5,7 +5,10 @@ description: "Small business SEO explained: what it brings, how long it takes, a
 slug: "small-business-seo-guide"
 translationKey: "small-business-seo-guide"
 date: 2026-10-17T09:52:00+02:00
-lastmod: 2026-10-17T09:52:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
 category: "seo"
 article_type: "pillar"
 keywords: ["small business SEO", "SEO for small businesses", "what is SEO", "how to do SEO yourself", "DIY SEO", "SEO basics"]
@@ -164,7 +167,7 @@ My advice is not to chase every new acronym. GEO, AEO, AIO: each month brings a 
 
 You do not need a paid dashboard. Three free tools cover what a small business needs:
 
-- Google Search Console. Once a month, open the Performance report for clicks, impressions, average position and the searches that showed your pages. The branded queries filter, where your site has it, separates searches for your name from searches for your service, which are the ones SEO has to win. Since 31 August 2026, every site also has a generative AI report, which shows your impressions in AI Overviews and AI Mode, but no clicks.
+- Google Search Console. Once a month, open the Performance report for clicks, impressions, average position and the searches that showed your pages. The branded queries filter, where your site has it, separates searches for your name from searches for your service, which are the ones SEO has to win. Since 31 August 2026, every site also has a generative AI report, which shows your impressions in AI Overviews and AI Mode, and since 1 December 2026 your clicks too.
 - Your Business Profile's performance figures, available once the profile is verified: calls, direction requests and website clicks from Google Search and Maps.
 - Microsoft Clarity, which shows where visitors engage and which parts of a page make them leave, so you can tell whether the problem is the copy, a picture or the layout. Here is {{< a key="microsoft-clarity-tutorial" >}}how to use Microsoft Clarity{{< /a >}}.
 

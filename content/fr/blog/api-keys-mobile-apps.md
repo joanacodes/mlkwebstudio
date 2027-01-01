@@ -5,7 +5,10 @@ description: "Clé API dans une application mobile : pourquoi ne jamais embarqu
 slug: "cle-api-application-mobile"
 translationKey: "api-keys-mobile-apps"
 date: 2026-10-18T22:51:00+02:00
-lastmod: 2026-10-18T22:51:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Firebase AI Logic : App Check imposé dans tous les projets depuis le 2 novembre 2026 ; report impossible après le 21 janvier 2027."
 category: "mobile-apps"
 article_type: "guide"
 keywords: ["clé API application mobile", "sécuriser une clé API", "cacher une clé API", "clé API OpenAI application", "proxy clé API", "Firebase App Check"]
@@ -141,7 +144,7 @@ Une fois la clé derrière votre fonction, c’est la fonction qu’il faut prot
 
 Utilisez aussi des clés distinctes pour le développement et la production. Anthropic permet de fixer une date d’expiration à la création d’une clé et conseille de les renouveler à intervalle régulier, par exemple tous les 90 jours.
 
-{{< callout type="warning" >}}**Si votre app utilise Firebase AI Logic :** au 19 octobre 2026, Firebase annonce qu’App Check sera obligatoire pour utiliser Firebase AI Logic à partir du **2 novembre 2026** : les requêtes sans jeton App Check valide seront bloquées, y compris celles des versions de l’app sans fournisseur d’attestation de production ([documentation Firebase](https://firebase.google.com/docs/ai-logic/app-check)). Si votre configuration date d’avant début juillet 2026, la vérification n’est peut-être pas encore imposée à votre projet : ajoutez App Check à l’app et publiez la mise à jour avant cette date.{{< /callout >}}
+{{< callout type="warning" >}}**Si votre app utilise Firebase AI Logic :** depuis le **2 novembre 2026**, Firebase impose App Check pour Firebase AI Logic dans tous les projets : les requêtes sans jeton App Check valide sont bloquées, y compris celles des versions de l’app sans fournisseur d’attestation de production ([documentation Firebase](https://firebase.google.com/docs/ai-logic/app-check)). Les projets qui ont reporté cette vérification ne peuvent le faire que jusqu’au **21 janvier 2027** : ajoutez App Check à l’app et publiez la mise à jour dès maintenant.{{< /callout >}}
 
 ## Gardez les clés hors de votre dépôt de code
 

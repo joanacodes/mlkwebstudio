@@ -5,7 +5,10 @@ description: "GEO vs SEO: what is genuinely new when customers ask ChatGPT or Go
 slug: "geo-vs-seo"
 translationKey: "geo-vs-seo"
 date: 2026-10-17T08:24:00+02:00
-lastmod: 2026-10-17T08:24:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
 category: "aio"
 article_type: "opinion"
 keywords: ["GEO vs SEO", "difference between GEO and SEO", "is GEO different from SEO", "GEO for small business", "AEO vs SEO"]
@@ -84,7 +87,7 @@ What other sites say about you seems to weigh heavily in who gets named. In an A
 
 SEO comes with decent free measurement: Search Console shows your clicks, queries and positions. AI search does not, yet:
 
-- Google's generative AI report in Search Console, open to all sites since 31 August 2026, shows impressions only, with no clicks and no queries ([Google's announcement](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports)).
+- Google's generative AI report in Search Console, open to all sites since 31 August 2026, has also shown clicks and click-through rate since 1 December 2026, but still no queries ([Google's announcement](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)).
 - The AI Assistant channel added to GA4 in May 2026 counts visits from assistants such as ChatGPT, but not from AI Overviews or AI Mode, which arrive as ordinary organic traffic from Google.
 - Bing Webmaster Tools shows how often Copilot and Bing's AI summaries cite your pages, and the search queries the AI ran before citing them, but no clicks.
 - ChatGPT tags its links with `utm_source=chatgpt.com`, yet from 9 October 2026 many ChatGPT visits arrived without the tag or a referrer and landed in GA4's Direct channel.
@@ -108,7 +111,7 @@ If I hold one belief about marketing, it is this: new shiny tools and practices 
 If someone offers you a GEO package anyway, ask four questions before you sign:
 
 1. What will you change that good SEO does not already cover?
-2. What will you measure, and with which tool, given that Google reports AI impressions only?
+2. What will you measure, and with which tool, given that Google reports AI impressions and clicks but no queries?
 3. Do you promise citations? If the answer is yes, walk away.
 4. Will you write down what to expect, and by when?
 

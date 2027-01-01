@@ -1,22 +1,25 @@
 ---
 title: "Is Canva Pro worth it? What the free plan covers and when to upgrade"
 seo_title: "Is Canva Pro worth it in 2026? Free vs Pro for business"
-description: "Is Canva Pro worth it? What the free plan already covers, what Pro adds for about £100 ($120) a year, and a simple test to see if it will pay for itself."
+description: "Is Canva Pro worth it? What the free plan already covers, what Pro adds for about £100 ($144) a year, and a simple test to see if it will pay for itself."
 slug: "is-canva-pro-worth-it"
 translationKey: "canva-pro-review"
 date: 2026-10-17T09:12:00+02:00
-lastmod: 2026-10-17T09:12:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Canva Pro's US price updated: US$144 a year or US$18 a month (January 2027)."
 category: "tools"
 article_type: "guide"
 keywords: ["is Canva Pro worth it", "Canva Pro vs free", "Canva Pro price UK", "Canva free plan limits", "Canva Pro features"]
-summary: "Canva Pro is worth it if you make visuals every week and use what it adds: the premium library, resizing, translation, background removal and a bigger AI allowance. At the time of writing (October 2026) it costs about £100 a year or £13 a month for one person in the UK (US$120 a year or US$15 a month in the US). If you post a few times a month, the free plan (one Brand Kit, 5 GB of storage) is enough; if unsure, try the 30-day free trial on a real month of work."
+summary: "Canva Pro is worth it if you make visuals every week and use what it adds: the premium library, resizing, translation, background removal and a bigger AI allowance. At the time of writing (October 2026) it costs about £100 a year or £13 a month for one person in the UK (US$144 a year or US$18 a month in the US in January 2027). If you post a few times a month, the free plan (one Brand Kit, 5 GB of storage) is enough; if unsure, try the 30-day free trial on a real month of work."
 cover: "canva-pro-review"
 cover_alt: "A laptop showing a content calendar beside a notebook and pen, with the words Canva Pro"
 related: ["canva-vs-adobe-vs-affinity", "small-business-tools-guide", "social-media-scheduling-tools", "youtube-shorts-for-business", "appsumo-review"]
 services: ["websites"]
 faq:
   - q: "How much is Canva Pro in the UK?"
-    a: "At the time of writing (October 2026), about £100 a year or £13 a month for one person; in the US, Canva Pro costs US$120 a year or US$15 a month. Canva sets prices by country and changes them, so check its [pricing page](https://www.canva.com/pricing/) before you pay."
+    a: "At the time of writing (October 2026), about £100 a year or £13 a month for one person; in the US, Canva Pro costs US$144 a year or US$18 a month (January 2027). Canva sets prices by country and changes them, so check its [pricing page](https://www.canva.com/pricing/) before you pay."
   - q: "Can I get Canva Pro for free?"
     a: "Legitimately, through the 30-day free trial, or through Canva for Education and Canva for Nonprofits if you are eligible. Avoid the 'free Canva Pro' team links shared online: you join a stranger's team, and they can remove you at any time."
   - q: "Can two people share one Canva Pro account?"
@@ -25,7 +28,7 @@ faq:
     a: "Yes, or another premium Canva plan. Affinity itself is free, but the Canva AI tools inside it, such as Generative Fill and image or vector generation, need Canva Pro, Business, Enterprise or Education."
 ---
 
-Canva Pro is the paid version of Canva for one person, and at the time of writing (October 2026) it costs about £100 a year in the UK (US$120 in the US). My answer to "is Canva Pro worth it?" depends on how often you open Canva. For a small business that makes visuals every week, usually yes: it pays for itself as soon as it saves you a few minutes a week. For a business that posts a few times a month, the free plan does the job, and the money is better spent elsewhere.
+Canva Pro is the paid version of Canva for one person, and at the time of writing (October 2026) it costs about £100 a year in the UK (US$144 in the US in January 2027). My answer to "is Canva Pro worth it?" depends on how often you open Canva. For a small business that makes visuals every week, usually yes: it pays for itself as soon as it saves you a few minutes a week. For a business that posts a few times a month, the free plan does the job, and the money is better spent elsewhere.
 
 I use Canva every day for little tasks: not having Canva for my work would be like not having a kettle in the house. For heavy work, I switch to Affinity or the Adobe suite, but for small daily things Canva is perfect. So the useful question is not whether to use Canva, but whether the paid plan adds enough to the free one.
 
@@ -54,7 +57,7 @@ The limits show once you post often:
 
 ## What Canva Pro adds, and what it costs in October 2026
 
-Canva Pro is the paid plan for one person. At the time of writing (October 2026), it costs about £100 a year in the UK, or about £13 a month if you pay monthly. In the US, Canva lists Pro at US$120 a year or US$15 a month. Canva sets its prices country by country and changes them from time to time, so check the figure on [Canva's pricing page](https://www.canva.com/pricing/) before you pay.
+Canva Pro is the paid plan for one person. At the time of writing (October 2026), it costs about £100 a year in the UK, or about £13 a month if you pay monthly. In the US, Canva lists Pro at US$144 a year or US$18 a month (January 2027). Canva sets its prices country by country and changes them from time to time, so check the figure on [Canva's pricing page](https://www.canva.com/pricing/) before you pay.
 
 Paying for the year saves money: twelve months at £13 come to £156, against about £100 for the year, a saving of about £56. Choose yearly billing only once you know you will use Pro, which is what the free trial is for.
 

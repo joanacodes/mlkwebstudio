@@ -5,7 +5,10 @@ description: "Cyber security for small business, in order: accounts and 2FA, pay
 slug: "cyber-security-small-business"
 translationKey: "cybersecurity-guide"
 date: 2026-10-18T23:42:00+02:00
-lastmod: 2026-10-18T23:42:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "NIS2: France's law of 23 December 2026 added; UK Bill: final text agreed, awaiting Royal Assent."
 category: "cybersecurity"
 article_type: "pillar"
 keywords: ["cyber security for small business", "small business cyber security checklist", "cyber security basics", "cyber security for small teams", "Cyber Essentials", "phishing"]
@@ -115,17 +118,17 @@ In France, the law adds a condition to any payout for losses caused by an attack
 
 ## The rules: GDPR, NIS2, client questionnaires and the Cyber Resilience Act
 
-This section describes the rules as they stand on 19 October 2026; it is not legal advice, and for a contract clause, a regulator's letter or a breach involving sensitive data, a lawyer or a DPO is worth paying for.
+This section describes the rules as they stand on 19 October 2026, with the NIS2 and UK Bill rows updated on 1 January 2027; it is not legal advice, and for a contract clause, a regulator's letter or a breach involving sensitive data, a lawyer or a DPO is worth paying for.
 
-| Rule | Who it covers | What it means for a small team | Status on 19 October 2026 |
+| Rule | Who it covers | What it means for a small team | Status |
 |---|---|---|---|
 | GDPR and UK GDPR, Articles 32 to 34 | Anyone handling personal data of people in the EU or the UK, including businesses based elsewhere that offer them goods or services | Security appropriate to the risk, and breach reporting within 72 hours | In force |
-| NIS2, [Directive (EU) 2022/2555](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng) | Medium and large organisations in 18 sectors, plus a few providers whatever their size | Mostly indirect: covered clients must check their suppliers | Transposition deadline passed on 17 October 2024; France has not adopted its law |
+| NIS2, [Directive (EU) 2022/2555](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng) | Medium and large organisations in 18 sectors, plus a few providers whatever their size | Mostly indirect: covered clients must check their suppliers | Transposition deadline passed on 17 October 2024; France enacted its law on 23 December 2026 |
 | DORA, Regulation (EU) 2022/2554 | Banks, insurers, investment firms and other financial entities | Indirect: they must manage the risk from their ICT providers | Applies since 17 January 2025 |
-| UK Cyber Security and Resilience Bill | Would bring medium and large managed service providers into the UK's NIS rules | Mostly indirect, through clients | In the House of Lords, not law |
+| UK Cyber Security and Resilience Bill | Would bring medium and large managed service providers into the UK's NIS rules | Mostly indirect, through clients | Final text agreed by Parliament in December 2026; awaiting Royal Assent on 1 January 2027 |
 | Cyber Resilience Act, Regulation (EU) 2024/2847 | Businesses supplying software or connected products in the EU, paid or free, apps included; websites and standalone SaaS are generally out of scope | Report actively exploited vulnerabilities and severe incidents, then meet security requirements | Reporting since 11 September 2026; the rest from 11 December 2027 |
 
-For most small teams, NIS2 arrives through clients rather than regulators. {{< a key="nis2-small-business" >}}My NIS2 guide{{< /a >}} explains who is covered, including DNS and trust service providers whatever their size, and what covered clients will ask: multi-factor authentication, backups, incident reporting. In France, the transposition bill was taken off the Assemblée nationale's agenda on 6 October 2026, and no new date had been reported at the time of writing. Most UK companies sit outside NIS2, but not outside their EU clients' contracts.
+For most small teams, NIS2 arrives through clients rather than regulators. {{< a key="nis2-small-business" >}}My NIS2 guide{{< /a >}} explains who is covered, including DNS and trust service providers whatever their size, and what covered clients will ask: multi-factor authentication, backups, incident reporting. In France, the transposition law was enacted on 23 December 2026 (loi n° 2026-1234), and it leaves several details to implementing decrees. Most UK companies sit outside NIS2, but not outside their EU clients' contracts.
 
 Those requests usually arrive as a {{< a key="security-questionnaire" >}}security questionnaire from a big client{{< /a >}}. Answer every question truthfully, a “yes” with evidence, a “no” with the measure you use instead or a date, “not applicable” with the reason, then keep your answers in a trust pack you can reuse for the next one.
 

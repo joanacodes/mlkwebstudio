@@ -17,6 +17,18 @@
       {{ if gt (.Lastmod.Sub .Date).Hours 24.0 }}<span>{{ i18n "updated" }} <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod | time.Format ":date_long" }}</time></span>{{ end }}
       <span>{{ .ReadingTime }} {{ i18n "min_read" }}</span>
     </p>
+    {{- /* Dated log of fact updates, newest first: front matter "updates", each {date: "YYYY-MM-DD", note: "..."} */ -}}
+    {{- with .Params.updates }}{{ $ups := sort . "date" "desc" }}{{ $last := index $ups 0 }}
+    <div class="post-updates">
+      <p><strong>{{ i18n "what_changed_on" }} <time datetime="{{ $last.date }}">{{ time.Format ":date_long" $last.date }}</time>{{ i18n "colon" }}</strong> {{ $last.note | $.RenderString }}</p>
+      {{- if gt (len $ups) 1 }}
+      <details>
+        <summary>{{ i18n "earlier_updates" }}</summary>
+        <ul>{{ range after 1 $ups }}<li><time datetime="{{ .date }}">{{ time.Format ":date_long" .date }}</time>{{ i18n "colon" }} {{ .note | $.RenderString }}</li>{{ end }}</ul>
+      </details>
+      {{- end }}
+    </div>
+    {{- end }}
   </header>
   </div>
   <div class="container post-layout">

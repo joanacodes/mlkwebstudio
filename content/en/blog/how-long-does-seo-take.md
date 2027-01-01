@@ -5,7 +5,10 @@ description: "How long does SEO take? Indexing takes days, first rankings weeks,
 slug: "how-long-does-seo-take"
 translationKey: "how-long-does-seo-take"
 date: 2026-10-17T08:00:00+02:00
-lastmod: 2026-10-17T08:00:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Google's 2026 core updates (March, May, November and December) and the clicks now shown in Search Console's AI report added."
 category: "seo"
 article_type: "guide"
 keywords: ["how long does SEO take", "how long does SEO take to work", "SEO timeline", "how long to rank on Google", "how long for a new website to rank"]
@@ -94,7 +97,7 @@ The first row is the Pilotech lesson. A specific offer gives Google, and the cus
 
 ### What you do not control
 
-Google updates its core ranking systems a few times a year: so far in 2026, core updates rolled out in March and May. A core update can move your positions in either direction without you changing anything. According to the Barcelona recaps, recovering from a drop after a core update typically takes three to six months. That is one more reason to judge SEO over quarters, not weeks.
+Google updates its core ranking systems a few times a year: in 2026, core updates rolled out in March, May, November and December. A core update can move your positions in either direction without you changing anything. According to the Barcelona recaps, recovering from a drop after a core update typically takes three to six months. That is one more reason to judge SEO over quarters, not weeks.
 
 ## How to tell if SEO is working before the phone rings
 
@@ -106,7 +109,7 @@ Google Search Console is free, and it shows progress months before the enquiries
 4. **Clicks**, page by page, and the queries behind them.
 5. **Enquiries.** Forms and calls. Ask every new customer how they found you, and write the answer down.
 
-Since 31 August 2026, every site also has a generative AI report in Search Console, which shows how often your pages appear in AI Overviews and AI Mode. It counts impressions only, with no clicks or queries, but it tells you whether Google's AI answers show your pages at all.
+Since 31 August 2026, every site also has a generative AI report in Search Console, which shows how often your pages appear in AI Overviews and AI Mode. Since 1 December 2026 it also counts clicks, though still no queries, so it tells you whether Google's AI answers show your pages and send you visits.
 
 When I take on SEO for a client, I work on it for one to three months, then we discuss what comes next: another plan, or we stop there. In my experience, SEO for a clear, specific offer works in the end, because it simply takes time; the figures above tell you whether it is heading the right way.
 

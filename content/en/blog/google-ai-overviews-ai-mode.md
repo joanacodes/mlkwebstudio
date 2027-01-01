@@ -5,7 +5,10 @@ description: "How Google picks the sites cited in AI Overviews and AI Mode, what
 slug: "google-ai-overviews"
 translationKey: "google-ai-overviews-ai-mode"
 date: 2026-10-17T08:26:00+02:00
-lastmod: 2026-10-17T08:26:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
 category: "aio"
 article_type: "guide"
 keywords: ["AI Overviews", "Google AI Mode", "get cited in AI Overviews", "AI Overviews SEO", "Search Console generative AI report"]
@@ -100,7 +103,7 @@ Visits from AI Overviews and AI Mode arrive in Google Analytics as ordinary orga
 
 ## How to check whether Google cites your site
 
-Search Console now has generative AI performance reports: one for Search, which covers AI Overviews and AI Mode, and one for generative AI in Discover. Google announced them on 3 June 2026 and they reached all sites on 31 August 2026. They show **impressions only**: no clicks, no click-through rate, no position and no queries. You can filter by page, country, device and date, which is enough to see which of your pages Google uses.
+Search Console now has generative AI performance reports: one for Search, which covers AI Overviews and AI Mode, and one for generative AI in Discover. Google announced them on 3 June 2026 and they reached all sites on 31 August 2026. Since 1 December 2026 they show **clicks and click-through rate** as well as impressions, but still no position and no queries. You can filter by page, country, device and date, which is enough to see which of your pages Google uses.
 
 Impressions and clicks from AI Overviews and AI Mode also count in the Web search type of the main Performance report, mixed with ordinary results, so do not add the two reports together.
 

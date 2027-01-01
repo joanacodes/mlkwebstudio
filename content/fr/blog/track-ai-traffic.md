@@ -5,7 +5,10 @@ description: "Mesurer le trafic IA dans Google Analytics 4 pas à pas : canal A
 slug: "trafic-ia-google-analytics"
 translationKey: "track-ai-traffic"
 date: 2026-10-17T08:31:00+02:00
-lastmod: 2026-10-17T08:31:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
 category: "aio"
 article_type: "tutorial"
 keywords: ["trafic IA Google Analytics", "trafic ChatGPT Google Analytics", "canal AI Assistant GA4", "trafic IA GA4", "groupe de canaux personnalisé GA4", "Microsoft Clarity trafic IA"]
@@ -38,7 +41,7 @@ Les assistants IA n’envoient pas tous leurs visiteurs de la même façon : au
 | Comment la personne a croisé votre site | Ce qui arrive sur votre site | Où le mesurer |
 |---|---|---|
 | Un lien dans ChatGPT, Gemini, Claude, Copilot ou Perplexity | Une visite, avec un référent et parfois un paramètre UTM | GA4 et Microsoft Clarity |
-| Un lien dans les Aperçus IA ou le Mode IA de Google | Une visite venue de Google, comptée comme recherche naturelle | Search Console (impressions seulement) |
+| Un lien dans les Aperçus IA ou le Mode IA de Google | Une visite venue de Google, comptée comme recherche naturelle | Search Console (impressions et clics) |
 | Une citation dans Copilot ou les résumés IA de Bing | Souvent aucune visite | Bing Webmaster Tools |
 | Une recommandation suivie plus tard | Un appel, une visite directe ou une recherche sur votre nom | Votre propre suivi des demandes |
 
@@ -116,13 +119,13 @@ Google a annoncé le 3 juin 2026 des [rapports sur l’IA générative dans la S
 3. Filtrez sur le pays France si vous ne servez que ce marché. Les Aperçus IA et le Mode IA ne sont arrivés en France que le 22 juillet 2026 : les recherches faites depuis la France n’alimentent ces rapports que depuis cette date.
 4. Pour les clics, revenez au rapport **Performances** principal : les clics venus des Aperçus IA et du Mode IA y sont comptés dans le type de recherche **Web** (depuis juin 2025 pour le Mode IA), mêlés aux résultats classiques.
 
-Lisez ces rapports en connaissant leurs limites. Ils ne comptent que des impressions, sans clics, ni taux de clics, ni position, ni requêtes, et ces impressions figurent déjà dans le type de recherche Web : n’additionnez pas les deux. Pour installer la Search Console, suivez mon {{< a key="google-search-console-tutorial" >}}tuto Google Search Console{{< /a >}} ; pour que votre site soit cité plus souvent, lisez {{< a key="google-ai-overviews-ai-mode" >}}comment faire citer votre site dans les Aperçus IA et le Mode IA{{< /a >}}.
+Lisez ces rapports en connaissant leurs limites. Depuis le 1er décembre 2026, ils comptent aussi les clics et le taux de clics, en plus des impressions, mais toujours sans position ni requêtes, et ces chiffres figurent déjà dans le type de recherche Web : n’additionnez pas les deux. Pour installer la Search Console, suivez mon {{< a key="google-search-console-tutorial" >}}tuto Google Search Console{{< /a >}} ; pour que votre site soit cité plus souvent, lisez {{< a key="google-ai-overviews-ai-mode" >}}comment faire citer votre site dans les Aperçus IA et le Mode IA{{< /a >}}.
 
 {{< screenshot id="track-ai-traffic-07" alt="Rapport sur l’IA générative de la Search Console pour la recherche, avec les impressions par page" >}}
 
 ### Pour Copilot : Bing Webmaster Tools
 
-L’équivalent chez Microsoft est le rapport **AI Performance** (performances IA) de Bing Webmaster Tools, en préversion publique depuis février 2026 et ouvert à tout site validé. Il compte combien de fois Copilot et les résumés IA de Bing citent vos pages et liste les requêtes d’ancrage (grounding queries), c’est-à-dire les recherches que l’IA a lancées avant de répondre. Comme le rapport de Google, il ne donne pas de clics, et ses données sont échantillonnées. Si votre site est déjà dans la Search Console, Bing peut l’importer : rien de plus à valider.
+L’équivalent chez Microsoft est le rapport **AI Performance** (performances IA) de Bing Webmaster Tools, en préversion publique depuis février 2026 et ouvert à tout site validé. Il compte combien de fois Copilot et les résumés IA de Bing citent vos pages et liste les requêtes d’ancrage (grounding queries), c’est-à-dire les recherches que l’IA a lancées avant de répondre. Il ne donne pas de clics, contrairement au rapport de Google depuis le 1er décembre 2026, et ses données sont échantillonnées. Si votre site est déjà dans la Search Console, Bing peut l’importer : rien de plus à valider.
 
 {{< screenshot id="track-ai-traffic-08" alt="Rapport AI Performance de Bing Webmaster Tools avec les citations dans le temps et les requêtes d’ancrage" >}}
 
@@ -157,7 +160,7 @@ Prenez chaque chiffre IA comme un minimum, pour quatre raisons :
 
 - **Les paramètres UTM et les référents manquants.** Une visite sans l’un ni l’autre finit dans Direct. À partir du 9 octobre 2026, des sociétés d’analyse ont signalé une forte baisse des visites venues de ChatGPT dans GA4, de près de moitié sur les sites que suit l’une d’elles, pendant que le trafic Direct augmentait : ChatGPT semble avoir cessé d’ajouter son paramètre UTM à une partie de ses liens. OpenAI n’avait annoncé aucun changement au moment où j’écris ces lignes. Si vos chiffres ChatGPT ont chuté cette semaine-là, regardez le trafic Direct des mêmes pages avant de conclure.
 - **Les refus de cookies.** Les visiteurs qui refusent les cookies de mesure d’audience sur votre bandeau ne sont pas comptés de la façon habituelle, ni dans GA4 ni dans Clarity. Un {{< a key="cookie-banner-setup" >}}bandeau configuré avec le Consent Mode v2{{< /a >}} transmet le choix de chaque visiteur à Google.
-- **Les fonctionnalités IA de Google.** Les clics venus des Aperçus IA et du Mode IA se mêlent à la recherche naturelle, et la Search Console n’en montre que les impressions.
+- **Les fonctionnalités IA de Google.** Les clics venus des Aperçus IA et du Mode IA se mêlent à la recherche naturelle ; depuis le 1er décembre 2026, le rapport sur l’IA générative de la Search Console les compte à part, avec leurs impressions.
 - **Les gens qui ne cliquent jamais.** Ils lisent votre nom dans une réponse, puis vous appellent ou vous cherchent une semaine plus tard.
 
 Ces chiffres ne sont pas inutiles pour autant : une tendance sur plusieurs mois vous dit si les assistants vous envoient plus de monde, même si chaque chiffre est sous-estimé.

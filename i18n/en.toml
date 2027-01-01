@@ -149,6 +149,12 @@ other = "min read"
 other = "Published"
 [updated]
 other = "Updated"
+[what_changed_on]
+other = "What changed on"
+[earlier_updates]
+other = "Earlier updates"
+[colon]
+other = ":"
 [by]
 other = "By"
 [short_answer]

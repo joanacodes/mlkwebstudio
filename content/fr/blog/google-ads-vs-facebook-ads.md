@@ -5,7 +5,10 @@ description: "Google Ads ou Facebook Ads (et LinkedIn, TikTok) : quelle platefo
 slug: "google-ads-ou-facebook-ads"
 translationKey: "google-ads-vs-facebook-ads"
 date: 2026-10-17T09:26:00+02:00
-lastmod: 2026-10-17T09:26:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Les frais de Google sur les annonces diffusées en France passent de 2 % à 3 % au 1er janvier 2027."
 category: "marketing"
 article_type: "comparison"
 keywords: ["Google Ads ou Facebook Ads", "Google Ads vs Facebook Ads", "SEA ou SMA", "publicité Facebook ou Google", "LinkedIn Ads ou Facebook Ads", "budget minimum TikTok Ads"]
@@ -20,7 +23,7 @@ faq:
   - q: "Faut-il mettre en avant une publication ou passer par le Gestionnaire de publicités ?"
     a: "Mettre en avant une publication depuis votre page Facebook ou votre compte Instagram est rapide et suffit pour donner plus de portée à un post. Le Gestionnaire de publicités donne accès à tous les objectifs, audiences et emplacements, ainsi qu’au test A/B intégré : c’est l’outil d’une campagne qui doit apporter des demandes ou des ventes."
   - q: "Y a-t-il des frais en plus du budget publicitaire en France ?"
-    a: "Oui, sur les annonces diffusées en France : Google ajoute des frais de 2 %, et Meta facture depuis le 1er juillet 2026 des frais de localisation de 3 % (2 % au Royaume-Uni). Ces frais dépendent du pays où l’annonce est diffusée, pas de celui où votre entreprise est installée, et la TVA est facturée à part le cas échéant."
+    a: "Oui, sur les annonces diffusées en France : Google ajoute des frais de 3 % depuis le 1er janvier 2027, et Meta facture depuis le 1er juillet 2026 des frais de localisation de 3 % (2 % au Royaume-Uni). Ces frais dépendent du pays où l’annonce est diffusée, pas de celui où votre entreprise est installée, et la TVA est facturée à part le cas échéant."
   - q: "Comment voir les publicités de ses concurrents ?"
     a: "La bibliothèque publicitaire de Meta (Ad Library) montre les publicités diffusées sur Facebook et Instagram, et l’Ads Transparency Center de Google celles d’un annonceur donné sur Google. Les deux sont gratuits et ne demandent aucun compte publicitaire : cherchez le nom de l’entreprise."
   - q: "Faut-il un site internet pour faire de la publicité sur Google ou Facebook ?"

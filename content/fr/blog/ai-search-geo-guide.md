@@ -5,7 +5,10 @@ description: "Référencement IA (GEO) : comment ChatGPT, Gemini et Perplexity 
 slug: "referencement-ia-geo"
 translationKey: "ai-search-geo-guide"
 date: 2026-10-17T09:51:00+02:00
-lastmod: 2026-10-17T09:51:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
 category: "aio"
 article_type: "pillar"
 keywords: ["référencement IA", "GEO", "optimisation pour les moteurs génératifs", "référencement sur les IA", "SEO IA", "comment fonctionnent les moteurs de recherche IA"]
@@ -156,7 +159,7 @@ La mesure est le point faible du référencement IA : combinez plusieurs source
 | Outil | Ce qu’il montre | Limites |
 |---|---|---|
 | Google Analytics 4 | Un canal par défaut **AI Assistant** depuis le 13 mai 2026, pour les visites venues d’assistants comme ChatGPT, Gemini ou Claude | Ne s’applique pas à l’historique ; les visites issues des Aperçus IA et du Mode IA n’y figurent pas |
-| Google Search Console | Un rapport sur l’IA générative, ouvert à tous les sites depuis le 31 août 2026 | Impressions seulement, sans clics ni requêtes |
+| Google Search Console | Un rapport sur l’IA générative, ouvert à tous les sites depuis le 31 août 2026 | Impressions, et clics depuis le 1er décembre 2026 ; pas de requêtes |
 | Bing Webmaster Tools | Un rapport AI Performance (en préversion depuis février 2026) : citations dans Copilot et requêtes associées | Pas de clics |
 | Microsoft Clarity | Les canaux AIPlatform et PaidAIPlatform depuis août 2025, et un rapport Citations | Les citations concernent surtout Copilot |
 

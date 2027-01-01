@@ -5,7 +5,10 @@ description: "Google Ads pour débutant : comment fonctionne l’enchère, ce q
 slug: "google-ads-debutant"
 translationKey: "google-ads-small-business"
 date: 2026-10-17T09:23:00+02:00
-lastmod: 2026-10-17T09:23:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Les frais de Google sur les annonces diffusées en France passent de 2 % à 3 % au 1er janvier 2027."
 category: "marketing"
 article_type: "guide"
 keywords: ["Google Ads débutant", "Google Ads petite entreprise", "comment fonctionne Google Ads", "budget Google Ads", "niveau de qualité Google Ads", "mots clés à exclure"]
@@ -20,7 +23,7 @@ faq:
   - q: "Combien de temps Google met-il à valider une annonce ?"
     a: "La plupart des annonces sont examinées en un jour ouvré, certaines demandent un examen plus long. Une annonce approuvée peut être diffusée ; celle qui enfreint une règle est refusée et ne s’affiche pas. Si une annonce est toujours en cours d’examen après deux jours ouvrés complets, vérifiez son état pour voir si une règle bloque sa diffusion."
   - q: "Google facture-t-il autre chose que les clics ?"
-    a: "Oui, dans certains pays. À la date de rédaction (octobre 2026), Google ajoute des frais de 2 % au coût des annonces diffusées en France, et de 2 % à celles diffusées au Royaume-Uni, selon le pays de diffusion et non celui de votre entreprise ; la TVA est facturée à part. [Google liste ces frais par pays](https://support.google.com/google-ads/answer/9750227?hl=fr)."
+    a: "Oui, dans certains pays. Depuis le 1er janvier 2027, Google ajoute des frais de 3 % au coût des annonces diffusées en France, et de 2 % à celles diffusées au Royaume-Uni, selon le pays de diffusion et non celui de votre entreprise ; la TVA est facturée à part. [Google liste ces frais par pays](https://support.google.com/google-ads/answer/9750227?hl=fr)."
   - q: "Peut-on gérer Google Ads soi-même, sans agence ?"
     a: "Oui, pour une petite campagne sur le Réseau de Recherche : une fois les recherches faites, cela tient en quelques groupes d’annonces, une liste de mots clés à exclure et un coup d’œil chaque semaine aux termes de recherche. Payer quelqu’un devient intéressant quand le budget est assez gros pour que son temps coûte moins cher que les clics qu’il vous ferait économiser."
   - q: "Quelle différence entre Google Ads et la fiche Google Business Profile ?"

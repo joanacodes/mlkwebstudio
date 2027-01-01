@@ -5,7 +5,10 @@ description: "Être cité par les IA comme ChatGPT : la réponse d’abord, des
 slug: "etre-cite-par-les-ia"
 translationKey: "write-content-for-ai-search"
 date: 2026-10-17T08:27:00+02:00
-lastmod: 2026-10-17T08:27:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
 category: "aio"
 article_type: "tutorial"
 keywords: ["être cité par les IA", "rédiger pour les IA", "contenu cité par ChatGPT", "contenu optimisé pour l’IA", "écrire pour les moteurs IA"]
@@ -205,7 +208,7 @@ Laissé à lui-même, pourtant, un brouillon d’IA produit les versions « ava
 
 Laissez à Google le temps de réexplorer la page, ce qui peut prendre de quelques jours à quelques semaines, puis regardez à trois endroits :
 
-1. **La Search Console.** Le rapport sur l’IA générative de la recherche, parmi les autres rapports **Performances**, montre combien de fois chaque page apparaît dans les Aperçus IA et le Mode IA. Il ne compte que des impressions, déjà incluses dans le rapport Web principal, sans clics ni requêtes : comparez donc la même page sur des périodes de même durée, avant et après la réécriture.
+1. **La Search Console.** Le rapport sur l’IA générative de la recherche, parmi les autres rapports **Performances**, montre combien de fois chaque page apparaît dans les Aperçus IA et le Mode IA. Depuis le 1er décembre 2026, il compte les clics en plus des impressions, les deux déjà inclus dans le rapport Web principal, mais toujours pas les requêtes : comparez donc la même page sur des périodes de même durée, avant et après la réécriture.
 2. **Bing Webmaster Tools.** Le rapport **AI Performance** compte les citations de chaque page dans Copilot et dans les résumés IA de Bing.
 3. **Les assistants eux-mêmes.** Une fois par mois, posez les questions de l’étape 1 à ChatGPT, Gemini et Perplexity, en navigation privée, avec exactement la même formulation, et notez les sites cités. Mon tutoriel pour {{< a key="check-ai-visibility" >}}vérifier votre visibilité IA{{< /a >}} montre comment consigner les réponses mois après mois.
 

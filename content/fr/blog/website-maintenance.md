@@ -5,7 +5,10 @@ description: "Maintenance de site internet : ce qu’elle comprend (mises à jo
 slug: "maintenance-site-internet"
 translationKey: "website-maintenance"
 date: 2026-10-17T08:17:00+02:00
-lastmod: 2026-10-17T08:17:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "PHP 8.2 ne reçoit plus de correctifs de sécurité depuis le 31 décembre 2026 : passez à PHP 8.3 ou plus récent."
 category: "websites"
 article_type: "guide"
 keywords: ["maintenance site internet", "prix maintenance site internet", "contrat de maintenance site web", "maintenance WordPress", "entretien site internet"]
@@ -95,9 +98,9 @@ La connexion HTTPS de votre site, le cadenas que certains navigateurs affichent 
 
 Si votre site est sur Squarespace, ou chez un hébergeur qui installe automatiquement des certificats gratuits Let’s Encrypt, rien ne change pour vous : ces certificats durent déjà bien moins de 200 jours et se renouvellent seuls. Si un certificat payant a été installé à la main, demandez à votre hébergeur ou à votre développeur d’automatiser son renouvellement. Un certificat expiré affiche aux visiteurs un avertissement de sécurité en pleine page à la place de votre site.
 
-### PHP 8.2 n’aura plus de correctifs de sécurité après le 31 décembre 2026
+### PHP 8.2 n’a plus de correctifs de sécurité depuis le 31 décembre 2026
 
-WordPress tourne sur PHP, le langage de programmation que votre hébergeur installe sur le serveur. Chaque version de PHP bénéficie de deux ans de support complet, puis de deux ans de correctifs de sécurité seulement. PHP 8.1 est arrivé en fin de vie le 31 décembre 2025, et **PHP 8.2 ne recevra plus de correctifs de sécurité après le 31 décembre 2026** ([page des versions prises en charge de PHP, en anglais](https://www.php.net/supported-versions.php)).
+WordPress tourne sur PHP, le langage de programmation que votre hébergeur installe sur le serveur. Chaque version de PHP bénéficie de deux ans de support complet, puis de deux ans de correctifs de sécurité seulement. PHP 8.1 est arrivé en fin de vie le 31 décembre 2025, et **PHP 8.2 ne reçoit plus de correctifs de sécurité depuis le 31 décembre 2026** : si votre site tourne encore dessus, passez à PHP 8.3 ou à une version plus récente ([page des versions prises en charge de PHP, en anglais](https://www.php.net/supported-versions.php)).
 
 Sur WordPress, la version s’affiche dans **Outils > Santé du site**, parmi les informations sur le serveur, et dans l’espace client de votre hébergeur. Avant de passer à une version plus récente, faites une sauvegarde et vérifiez que votre thème et vos extensions la prennent en charge : une seule vieille extension incompatible peut faire tomber tout le site.
 

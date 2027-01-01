@@ -5,7 +5,10 @@ description: "How to write content for AI search: answer first, define terms in 
 slug: "write-content-for-ai-search"
 translationKey: "write-content-for-ai-search"
 date: 2026-10-17T08:27:00+02:00
-lastmod: 2026-10-17T08:27:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
 category: "aio"
 article_type: "tutorial"
 keywords: ["write content for AI search", "content AI assistants quote", "answer-first writing", "AI-friendly content", "get quoted by ChatGPT"]
@@ -201,7 +204,7 @@ Left alone, though, an AI draft produces the "before" versions above: the averag
 
 Give Google time to recrawl the page, which can take from a few days to a few weeks, then look in three places:
 
-1. **Search Console.** The generative AI report for Search, next to the other **Performance** reports, shows how often each page appears in AI Overviews and AI Mode. It counts impressions only, already included in the main Web report, with no clicks or queries, so compare the same page over periods of the same length, before and after the rewrite.
+1. **Search Console.** The generative AI report for Search, next to the other **Performance** reports, shows how often each page appears in AI Overviews and AI Mode. Since 1 December 2026 it counts clicks as well as impressions, both already included in the main Web report, but still no queries, so compare the same page over periods of the same length, before and after the rewrite.
 2. **Bing Webmaster Tools.** The **AI Performance** report counts the citations of each page in Copilot and Bing's AI summaries.
 3. **The assistants themselves.** Once a month, ask the questions from step 1 in ChatGPT, Gemini and Perplexity, in a private window, with exactly the same wording, and note which sites are cited. My tutorial on how to {{< a key="check-ai-visibility" >}}check your AI visibility{{< /a >}} shows how to log the answers month by month.
 

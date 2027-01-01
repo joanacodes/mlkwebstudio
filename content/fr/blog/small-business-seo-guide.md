@@ -5,7 +5,10 @@ description: "Référencement naturel : ce qu’il rapporte à une petite entre
 slug: "guide-referencement-naturel"
 translationKey: "small-business-seo-guide"
 date: 2026-10-17T09:52:00+02:00
-lastmod: 2026-10-17T09:52:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
 category: "seo"
 article_type: "pillar"
 keywords: ["référencement naturel", "SEO", "qu’est-ce que le SEO", "référencement naturel petite entreprise", "faire son référencement soi-même", "améliorer son référencement naturel"]
@@ -164,7 +167,7 @@ Mon conseil : ne courez pas après chaque nouveau sigle. GEO, AEO, AIO : chaqu
 
 Inutile de payer un tableau de bord. Trois outils gratuits couvrent les besoins d’une petite entreprise :
 
-- La Google Search Console. Une fois par mois, ouvrez le rapport Performances pour les clics, les impressions, la position moyenne et les recherches qui ont affiché vos pages. Le filtre des requêtes de marque, si votre site y a accès, sépare les recherches sur votre nom de celles sur votre service, que le SEO doit gagner. Depuis le 31 août 2026, tous les sites disposent aussi d’un rapport consacré à l’IA générative, qui montre vos impressions dans les Aperçus IA et le Mode IA, mais pas les clics.
+- La Google Search Console. Une fois par mois, ouvrez le rapport Performances pour les clics, les impressions, la position moyenne et les recherches qui ont affiché vos pages. Le filtre des requêtes de marque, si votre site y a accès, sépare les recherches sur votre nom de celles sur votre service, que le SEO doit gagner. Depuis le 31 août 2026, tous les sites disposent aussi d’un rapport consacré à l’IA générative, qui montre vos impressions dans les Aperçus IA et le Mode IA, et depuis le 1er décembre 2026 vos clics aussi.
 - Les performances de votre fiche Google, une fois celle-ci validée : appels, demandes d’itinéraire et clics vers votre site depuis la recherche Google et Maps.
 - Microsoft Clarity, qui montre où les visiteurs s’attardent et quelles parties d’une page les font fuir, pour savoir si le problème vient du texte, d’une image ou de la mise en page. Voici mon tuto {{< a key="microsoft-clarity-tutorial" >}}Microsoft Clarity{{< /a >}}.
 

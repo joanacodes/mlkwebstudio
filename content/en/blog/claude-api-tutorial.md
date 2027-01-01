@@ -1,11 +1,14 @@
 ---
 title: "Claude API key: how to get one and send your first request"
 seo_title: "How to get a Claude API key and send your first request"
-description: "How to get a Claude API key in the Claude Console, keep it safe, set a spend limit and send your first request, with each model's price in October 2026."
+description: "How to get a Claude API key in the Claude Console, keep it safe, set a spend limit and send your first request, with each model's price in January 2027."
 slug: "claude-api-key"
 translationKey: "claude-api-tutorial"
 date: 2026-10-17T09:03:00+02:00
-lastmod: 2026-10-17T09:03:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Models and prices updated to Claude Opus 5.6, Sonnet 5.6 and Fable 5.2 (Anthropic's prices on 1 January 2027); the code examples now use claude-opus-5-6; API credits on the Max, Ultra and Team plans added."
 category: "ai-automation"
 article_type: "tutorial"
 keywords: ["Claude API key", "how to get a Claude API key", "Anthropic API key", "Claude API tutorial", "Claude API pricing", "Claude Console"]
@@ -52,7 +55,7 @@ Prices are quoted per million tokens, with one price for input (what you send: y
 | How you pay | A plan: Free, Pro, Max, Team or Enterprise | Per token, from credits bought in advance |
 | Where you manage it | The settings of claude.ai | platform.claude.com |
 
-A Claude Pro subscription does not include API usage. The Max plans are the exception: Anthropic's plans page lists $100 to $200 of API credits a month with them. If all you want is to chat, write or research with Claude, you do not need the API: my comparison of {{< a key="claude-vs-chatgpt" >}}Claude vs ChatGPT{{< /a >}} covers the apps. The API is for the moment a tool, not a person, has to ask the questions.
+A Claude Pro subscription does not include API usage. The Max, Ultra and Team plans are the exception: Anthropic's page on API credits lists $100 a month with Max, $200 with Ultra and up to $500 with Team, pooled across seats. If all you want is to chat, write or research with Claude, you do not need the API: my comparison of {{< a key="claude-vs-chatgpt" >}}Claude vs ChatGPT{{< /a >}} covers the apps. The API is for the moment a tool, not a person, has to ask the questions.
 
 ## Step 1: create your Claude Console account
 
@@ -129,7 +132,7 @@ curl https://api.anthropic.com/v1/messages \
   -H "x-api-key: $ANTHROPIC_API_KEY" \
   -H "anthropic-version: 2023-06-01" \
   -d '{
-    "model": "claude-opus-5-5",
+    "model": "claude-opus-5-6",
     "max_tokens": 1000,
     "messages": [
       {"role": "user", "content": "Suggest three subject lines for an email announcing our new opening hours."}
@@ -143,7 +146,7 @@ Line by line:
 - `x-api-key`: your key, read from the variable, so it never appears in the command.
 - `anthropic-version: 2023-06-01`: the version of the API's format, required on every request (not the model's age).
 - `content-type`: the body is in JSON.
-- `model`: the model that answers; Anthropic recommends starting with `claude-opus-5-5`.
+- `model`: the model that answers; Anthropic recommends starting with `claude-opus-5-6`.
 - `max_tokens`: the most tokens Claude may produce, its reasoning included. Beyond it, the answer is cut off.
 - `messages`: the conversation, here one message from you (`user`).
 
@@ -154,7 +157,7 @@ The answer comes back in JSON. Shortened, it looks like this:
   "id": "msg_...",
   "type": "message",
   "role": "assistant",
-  "model": "claude-opus-5-5",
+  "model": "claude-opus-5-6",
   "content": [
     {"type": "text", "text": "..."}
   ],
@@ -187,7 +190,7 @@ import anthropic
 client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
 
 message = client.messages.create(
-    model="claude-opus-5-5",
+    model="claude-opus-5-6",
     max_tokens=1000,
     messages=[
         {
@@ -210,25 +213,25 @@ Run it with `python quickstart.py` (`py quickstart.py` on Windows). Claude's sub
 
 ## Which Claude model to choose, and what it costs
 
-You change model by changing one line, the `model` value. Here are the four current models, at Anthropic's prices at the time of writing (October 2026):
+You change model by changing one line, the `model` value. Here are the four current models, at Anthropic's prices on 1 January 2027:
 
 | Model | Value for `model` | Input, per million tokens | Output, per million tokens | Anthropic suggests it for |
 |---|---|---|---|---|
-| Claude Fable 5.1 | `claude-fable-5-1` | $10 | $50 | Demanding reasoning, long multi-step work |
-| Claude Opus 5.5 | `claude-opus-5-5` | $4 | $20 | The starting point when you are unsure |
-| Claude Sonnet 5.5 | `claude-sonnet-5-5` | $2 | $10 | The best mix of speed and intelligence |
+| Claude Fable 5.2 | `claude-fable-5-2` | $8 | $40 | Demanding reasoning, long multi-step work |
+| Claude Opus 5.6 | `claude-opus-5-6` | $4 | $20 | The starting point when you are unsure |
+| Claude Sonnet 5.6 | `claude-sonnet-5-6` | $2 | $10 | The best mix of speed and intelligence |
 | Claude Haiku 5.5 | `claude-haiku-5-5` | $0.10 | $0.50 | High volumes and fast answers: sorting, extracting |
 
 Haiku's prices apply to prompts of up to 100,000 tokens; above that, they rise to $0.50 and $2.50.
 
-To estimate a cost, multiply. Say a request sends 500 tokens (a customer's email and your instructions) and gets 300 back (a draft reply). On Opus 5.5, that is 500 × $4 / 1,000,000 + 300 × $20 / 1,000,000 = $0.008, so about $8 for a thousand replies. The same thousand cost about $0.20 on Haiku 5.5 and $20 on Fable 5.1. On Opus 5.5 and Fable 5.1, thinking is always on: the model decides how long to reason before it answers, and that reasoning is billed as output tokens. Check `usage` on real requests before you trust an estimate.
+To estimate a cost, multiply. Say a request sends 500 tokens (a customer's email and your instructions) and gets 300 back (a draft reply). On Opus 5.6, that is 500 × $4 / 1,000,000 + 300 × $20 / 1,000,000 = $0.008, so about $8 for a thousand replies. The same thousand cost about $0.20 on Haiku 5.5 and $16 on Fable 5.2. On Opus 5.6, Sonnet 5.6 and Fable 5.2, thinking is always on: the model decides how long to reason before it answers, and that reasoning is billed as output tokens. Check `usage` on real requests before you trust an estimate.
 
-In my work, Claude, and Fable 5.1 in particular, has been extremely accurate. Fable costs two and a half times as much as Opus 5.5, so start with Opus 5.5 and switch the `model` line to `claude-fable-5-1` for the requests where a mistake would cost you more than the difference.
+In my work, Claude, and Fable 5.1 in particular, has been extremely accurate. Fable 5.2 costs twice as much as Opus 5.6, so start with Opus 5.6 and switch the `model` line to `claude-fable-5-2` for the requests where a mistake would cost you more than the difference.
 
 Two discounts are worth knowing from the start:
 
 - **The Batch API** halves the price of input and output for requests that can wait: you send a batch, then collect the results later. Rewriting a hundred product descriptions overnight is a typical case.
-- **Prompt caching** stores the instructions you resend with every request. Writing them to the cache costs a little more than normal input; reading them back costs 5% of the normal input price on Opus 5.5 and Sonnet 5.5.
+- **Prompt caching** stores the instructions you resend with every request. Writing them to the cache costs a little more than normal input; reading them back costs 5% of the normal input price on Opus 5.6 and Sonnet 5.6.
 
 ## Common errors and how to fix them
 

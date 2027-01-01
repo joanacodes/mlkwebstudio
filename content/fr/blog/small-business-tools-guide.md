@@ -5,7 +5,10 @@ description: "Les outils numériques pour TPE que j’utilise vraiment : design
 slug: "outils-numeriques-tpe"
 translationKey: "small-business-tools-guide"
 date: 2026-10-17T09:44:00+02:00
-lastmod: 2026-10-17T09:44:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Facturation de Fable avec Claude Pro mise à jour."
 category: "tools"
 article_type: "pillar"
 keywords: ["outils numériques TPE", "outils marketing TPE", "outils numériques petite entreprise", "logiciels gratuits TPE", "outils digitaux entreprise"]
@@ -140,7 +143,7 @@ J’utilise Claude. Dans mon travail, ChatGPT a tendance à inventer un peu trop
 
 Pour le marketing, je me sers de Recherche, le mode de recherche approfondie de Claude (la « deep research »), pour le copywriting et le SEO : trouver ce dont les gens se plaignent le plus, ce qui me donne les mots du texte, et les mots-clés qui reviennent le plus souvent, niche par niche. La méthode est dans {{< a key="deep-research-copywriting-seo" >}}ma méthode deep research pour le copywriting et le SEO{{< /a >}}.
 
-Recherche n’est pas incluse dans l’offre gratuite. Aux États-Unis, Claude Pro coûte 20 $ par mois hors taxes (17 $ par mois en paiement annuel) et l’inclut ; Fable 5.1 se paie en plus, avec des crédits d’utilisation. Anthropic affiche le prix dans votre devise locale lorsqu’elle est prise en charge : vérifiez sur la [page des tarifs de Claude](https://claude.com/pricing) (en anglais). À titre de comparaison, ChatGPT Plus coûte 23 € TTC par mois en France à la date de rédaction. Pour les usages au-delà de l’écriture, des automatisations aux règles sur les données clients, voyez {{< a key="ai-small-business-guide" >}}l’IA pour TPE et PME{{< /a >}}.
+Recherche n’est pas incluse dans l’offre gratuite. Aux États-Unis, Claude Pro coûte 20 $ par mois hors taxes (17 $ par mois en paiement annuel) et l’inclut ; Fable se paie en plus, avec des crédits d’utilisation. Anthropic affiche le prix dans votre devise locale lorsqu’elle est prise en charge : vérifiez sur la [page des tarifs de Claude](https://claude.com/pricing) (en anglais). À titre de comparaison, ChatGPT Plus coûte 23 € TTC par mois en France à la date de rédaction. Pour les usages au-delà de l’écriture, des automatisations aux règles sur les données clients, voyez {{< a key="ai-small-business-guide" >}}l’IA pour TPE et PME{{< /a >}}.
 
 ## AppSumo et les offres à vie : un peu un casino
 
