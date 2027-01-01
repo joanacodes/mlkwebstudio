@@ -5,11 +5,14 @@ description: "Tuto Google Search Console pas à pas : validez votre site, envoy
 slug: "tuto-google-search-console"
 translationKey: "google-search-console-tutorial"
 date: 2026-10-17T08:01:00+02:00
-lastmod: 2026-10-17T08:01:00+02:00
+lastmod: 2027-01-01T06:55:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Les rapports de la Search Console sur l’IA générative ne montraient que les impressions ; depuis le 1er décembre 2026, ils affichent aussi les clics et le taux de clics."
 category: "seo"
 article_type: "tutorial"
 keywords: ["tuto Google Search Console", "comment utiliser Google Search Console", "ajouter un site à la Search Console", "rapport Performances Search Console", "indexation Search Console", "Bing Webmaster Tools"]
-summary: "Pour utiliser Google Search Console, ajoutez votre site en propriété Domaine, validez-la avec un enregistrement TXT dans votre DNS, envoyez votre sitemap et inspectez vos pages clés. Lisez ensuite chaque mois les rapports Performances (clics, impressions, CTR, position) et Pages (ce que Google a écarté, et pourquoi). Depuis le 31 août 2026, des rapports sur l’IA générative montrent aussi vos impressions dans les Aperçus IA et le Mode IA, sans les clics."
+summary: "Pour utiliser Google Search Console, ajoutez votre site en propriété Domaine, validez-la avec un enregistrement TXT dans votre DNS, envoyez votre sitemap et inspectez vos pages clés. Lisez ensuite chaque mois les rapports Performances (clics, impressions, CTR, position) et Pages (ce que Google a écarté, et pourquoi). Depuis le 31 août 2026, des rapports sur l’IA générative montrent aussi vos impressions dans les Aperçus IA et le Mode IA, et depuis le 1er décembre 2026 vos clics."
 cover: "google-search-console-tutorial"
 cover_alt: "Rapport Performances de Google Search Console ouvert dans un navigateur"
 related: ["get-website-indexed-google", "on-page-seo-checklist", "track-ai-traffic", "google-ai-overviews-ai-mode", "how-long-does-seo-take"]
@@ -173,7 +176,7 @@ Gardez le sens des priorités. Dans le travail SEO que j’ai fait pour Pilotech
 
 Google a annoncé le 3 juin 2026 des [rapports sur l’IA générative dans la Search Console](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports) (en anglais), et tous les sites y ont accès depuis le 31 août 2026. Ils se trouvent avec les autres rapports **Performances** : l’un pour la recherche, qui couvre les Aperçus IA (AI Overviews) et le Mode IA (AI Mode), l’autre pour Discover. Lisez-les en connaissant leurs limites :
 
-- Ils ne comptent **que des impressions**, par page, pays, appareil et date : ni clics, ni CTR, ni position, ni requêtes.
+- Ils comptent **les impressions, les clics et le CTR** par page, pays, appareil et date (les clics et le CTR depuis le 1er décembre 2026), mais ni position, ni requêtes.
 - Ces impressions figurent déjà dans le type de recherche **Web** du rapport principal : n’additionnez pas les deux. Les clics venus du Mode IA, eux, sont comptés dans Web depuis juin 2025.
 
 En France, les Aperçus IA et le Mode IA ne sont arrivés que le 22 juillet 2026 : les recherches faites depuis la France n’alimentent ces rapports que depuis cette date.
@@ -201,7 +204,7 @@ Bing Webmaster Tools est l’équivalent de la Search Console chez Microsoft. Bi
 Deux fonctions méritent d’être connues :
 
 - **IndexNow** prévient les moteurs de recherche dès qu’une page est ajoutée, modifiée ou supprimée. Bing, Yandex, Seznam, Naver et Yep l’utilisent ; Google, non ([FAQ IndexNow](https://www.indexnow.org/faq), en anglais). Certaines plateformes et extensions SEO envoient ces notifications pour vous.
-- **AI Performance**, en préversion publique depuis février 2026, compte combien de fois Copilot et les résumés IA de Bing citent vos pages et liste les requêtes d’ancrage (grounding queries), c’est-à-dire les recherches que l’IA a lancées avant de répondre. Comme le rapport de Google, il ne donne pas de clics, et ses données sont échantillonnées.
+- **AI Performance**, en préversion publique depuis février 2026, compte combien de fois Copilot et les résumés IA de Bing citent vos pages et liste les requêtes d’ancrage (grounding queries), c’est-à-dire les recherches que l’IA a lancées avant de répondre. Contrairement au rapport de Google, qui affiche les clics depuis décembre 2026, il ne donne pas de clics, et ses données sont échantillonnées.
 
 {{< screenshot id="google-search-console-tutorial-10" alt="Écran d’ajout de site de Bing Webmaster Tools avec l’option d’import depuis Google Search Console" >}}
 
