@@ -8,7 +8,7 @@ date: 2026-10-17T08:17:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "PHP 8.2 ne reçoit plus de correctifs de sécurité depuis le 31 décembre 2026 : passez à PHP 8.3 ou plus récent."
+    note: "PHP 8.2 allait perdre ses correctifs de sécurité ; c’est le cas depuis le 31 décembre 2026 : passez à PHP 8.3 ou plus récent."
 category: "websites"
 article_type: "guide"
 keywords: ["maintenance site internet", "prix maintenance site internet", "contrat de maintenance site web", "maintenance WordPress", "entretien site internet"]

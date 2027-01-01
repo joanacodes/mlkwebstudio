@@ -8,7 +8,7 @@ date: 2026-10-17T09:26:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Les frais de Google sur les annonces diffusées en France passent de 2 % à 3 % au 1er janvier 2027."
+    note: "Les frais de Google sur les annonces diffusées en France étaient de 2 % ; ils sont de 3 % depuis le 1er janvier 2027."
 category: "marketing"
 article_type: "comparison"
 keywords: ["Google Ads ou Facebook Ads", "Google Ads vs Facebook Ads", "SEA ou SMA", "publicité Facebook ou Google", "LinkedIn Ads ou Facebook Ads", "budget minimum TikTok Ads"]

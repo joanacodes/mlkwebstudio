@@ -8,7 +8,7 @@ date: 2026-10-17T09:43:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Ajout de Fable 5.2 (9 novembre 2026) et de la formule Ultra."
+    note: "Le modèle le plus performant d’Anthropic était Fable 5.1 ; depuis le 9 novembre 2026, c’est Fable 5.2. La formule Max 20x à 200 $ s’appelle désormais Ultra."
 category: "ai-automation"
 article_type: "pillar"
 keywords: ["IA pour TPE PME", "intelligence artificielle TPE", "IA PME", "automatisation TPE PME", "outils IA entreprise", "IA générative TPE"]

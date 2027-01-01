@@ -8,7 +8,7 @@ date: 2026-10-18T22:12:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Loi française de transposition de NIS2, promulguée le 23 décembre 2026, ajoutée."
+    note: "La France n’avait pas encore voté sa loi NIS2 ; elle l’a promulguée le 23 décembre 2026 (loi n° 2026-1234)."
 category: "cybersecurity"
 article_type: "guide"
 keywords: ["questionnaire de sécurité fournisseur", "questionnaire sécurité grand compte", "évaluation cybersécurité fournisseur", "plan d’assurance sécurité", "NIS2 fournisseurs", "questionnaire sécurité PME"]

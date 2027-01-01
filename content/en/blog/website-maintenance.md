@@ -8,7 +8,7 @@ date: 2026-10-17T08:17:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "PHP 8.2 stopped receiving security fixes on 31 December 2026: move to PHP 8.3 or later."
+    note: "PHP 8.2 was about to lose its security fixes; it lost them on 31 December 2026, so move to PHP 8.3 or later."
 category: "websites"
 article_type: "guide"
 keywords: ["website maintenance", "website maintenance cost", "what does website maintenance include", "WordPress maintenance", "website maintenance checklist"]

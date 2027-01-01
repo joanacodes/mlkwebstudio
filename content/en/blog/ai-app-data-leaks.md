@@ -8,7 +8,7 @@ date: 2026-10-18T22:48:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Supabase now plans to retire its legacy API keys in early 2027."
+    note: "Supabase planned to retire its legacy API keys by the end of 2026; it now plans early 2027."
 category: "mobile-apps"
 article_type: "tutorial"
 keywords: ["Supabase row level security", "Supabase RLS", "Firebase security rules", "Firebase test mode", "vibe coding security", "Lovable Supabase security"]

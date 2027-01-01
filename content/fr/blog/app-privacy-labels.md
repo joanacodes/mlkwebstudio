@@ -8,7 +8,7 @@ date: 2026-10-18T22:54:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "État du Digital Omnibus mis à jour : les États membres ont arrêté leur position le 21 octobre 2026."
+    note: "Digital Omnibus : les États membres n’avaient pas encore arrêté leur position ; c’est fait depuis le 21 octobre 2026. Le texte n’est toujours pas adopté."
 category: "mobile-apps"
 article_type: "tutorial"
 keywords: ["RGPD application mobile", "étiquettes de confidentialité App Store", "section Sécurité des données Google Play", "consentement application mobile", "App Tracking Transparency", "recommandation CNIL applications mobiles"]

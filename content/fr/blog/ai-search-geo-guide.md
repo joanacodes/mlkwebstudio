@@ -8,7 +8,7 @@ date: 2026-10-17T09:51:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA ne montrait que les impressions ; depuis le 1er décembre 2026, il affiche aussi les clics et le taux de clics."
 category: "aio"
 article_type: "pillar"
 keywords: ["référencement IA", "GEO", "optimisation pour les moteurs génératifs", "référencement sur les IA", "SEO IA", "comment fonctionnent les moteurs de recherche IA"]

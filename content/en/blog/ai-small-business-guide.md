@@ -8,7 +8,7 @@ date: 2026-10-17T09:43:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Fable 5.2 (9 November 2026) and the Ultra plan added."
+    note: "Anthropic's most capable model was Fable 5.1; since 9 November 2026 it is Fable 5.2. The $200 Max 20x plan is now called Ultra."
 category: "ai-automation"
 article_type: "pillar"
 keywords: ["AI for small business", "AI tools for small business", "how to use AI in a small business", "small business automation", "AI automation for small business"]

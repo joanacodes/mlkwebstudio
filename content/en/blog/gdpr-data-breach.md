@@ -8,7 +8,7 @@ date: 2026-10-18T21:30:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "France's NIS2 law, enacted on 23 December 2026 (loi n° 2026-1234), added."
+    note: "France had not passed its NIS2 law yet; it did on 23 December 2026 (loi n° 2026-1234)."
 category: "gdpr"
 article_type: "guide"
 keywords: ["GDPR data breach notification", "personal data breach 72 hours", "report a data breach to the ICO", "GDPR Article 33", "data breach response plan", "notify individuals of a data breach"]

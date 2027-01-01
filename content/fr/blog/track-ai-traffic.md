@@ -8,7 +8,7 @@ date: 2026-10-17T08:31:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA ne montrait que les impressions ; depuis le 1er décembre 2026, il affiche aussi les clics et le taux de clics."
 category: "aio"
 article_type: "tutorial"
 keywords: ["trafic IA Google Analytics", "trafic ChatGPT Google Analytics", "canal AI Assistant GA4", "trafic IA GA4", "groupe de canaux personnalisé GA4", "Microsoft Clarity trafic IA"]

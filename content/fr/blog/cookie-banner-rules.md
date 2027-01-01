@@ -8,7 +8,7 @@ date: 2026-10-18T21:06:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Digital Omnibus : les États membres ont arrêté leur position le 21 octobre 2026 ; le Parlement européen pas encore."
+    note: "Digital Omnibus : les États membres n’avaient pas encore arrêté leur position ; c’est fait depuis le 21 octobre 2026. Le Parlement européen n’a pas encore arrêté la sienne : les règles actuelles s’appliquent toujours."
 category: "gdpr"
 article_type: "guide"
 keywords: ["bandeau cookies CNIL", "bandeau cookies obligatoire", "consentement cookies RGPD", "bouton tout refuser cookies", "mesure d’audience exemptée CNIL", "Consent Mode v2"]

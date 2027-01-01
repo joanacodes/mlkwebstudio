@@ -8,7 +8,7 @@ date: 2026-10-18T22:12:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "France's NIS2 law, enacted on 23 December 2026, added."
+    note: "France had not passed its NIS2 law yet; it did on 23 December 2026 (loi n° 2026-1234)."
 category: "cybersecurity"
 article_type: "guide"
 keywords: ["vendor security questionnaire", "how to answer a security questionnaire", "supplier security questionnaire", "third-party risk questionnaire", "Cyber Essentials for suppliers", "security trust pack"]

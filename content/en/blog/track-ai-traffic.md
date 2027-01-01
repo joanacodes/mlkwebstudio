@@ -8,7 +8,7 @@ date: 2026-10-17T08:31:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
+    note: "Search Console's report on AI Overviews and AI Mode used to show impressions only; since 1 December 2026 it also shows clicks and click-through rate."
 category: "aio"
 article_type: "tutorial"
 keywords: ["track AI traffic in GA4", "ChatGPT traffic in Google Analytics", "GA4 AI Assistant channel", "AI referral traffic", "GA4 custom channel group", "Microsoft Clarity AI channel"]

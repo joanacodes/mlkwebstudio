@@ -8,7 +8,7 @@ date: 2026-10-18T23:42:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "NIS2 : loi française du 23 décembre 2026 ajoutée."
+    note: "La France n’avait pas encore voté sa loi NIS2 ; elle l’a promulguée le 23 décembre 2026 (loi n° 2026-1234)."
 category: "cybersecurity"
 article_type: "pillar"
 keywords: ["cybersécurité TPE PME", "cybersécurité petite entreprise", "sécurité informatique entreprise", "cybersécurité petites équipes", "hameçonnage", "guide ANSSI TPE PME"]

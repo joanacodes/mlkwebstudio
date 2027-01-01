@@ -8,7 +8,7 @@ date: 2026-10-18T23:42:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "NIS2: France's law of 23 December 2026 added; UK Bill: final text agreed, awaiting Royal Assent."
+    note: "France had not passed its NIS2 law yet; it did on 23 December 2026. The UK Bill was before the House of Lords; it now awaits Royal Assent."
 category: "cybersecurity"
 article_type: "pillar"
 keywords: ["cyber security for small business", "small business cyber security checklist", "cyber security basics", "cyber security for small teams", "Cyber Essentials", "phishing"]

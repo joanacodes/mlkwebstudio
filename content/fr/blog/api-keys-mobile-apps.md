@@ -8,7 +8,7 @@ date: 2026-10-18T22:51:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Firebase AI Logic : App Check imposé dans tous les projets depuis le 2 novembre 2026 ; report impossible après le 21 janvier 2027."
+    note: "Firebase allait imposer App Check pour Firebase AI Logic ; c’est le cas depuis le 2 novembre 2026, et aucun report n’est possible après le 21 janvier 2027."
 category: "mobile-apps"
 article_type: "guide"
 keywords: ["clé API application mobile", "sécuriser une clé API", "cacher une clé API", "clé API OpenAI application", "proxy clé API", "Firebase App Check"]

@@ -8,7 +8,7 @@ date: 2026-10-18T22:15:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "France's transposition law (loi n° 2026-1234 of 23 December 2026) and the UK Bill's last stage before Royal Assent added."
+    note: "France had not passed its NIS2 law yet; it did on 23 December 2026 (loi n° 2026-1234). The UK Bill was before the House of Lords; both Houses have now agreed its final text, and it awaits Royal Assent."
 category: "cybersecurity"
 article_type: "guide"
 keywords: ["NIS2 small business", "does NIS2 apply to my company", "NIS2 scope", "NIS2 supply chain security", "NIS2 essential and important entities", "NIS2 UK"]

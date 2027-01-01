@@ -8,7 +8,7 @@ date: 2026-10-17T08:00:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Mises à jour principales de Google en 2026 (mars, mai, novembre et décembre) et clics désormais affichés dans le rapport IA de la Search Console."
+    note: "Les mises à jour principales de Google en 2026 étaient celles de mars et de mai quand j’ai écrit cet article ; deux autres ont suivi, en novembre et en décembre. Le rapport IA de la Search Console ne montrait que les impressions ; depuis le 1er décembre 2026, il affiche aussi les clics."
 category: "seo"
 article_type: "guide"
 keywords: ["combien de temps pour être référencé sur Google", "délai référencement Google", "délai indexation Google", "combien de temps pour que le SEO fonctionne", "temps de référencement naturel"]

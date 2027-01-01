@@ -8,7 +8,7 @@ date: 2026-10-17T09:44:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Canva Pro's US price (US$144 a year) and how Fable is billed on Claude Pro updated."
+    note: "Canva Pro cost US$120 a year in the US; it now costs US$144. The Fable model paid on top of Claude Pro was Fable 5.1; it is now Fable 5.2."
 category: "tools"
 article_type: "pillar"
 keywords: ["small business marketing tools", "marketing tools for small business", "free marketing tools for small business", "best tools for small business", "small business software stack"]

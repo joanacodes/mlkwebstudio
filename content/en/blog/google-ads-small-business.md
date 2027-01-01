@@ -8,7 +8,7 @@ date: 2026-10-17T09:23:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Google's fee on ads shown in France rose from 2% to 3% on 1 January 2027."
+    note: "Google's fee on ads shown in France was 2%; it is 3% since 1 January 2027."
 category: "marketing"
 article_type: "guide"
 keywords: ["Google Ads for small business", "Google Ads basics", "how much does Google Ads cost", "Google Ads budget", "Quality Score", "negative keywords"]

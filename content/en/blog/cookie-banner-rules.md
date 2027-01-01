@@ -8,7 +8,7 @@ date: 2026-10-18T21:06:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Digital Omnibus: EU governments agreed their position on 21 October 2026; the European Parliament has not yet agreed its own."
+    note: "Digital Omnibus: EU governments had not agreed their position yet; they did on 21 October 2026. The European Parliament has not agreed its own, so today's rules still apply."
 category: "gdpr"
 article_type: "guide"
 keywords: ["cookie banner requirements", "cookie consent rules", "CNIL cookie guidelines", "PECR cookie rules", "reject all cookies button", "Google Consent Mode v2"]

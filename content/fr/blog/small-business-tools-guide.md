@@ -8,7 +8,7 @@ date: 2026-10-17T09:44:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Facturation de Fable avec Claude Pro mise à jour."
+    note: "Le modèle Fable payé en plus de Claude Pro était Fable 5.1 ; c’est désormais Fable 5.2."
 category: "tools"
 article_type: "pillar"
 keywords: ["outils numériques TPE", "outils marketing TPE", "outils numériques petite entreprise", "logiciels gratuits TPE", "outils digitaux entreprise"]
