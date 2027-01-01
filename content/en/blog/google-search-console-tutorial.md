@@ -5,11 +5,14 @@ description: "How to use Google Search Console step by step: verify your site, s
 slug: "how-to-use-google-search-console"
 translationKey: "google-search-console-tutorial"
 date: 2026-10-17T08:01:00+02:00
-lastmod: 2026-10-17T08:01:00+02:00
+lastmod: 2027-01-01T06:55:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Search Console's generative AI reports used to show impressions only; since 1 December 2026 they also show clicks and click-through rate."
 category: "seo"
 article_type: "tutorial"
 keywords: ["how to use Google Search Console", "Google Search Console tutorial", "Search Console Performance report", "Page indexing report", "Search Console AI Overviews report", "Bing Webmaster Tools"]
-summary: "To use Google Search Console, add your site as a Domain property, verify it with a TXT record in your DNS, submit your sitemap and inspect your key pages. Then read two reports every month: Performance (clicks, impressions, CTR, position) and Page indexing (which pages Google left out, and why). Since 31 August 2026, generative AI reports also show your impressions in AI Overviews and AI Mode, without clicks."
+summary: "To use Google Search Console, add your site as a Domain property, verify it with a TXT record in your DNS, submit your sitemap and inspect your key pages. Then read two reports every month: Performance (clicks, impressions, CTR, position) and Page indexing (which pages Google left out, and why). Since 31 August 2026, generative AI reports also show your impressions in AI Overviews and AI Mode, and since 1 December 2026 your clicks too."
 cover: "google-search-console-tutorial"
 cover_alt: "Google Search Console Performance report open in a browser window"
 related: ["get-website-indexed-google", "on-page-seo-checklist", "track-ai-traffic", "google-ai-overviews-ai-mode", "how-long-does-seo-take"]
@@ -173,7 +176,7 @@ Keep your priorities straight, though. In the SEO work I did for Pilotech, techn
 
 Google announced [generative AI reports for Search Console](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports) on 3 June 2026, and every site has had them since 31 August 2026. They sit with the other **Performance** reports: one for Search, covering AI Overviews and AI Mode, and one for Discover. Read them knowing their limits:
 
-- They count **impressions only**, by page, country, device and date: no clicks, no CTR, no position and no queries.
+- They count **impressions, clicks and CTR** by page, country, device and date (clicks and CTR since 1 December 2026), but no position and no queries.
 - The same impressions already appear in the **Web** search type of the main report, so do not add the two together. Clicks from AI Mode have been counted under Web since June 2025.
 
 What they are good for is seeing which of your pages Google's AI features show, and how often. To become one of the cited sources, read {{< a key="google-ai-overviews-ai-mode" >}}how to get your site cited in AI Overviews and AI Mode{{< /a >}}; to measure the visits AI assistants send you, see {{< a key="track-ai-traffic" >}}how to track AI traffic{{< /a >}}.
@@ -199,7 +202,7 @@ Bing Webmaster Tools is Microsoft's version of Search Console. Bing had about 6%
 Two features are worth knowing:
 
 - **IndexNow** tells search engines the moment a page is added, changed or deleted. Bing, Yandex, Seznam, Naver and Yep use it; Google does not ([IndexNow FAQ](https://www.indexnow.org/faq)). Some platforms and SEO plugins send these notifications for you.
-- **AI Performance**, in public preview since February 2026, counts how often Copilot and Bing's AI summaries cite your pages, and lists the grounding queries: the searches the AI ran before answering. Like Google's report, it shows no clicks, and the data is sampled.
+- **AI Performance**, in public preview since February 2026, counts how often Copilot and Bing's AI summaries cite your pages, and lists the grounding queries: the searches the AI ran before answering. Unlike Google's report, which has shown clicks since December 2026, it shows no clicks, and the data is sampled.
 
 {{< screenshot id="google-search-console-tutorial-10" alt="Bing Webmaster Tools screen for adding a site, with the option to import sites from Google Search Console" >}}
 
