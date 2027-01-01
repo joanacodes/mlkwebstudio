@@ -5,7 +5,10 @@ description: "GEO vs SEO : ce qui change quand vos clients interrogent ChatGPT 
 slug: "geo-vs-seo-difference"
 translationKey: "geo-vs-seo"
 date: 2026-10-17T08:24:00+02:00
-lastmod: 2026-10-17T08:24:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
 category: "aio"
 article_type: "opinion"
 keywords: ["GEO vs SEO", "différence entre GEO et SEO", "GEO ou SEO", "SEO et GEO", "AEO vs SEO"]
@@ -84,7 +87,7 @@ Ce que les autres sites disent de vous semble peser lourd dans le choix des noms
 
 Le SEO dispose d’une mesure gratuite correcte : la Search Console affiche vos clics, vos requêtes et vos positions. Pour la recherche par IA, ce n’est pas encore le cas :
 
-- Le rapport sur l’IA générative de la Search Console, ouvert à tous les sites depuis le 31 août 2026, n’affiche que des impressions, sans clics ni requêtes ([annonce de Google](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports?hl=fr)).
+- Le rapport sur l’IA générative de la Search Console, ouvert à tous les sites depuis le 31 août 2026, affiche aussi les clics et le taux de clics depuis le 1er décembre 2026, mais toujours pas les requêtes ([annonce de Google](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights?hl=fr)).
 - Le canal AI Assistant ajouté à GA4 en mai 2026 compte les visites venues d’assistants comme ChatGPT, mais pas celles des Aperçus IA ni du Mode IA, qui se fondent dans la recherche naturelle de Google.
 - Bing Webmaster Tools indique combien de fois Copilot et les résumés IA de Bing citent vos pages, et les requêtes lancées par l’IA avant de les citer, mais pas les clics.
 - ChatGPT ajoute `utm_source=chatgpt.com` à ses liens, mais à partir du 9 octobre 2026, beaucoup de visites venues de ChatGPT sont arrivées sans ce marqueur ni référent, et GA4 les a rangées dans le canal Direct.
@@ -108,7 +111,7 @@ Si j’ai une conviction en marketing, c’est celle-ci : on se laisse facileme
 Si l’on vous propose quand même un forfait GEO, posez quatre questions avant de signer :
 
 1. Qu’allez-vous changer qu’un bon référencement ne couvre pas déjà ?
-2. Qu’allez-vous mesurer, et avec quel outil, sachant que Google ne donne que des impressions pour l’IA ?
+2. Qu’allez-vous mesurer, et avec quel outil, sachant que Google donne les impressions et les clics de l’IA, mais pas les requêtes ?
 3. Garantissez-vous des citations ? Si la réponse est oui, passez votre chemin.
 4. Allez-vous mettre par écrit ce qu’il faut attendre, et dans quel délai ?
 

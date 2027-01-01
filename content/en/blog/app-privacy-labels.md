@@ -5,7 +5,10 @@ description: "How to fill in App Store privacy labels and Google Play's Data saf
 slug: "app-store-privacy-labels"
 translationKey: "app-privacy-labels"
 date: 2026-10-18T22:54:00+02:00
-lastmod: 2026-10-18T22:54:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Digital Omnibus status updated: EU governments agreed their position on 21 October 2026."
 category: "mobile-apps"
 article_type: "tutorial"
 keywords: ["App Store privacy labels", "Google Play Data safety section", "App Store Connect App Privacy", "app GDPR consent", "App Tracking Transparency", "privacy manifest"]
@@ -137,7 +140,7 @@ One trap: the phone's permission pop-ups are not consent. The CNIL says a system
 
 {{< callout type="warning" >}}Test your consent screen: install a fresh copy, refuse everything, then check in your SDKs' debug mode that no analytics or advertising event leaves the phone.{{< /callout >}}
 
-As of 19 October 2026, the EU's Digital Omnibus proposal would add exceptions to these consent rules, but EU governments haven't agreed their position yet: build for the current rules.
+The EU's Digital Omnibus proposal would add exceptions to these consent rules, but it is not law: EU governments agreed their position on 21 October 2026 and the European Parliament has not yet agreed its own, so build for the current rules.
 
 ## Step 6: Apple's tracking prompt (ATT), if you track
 

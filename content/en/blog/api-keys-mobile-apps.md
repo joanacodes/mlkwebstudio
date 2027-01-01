@@ -5,7 +5,10 @@ description: "API key security in a mobile app: why OpenAI, Claude or Stripe sec
 slug: "api-key-security-mobile-app"
 translationKey: "api-keys-mobile-apps"
 date: 2026-10-18T22:51:00+02:00
-lastmod: 2026-10-18T22:51:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Firebase AI Logic: App Check enforced in all projects since 2 November 2026; delays end on 21 January 2027."
 category: "mobile-apps"
 article_type: "guide"
 keywords: ["API key security mobile app", "API key in mobile app", "hide API key in app", "OpenAI API key mobile app", "backend proxy API key", "Firebase App Check"]
@@ -141,7 +144,7 @@ Once the key sits behind your function, the function is the door to protect:
 
 Use separate keys for development and production too. Anthropic lets you set an expiry date when you create a key and suggests rotating keys on a schedule, for example every 90 days.
 
-{{< callout type="warning" >}}**Firebase AI Logic users:** as of 19 October 2026, Firebase says App Check enforcement will be required to use Firebase AI Logic from **2 November 2026**; requests without a valid App Check token will be blocked, including from app versions with no production attestation provider ([Firebase documentation](https://firebase.google.com/docs/ai-logic/app-check)). If you set it up before early July 2026, enforcement may not be on for your project yet: add App Check to the app and ship the update before that date.{{< /callout >}}
+{{< callout type="warning" >}}**Firebase AI Logic users:** since **2 November 2026**, Firebase enforces App Check for Firebase AI Logic in all projects: requests without a valid App Check token are blocked, including from app versions with no production attestation provider ([Firebase documentation](https://firebase.google.com/docs/ai-logic/app-check)). Projects that delayed enforcement can only do so until **21 January 2027**: add App Check to the app and ship the update now.{{< /callout >}}
 
 ## Keep keys out of your code repository
 

@@ -5,7 +5,10 @@ description: "Tutoriel API Claude : créer votre clé dans la Claude Console, l
 slug: "api-claude-tutoriel"
 translationKey: "claude-api-tutorial"
 date: 2026-10-17T09:03:00+02:00
-lastmod: 2026-10-17T09:03:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Modèles et prix mis à jour avec Claude Opus 5.6, Sonnet 5.6 et Fable 5.2 (prix d’Anthropic au 1er janvier 2027) ; les exemples de code utilisent claude-opus-5-6 ; crédits API des formules Max, Ultra et Team ajoutés."
 category: "ai-automation"
 article_type: "tutorial"
 keywords: ["API Claude", "clé API Claude", "API Anthropic", "tutoriel API Claude", "prix API Claude", "Claude Console"]
@@ -52,7 +55,7 @@ Les prix s’entendent par million de tokens, avec un tarif pour l’entrée (ce
 | Comment on paie | Un abonnement : Free, Pro, Max, Team ou Enterprise | Au token, sur des crédits achetés à l’avance |
 | Où on la gère | Les réglages de claude.ai | platform.claude.com |
 
-L’abonnement Claude Pro n’inclut pas l’usage de l’API. Les forfaits Max font exception : d’après la page des offres d’Anthropic, ils incluent de 100 à 200 $ de crédits API par mois. Si vous voulez seulement discuter, rédiger ou faire des recherches avec Claude, vous n’avez pas besoin de l’API : mon comparatif {{< a key="claude-vs-chatgpt" >}}Claude ou ChatGPT{{< /a >}} porte sur les applications. L’API sert le jour où c’est un outil, et non une personne, qui pose les questions.
+L’abonnement Claude Pro n’inclut pas l’usage de l’API. Les forfaits Max, Ultra et Team font exception : d’après la page d’Anthropic sur les crédits API, ils incluent 100 $ par mois avec Max, 200 $ avec Ultra et jusqu’à 500 $ avec Team, partagés entre les sièges. Si vous voulez seulement discuter, rédiger ou faire des recherches avec Claude, vous n’avez pas besoin de l’API : mon comparatif {{< a key="claude-vs-chatgpt" >}}Claude ou ChatGPT{{< /a >}} porte sur les applications. L’API sert le jour où c’est un outil, et non une personne, qui pose les questions.
 
 ## Étape 1 : créer votre compte sur la Claude Console
 
@@ -129,7 +132,7 @@ curl https://api.anthropic.com/v1/messages \
   -H "x-api-key: $ANTHROPIC_API_KEY" \
   -H "anthropic-version: 2023-06-01" \
   -d '{
-    "model": "claude-opus-5-5",
+    "model": "claude-opus-5-6",
     "max_tokens": 1000,
     "messages": [
       {"role": "user", "content": "Propose trois objets d’email pour annoncer nos nouveaux horaires d’ouverture."}
@@ -143,7 +146,7 @@ Ligne par ligne :
 - `x-api-key` : votre clé, lue dans la variable, pour qu’elle n’apparaisse jamais dans la commande.
 - `anthropic-version: 2023-06-01` : la version du format de l’API, obligatoire dans chaque requête (rien à voir avec l’âge du modèle).
 - `content-type` : le corps de la requête est en JSON.
-- `model` : le modèle qui répond ; Anthropic recommande de commencer par `claude-opus-5-5`.
+- `model` : le modèle qui répond ; Anthropic recommande de commencer par `claude-opus-5-6`.
 - `max_tokens` : le nombre maximal de tokens que Claude peut produire, réflexion comprise. Au-delà, la réponse est coupée.
 - `messages` : la conversation, ici un seul message de votre part (`user`).
 
@@ -154,7 +157,7 @@ La réponse arrive en JSON. En version abrégée :
   "id": "msg_...",
   "type": "message",
   "role": "assistant",
-  "model": "claude-opus-5-5",
+  "model": "claude-opus-5-6",
   "content": [
     {"type": "text", "text": "..."}
   ],
@@ -187,7 +190,7 @@ import anthropic
 client = anthropic.Anthropic()  # lit ANTHROPIC_API_KEY
 
 message = client.messages.create(
-    model="claude-opus-5-5",
+    model="claude-opus-5-6",
     max_tokens=1000,
     messages=[
         {
@@ -210,25 +213,25 @@ Lancez-le avec `python quickstart.py` (`py quickstart.py` sur Windows). Les obje
 
 ## Quel modèle choisir, et combien coûte l’API Claude
 
-Pour changer de modèle, il suffit de changer une ligne, la valeur `model`. Voici les quatre modèles actuels, aux prix d’Anthropic au moment où j’écris (octobre 2026) :
+Pour changer de modèle, il suffit de changer une ligne, la valeur `model`. Voici les quatre modèles actuels, aux prix d’Anthropic au 1er janvier 2027 :
 
 | Modèle | Valeur de `model` | Entrée, par million de tokens | Sortie, par million de tokens | Usage suggéré par Anthropic |
 |---|---|---|---|---|
-| Claude Fable 5.1 | `claude-fable-5-1` | 10 $ | 50 $ | Raisonnement exigeant, longues tâches en plusieurs étapes |
-| Claude Opus 5.5 | `claude-opus-5-5` | 4 $ | 20 $ | Le point de départ en cas de doute |
-| Claude Sonnet 5.5 | `claude-sonnet-5-5` | 2 $ | 10 $ | Le meilleur équilibre entre vitesse et intelligence |
+| Claude Fable 5.2 | `claude-fable-5-2` | 8 $ | 40 $ | Raisonnement exigeant, longues tâches en plusieurs étapes |
+| Claude Opus 5.6 | `claude-opus-5-6` | 4 $ | 20 $ | Le point de départ en cas de doute |
+| Claude Sonnet 5.6 | `claude-sonnet-5-6` | 2 $ | 10 $ | Le meilleur équilibre entre vitesse et intelligence |
 | Claude Haiku 5.5 | `claude-haiku-5-5` | 0,10 $ | 0,50 $ | Gros volumes et réponses rapides : tri, extraction |
 
 Les prix de Haiku valent pour les prompts jusqu’à 100 000 tokens ; au-delà, ils passent à 0,50 $ et 2,50 $.
 
-Pour estimer un coût, multipliez. Mettons qu’une requête envoie 500 tokens (l’email d’un client et vos consignes) et en reçoive 300 (un brouillon de réponse). Avec Opus 5.5, cela donne 500 × 4 $ / 1 000 000 + 300 × 20 $ / 1 000 000 = 0,008 $, soit environ 8 $ pour mille réponses. Les mêmes mille réponses coûtent environ 0,20 $ avec Haiku 5.5 et 20 $ avec Fable 5.1. Sur Opus 5.5 et Fable 5.1, la réflexion est toujours active : le modèle décide combien de temps il raisonne avant de répondre, et ce raisonnement est facturé comme des tokens de sortie. Vérifiez `usage` sur de vraies requêtes avant de vous fier à une estimation.
+Pour estimer un coût, multipliez. Mettons qu’une requête envoie 500 tokens (l’email d’un client et vos consignes) et en reçoive 300 (un brouillon de réponse). Avec Opus 5.6, cela donne 500 × 4 $ / 1 000 000 + 300 × 20 $ / 1 000 000 = 0,008 $, soit environ 8 $ pour mille réponses. Les mêmes mille réponses coûtent environ 0,20 $ avec Haiku 5.5 et 16 $ avec Fable 5.2. Sur Opus 5.6, Sonnet 5.6 et Fable 5.2, la réflexion est toujours active : le modèle décide combien de temps il raisonne avant de répondre, et ce raisonnement est facturé comme des tokens de sortie. Vérifiez `usage` sur de vraies requêtes avant de vous fier à une estimation.
 
-Dans mon travail, Claude, et Fable 5.1 en particulier, s’est montré extrêmement précis. Fable coûte deux fois et demie plus cher qu’Opus 5.5 : commencez avec Opus 5.5, puis passez la ligne `model` à `claude-fable-5-1` pour les requêtes où une erreur vous coûterait plus que la différence.
+Dans mon travail, Claude, et Fable 5.1 en particulier, s’est montré extrêmement précis. Fable 5.2 coûte deux fois plus cher qu’Opus 5.6 : commencez avec Opus 5.6, puis passez la ligne `model` à `claude-fable-5-2` pour les requêtes où une erreur vous coûterait plus que la différence.
 
 Deux réductions à connaître dès le départ :
 
 - **La Batch API** divise par deux le prix de l’entrée et de la sortie pour les requêtes qui peuvent attendre : vous envoyez un lot, puis vous récupérez les résultats plus tard. Réécrire une centaine de fiches produits pendant la nuit en est l’exemple type.
-- **Le prompt caching** (mise en cache) garde en mémoire les consignes que vous renvoyez à chaque requête. Leur écriture en cache coûte un peu plus qu’une entrée normale ; leur relecture coûte 5 % du prix normal de l’entrée sur Opus 5.5 et Sonnet 5.5.
+- **Le prompt caching** (mise en cache) garde en mémoire les consignes que vous renvoyez à chaque requête. Leur écriture en cache coûte un peu plus qu’une entrée normale ; leur relecture coûte 5 % du prix normal de l’entrée sur Opus 5.6 et Sonnet 5.6.
 
 ## Les erreurs courantes et comment les corriger
 

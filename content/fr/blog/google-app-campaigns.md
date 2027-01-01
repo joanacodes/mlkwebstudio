@@ -5,7 +5,10 @@ description: "Campagne Google Ads pour application : où s’affichent les anno
 slug: "campagne-google-ads-application"
 translationKey: "google-app-campaigns"
 date: 2026-10-18T22:39:00+02:00
-lastmod: 2026-10-18T22:39:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Les frais de Google sur les annonces diffusées en France passent de 2 % à 3 % au 1er janvier 2027."
 category: "mobile-apps"
 article_type: "guide"
 keywords: ["campagne Google Ads application", "campagnes pour applications Google Ads", "publicité application mobile Google", "CPI cible", "budget Google Ads application", "Universal App Campaigns"]
@@ -104,7 +107,7 @@ Les cibles du tableau sont des exemples pour montrer le calcul, pas des coûts c
 | 2 € par installation | 100 € | 3 040 € |
 | 8 € par inscription (CPA cible) | 80 € | 2 432 € |
 
-À ces montants, Google ajoute 2 % de frais sur les annonces diffusées en France (et 2 % sur celles diffusées au Royaume-Uni), plus la TVA selon votre situation.
+À ces montants, Google ajoute 3 % de frais sur les annonces diffusées en France depuis le 1er janvier 2027 (et 2 % sur celles diffusées au Royaume-Uni), plus la TVA selon votre situation.
 
 La règle marche aussi à l’envers : divisez votre budget quotidien par 50 pour trouver le CPI cible le plus élevé qu’il permet. Avec 20 € par jour, c’est 0,40 € par installation ; si les installations coûtent plus cher dans votre catégorie, la campagne aura sans doute du mal à dépenser et à apprendre.
 

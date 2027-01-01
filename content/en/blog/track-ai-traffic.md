@@ -5,11 +5,14 @@ description: "How to track AI traffic in GA4 step by step: the AI Assistant chan
 slug: "track-ai-traffic-ga4"
 translationKey: "track-ai-traffic"
 date: 2026-10-17T08:31:00+02:00
-lastmod: 2026-10-17T08:31:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
 category: "aio"
 article_type: "tutorial"
 keywords: ["track AI traffic in GA4", "ChatGPT traffic in Google Analytics", "GA4 AI Assistant channel", "AI referral traffic", "GA4 custom channel group", "Microsoft Clarity AI channel"]
-summary: "Since 13 May 2026, GA4 has grouped visits from assistants such as ChatGPT, Gemini and Claude into an AI Assistant channel, but that channel skips older data and Google's own AI Overviews and AI Mode. To track AI traffic in GA4 over a longer period, add a custom channel group with a source rule, then read Search Console's generative AI report (impressions only) and Clarity's AIPlatform channel. Finish by counting the enquiries these visits bring."
+summary: "Since 13 May 2026, GA4 has grouped visits from assistants such as ChatGPT, Gemini and Claude into an AI Assistant channel, but that channel skips older data and Google's own AI Overviews and AI Mode. To track AI traffic in GA4 over a longer period, add a custom channel group with a source rule, then read Search Console's generative AI report (impressions, and clicks since December 2026) and Clarity's AIPlatform channel. Finish by counting the enquiries these visits bring."
 cover: "track-ai-traffic"
 cover_alt: "Rising traffic chart with the words GA4 and Clarity over a blurred office"
 related: ["check-ai-visibility", "google-search-console-tutorial", "microsoft-clarity-tutorial", "google-ai-overviews-ai-mode", "get-recommended-by-chatgpt"]
@@ -38,7 +41,7 @@ AI assistants do not all send visitors the same way, so no single report sees ev
 | How the person met your site | What reaches your site | Where to measure it |
 |---|---|---|
 | A link in ChatGPT, Gemini, Claude, Copilot or Perplexity | A visit, with a referrer and sometimes a tag | GA4 and Microsoft Clarity |
-| A link in Google's AI Overviews or AI Mode | A visit from Google, counted as organic search | Search Console (impressions only) |
+| A link in Google's AI Overviews or AI Mode | A visit from Google, counted as organic search | Search Console (impressions and clicks) |
 | A citation in Copilot or Bing's AI summaries | Often no visit at all | Bing Webmaster Tools |
 | A recommendation acted on later | A call, a direct visit or a search for your name | Your own enquiry log |
 
@@ -116,13 +119,13 @@ Google announced [generative AI reports for Search Console](https://developers.g
 3. Filter on a country, such as the United Kingdom, if you only serve one market.
 4. For clicks, go back to the main **Performance** report: clicks from AI Overviews and AI Mode are counted in the **Web** search type (since June 2025 for AI Mode), mixed with ordinary results.
 
-Read these reports with their limits in mind. They count impressions only, with no clicks, click-through rate, position or queries, and those impressions are already included in the Web search type, so do not add the two together. To set up Search Console from scratch, follow my {{< a key="google-search-console-tutorial" >}}step-by-step guide to Google Search Console{{< /a >}}; to be cited more often, read {{< a key="google-ai-overviews-ai-mode" >}}how to get your site cited in AI Overviews and AI Mode{{< /a >}}.
+Read these reports with their limits in mind. Since 1 December 2026 they count clicks and click-through rate as well as impressions, but still show no position or queries, and these figures are already included in the Web search type, so do not add the two together. To set up Search Console from scratch, follow my {{< a key="google-search-console-tutorial" >}}step-by-step guide to Google Search Console{{< /a >}}; to be cited more often, read {{< a key="google-ai-overviews-ai-mode" >}}how to get your site cited in AI Overviews and AI Mode{{< /a >}}.
 
 {{< screenshot id="track-ai-traffic-07" alt="Search Console generative AI report for Search with impressions by page" >}}
 
 ### For Copilot: Bing Webmaster Tools
 
-Microsoft's counterpart is the **AI Performance** report in Bing Webmaster Tools, in public preview since February 2026 and open to any verified site. It counts how often Copilot and Bing's AI summaries cite your pages and lists the grounding queries, the searches the AI ran before answering. Like Google's report, it has no clicks, and its data is sampled. If your site is already in Search Console, Bing can import it, so there is nothing new to verify.
+Microsoft's counterpart is the **AI Performance** report in Bing Webmaster Tools, in public preview since February 2026 and open to any verified site. It counts how often Copilot and Bing's AI summaries cite your pages and lists the grounding queries, the searches the AI ran before answering. It shows no clicks, unlike Google's report since 1 December 2026, and its data is sampled. If your site is already in Search Console, Bing can import it, so there is nothing new to verify.
 
 {{< screenshot id="track-ai-traffic-08" alt="Bing Webmaster Tools AI Performance report with citations over time and grounding queries" >}}
 
@@ -157,7 +160,7 @@ Treat every AI figure as a minimum, for four reasons:
 
 - **Missing tags and referrers.** A visit with neither lands in Direct. From 9 October 2026, analytics firms reported a sharp fall in ChatGPT visits in GA4, by almost half on the sites one of them monitors, while Direct traffic rose: ChatGPT appears to have stopped tagging some of its links. OpenAI had announced no change when I wrote this. If your ChatGPT figures dropped that week, check Direct on the same landing pages before drawing conclusions.
 - **Cookie refusals.** Visitors who refuse analytics cookies on your banner are not counted in the usual way, in GA4 or in Clarity. A {{< a key="cookie-banner-setup" >}}banner set up with Consent Mode v2{{< /a >}} passes each visitor's choice to Google.
-- **Google's AI features.** Clicks from AI Overviews and AI Mode are mixed into organic search, and Search Console only shows their impressions.
+- **Google's AI features.** Clicks from AI Overviews and AI Mode are mixed into organic search; since 1 December 2026, Search Console's generative AI report counts them separately, with their impressions.
 - **People who never click.** They read your name in an answer, then call you or search for you a week later.
 
 None of this makes the figures useless. A trend over several months tells you whether assistants are sending you more people, even if each figure is an underestimate.

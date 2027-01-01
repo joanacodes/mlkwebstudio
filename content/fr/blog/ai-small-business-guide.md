@@ -5,7 +5,10 @@ description: "IA pour TPE et PME : les tâches à confier à Claude ou ChatGPT,
 slug: "ia-pour-tpe-pme"
 translationKey: "ai-small-business-guide"
 date: 2026-10-17T09:43:00+02:00
-lastmod: 2026-10-17T09:43:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Ajout de Fable 5.2 (9 novembre 2026) et de la formule Ultra."
 category: "ai-automation"
 article_type: "pillar"
 keywords: ["IA pour TPE PME", "intelligence artificielle TPE", "IA PME", "automatisation TPE PME", "outils IA entreprise", "IA générative TPE"]
@@ -99,7 +102,7 @@ Les deux principaux assistants ont une offre gratuite qui suffit pour tester une
 
 Anthropic affiche ses prix en dollars et facture en devise locale quand elle est prise en charge, taxes ajoutées ou incluses selon le pays : vérifiez le montant en euros au moment de payer. Les prix à jour sont sur la [page tarifs de Claude](https://claude.com/pricing) et la [page tarifs de ChatGPT](https://chatgpt.com/pricing/).
 
-Le modèle que je trouve le plus fiable, Fable 5.1, est le plus performant d’Anthropic. Avec Pro, il passe par les crédits d’utilisation, facturés au tarif de l’API en plus de l’abonnement ; les offres Max, à partir de 100 $ par mois, l’incluent dans des limites hebdomadaires. Claude n’affiche pas de publicité, et Anthropic a annoncé en février 2026 que cela ne changerait pas. ChatGPT reste le meilleur choix si vous voulez créer des images dans la conversation : la liste des fonctions de Claude ne comprend pas la génération d’images.
+Le modèle que je trouve le plus fiable, Fable 5.1, était le plus performant d’Anthropic quand j’ai écrit cet article ; depuis le 9 novembre 2026, c’est Fable 5.2, et Fable 5.1 est désormais un ancien modèle. Avec Pro, il passe par les crédits d’utilisation, facturés au tarif de l’API en plus de l’abonnement ; Max (100 $ par mois) et Ultra (200 $ par mois) l’incluent, jusqu’à la moitié de leurs limites hebdomadaires. Claude n’affiche pas de publicité, et Anthropic a annoncé en février 2026 que cela ne changerait pas. ChatGPT reste le meilleur choix si vous voulez créer des images dans la conversation : la liste des fonctions de Claude ne comprend pas la génération d’images.
 
 Avant de payer quoi que ce soit, regardez ce que vous avez déjà :
 

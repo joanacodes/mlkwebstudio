@@ -5,7 +5,10 @@ description: "Combien de temps pour être référencé sur Google ? Quelques jo
 slug: "combien-de-temps-referencement-google"
 translationKey: "how-long-does-seo-take"
 date: 2026-10-17T08:00:00+02:00
-lastmod: 2026-10-17T08:00:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Mises à jour principales de Google en 2026 (mars, mai, novembre et décembre) et clics désormais affichés dans le rapport IA de la Search Console."
 category: "seo"
 article_type: "guide"
 keywords: ["combien de temps pour être référencé sur Google", "délai référencement Google", "délai indexation Google", "combien de temps pour que le SEO fonctionne", "temps de référencement naturel"]
@@ -94,7 +97,7 @@ La première ligne, c’est la leçon de Pilotech. Une offre précise donne à G
 
 ### Ce que vous ne maîtrisez pas
 
-Google met à jour ses systèmes de classement principaux quelques fois par an. Depuis le début de 2026, il a déployé deux de ces mises à jour principales (les core updates), en mars et en mai. Une core update peut faire bouger vos positions dans un sens comme dans l’autre sans que vous ayez rien changé. D’après les comptes rendus de Barcelone, il faut en général trois à six mois pour se remettre d’une baisse après une core update. Raison de plus pour juger le SEO sur des trimestres, pas sur des semaines.
+Google met à jour ses systèmes de classement principaux quelques fois par an. En 2026, il a déployé quatre de ces mises à jour principales (les core updates), en mars, en mai, en novembre et en décembre. Une core update peut faire bouger vos positions dans un sens comme dans l’autre sans que vous ayez rien changé. D’après les comptes rendus de Barcelone, il faut en général trois à six mois pour se remettre d’une baisse après une core update. Raison de plus pour juger le SEO sur des trimestres, pas sur des semaines.
 
 ## Comment savoir si le SEO fonctionne avant que le téléphone sonne
 
@@ -106,7 +109,7 @@ La Google Search Console est gratuite, et elle montre les progrès des mois avan
 4. **Les clics**, page par page, et les requêtes qui les amènent.
 5. **Les demandes.** Formulaires et appels. Demandez à chaque nouveau client comment il vous a trouvé, et notez la réponse.
 
-Depuis le 31 août 2026, tous les sites disposent aussi dans la Search Console d’un rapport sur l’IA générative, qui montre combien de fois vos pages apparaissent dans les Aperçus IA et le Mode IA. Il ne compte que les impressions, sans clics ni requêtes, mais il vous dit si les réponses IA de Google montrent vos pages.
+Depuis le 31 août 2026, tous les sites disposent aussi dans la Search Console d’un rapport sur l’IA générative, qui montre combien de fois vos pages apparaissent dans les Aperçus IA et le Mode IA. Depuis le 1er décembre 2026, il compte aussi les clics, toujours sans les requêtes : il vous dit si les réponses IA de Google montrent vos pages et vous envoient des visites.
 
 Quand je prends en charge le SEO d’un client, j’y travaille pendant un à trois mois, puis nous discutons de la suite : un nouveau plan, ou nous nous arrêtons là. D’expérience, le SEO d’une offre claire et précise finit par fonctionner, parce qu’il lui faut simplement du temps ; les chiffres ci-dessus vous disent s’il va dans la bonne direction.
 

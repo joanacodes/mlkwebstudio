@@ -5,7 +5,10 @@ description: "Got a vendor security questionnaire from a large client? The quest
 slug: "vendor-security-questionnaire"
 translationKey: "security-questionnaire"
 date: 2026-10-18T22:12:00+02:00
-lastmod: 2026-10-18T22:12:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "France's NIS2 law, enacted on 23 December 2026, added."
 category: "cybersecurity"
 article_type: "guide"
 keywords: ["vendor security questionnaire", "how to answer a security questionnaire", "supplier security questionnaire", "third-party risk questionnaire", "Cyber Essentials for suppliers", "security trust pack"]
@@ -35,7 +38,7 @@ Receiving one is good news: a client rarely sends it to a supplier it has alread
 
 Attackers can reach a large company through a supplier that already has access: an IT provider, an agency with logins, a developer with a copy of the customer database. Several laws and standards now make the client check you.
 
-- **NIS2** ([Directive (EU) 2022/2555](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)). Article 21(2)(d) requires the entities it covers to manage ‘supply chain security’, including their relationships with direct suppliers, and Article 21(3) asks them to weigh each supplier's cybersecurity practices. Most small teams are below its size thresholds, but a client in scope passes the duty down, to British suppliers too, even though NIS2 does not apply in the UK. As of 19 October 2026, France still has not adopted its transposition law, two years after the 17 October 2024 deadline. My article on {{< a key="nis2-small-business" >}}whether NIS2 applies to your company{{< /a >}} explains who is in scope.
+- **NIS2** ([Directive (EU) 2022/2555](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)). Article 21(2)(d) requires the entities it covers to manage ‘supply chain security’, including their relationships with direct suppliers, and Article 21(3) asks them to weigh each supplier's cybersecurity practices. Most small teams are below its size thresholds, but a client in scope passes the duty down, to British suppliers too, even though NIS2 does not apply in the UK. France enacted its transposition law on 23 December 2026, more than two years after the 17 October 2024 deadline. My article on {{< a key="nis2-small-business" >}}whether NIS2 applies to your company{{< /a >}} explains who is in scope.
 - **DORA** (Regulation (EU) 2022/2554) has applied since 17 January 2025 to banks, insurers, investment firms and other financial entities. Articles 28 to 30 make them manage the risk of their ICT providers, keep a register of those contracts and write in specific clauses, from where data is processed to help during an incident. Expect the long version if you provide them with an ongoing digital service.
 - **GDPR** ([Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Under Article 28(1), a controller may only use processors ‘providing sufficient guarantees’ of appropriate technical and organisational measures. The questionnaire checks those guarantees; the {{< a key="gdpr-data-processing-agreement" >}}data processing agreement{{< /a >}} binds you to them. UK GDPR has the same Article 28.
 - **ISO/IEC 27001.** A certified client must manage security in its supplier relationships (Annex A controls 5.19 to 5.22 of the 2022 version), and its auditor will ask how suppliers were assessed.

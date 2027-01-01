@@ -5,7 +5,10 @@ description: "Vérifiez gratuitement votre visibilité IA : dix requêtes, un t
 slug: "verifier-visibilite-ia"
 translationKey: "check-ai-visibility"
 date: 2026-10-17T08:32:00+02:00
-lastmod: 2026-10-17T08:32:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
 category: "aio"
 article_type: "tutorial"
 keywords: ["visibilité IA", "vérifier sa visibilité IA", "visibilité dans ChatGPT", "outil de suivi de visibilité IA", "ChatGPT cite-t-il mon entreprise", "visibilité de marque dans les IA"]
@@ -162,7 +165,7 @@ Microsoft et Google publient désormais quelques données IA gratuites sur votre
 |---|---|---|
 | Bing Webmaster Tools, rapport AI Performance | Combien de fois Copilot et les résumés IA de Bing citent vos pages, et les requêtes d’ancrage derrière ces citations | En préversion depuis février 2026 ; données échantillonnées, pas de clics |
 | Microsoft Clarity, rapport Citations | Combien de fois les réponses IA citent votre site, surtout dans Copilot, sur 7, 28 ou 90 jours | Limité à l’écosystème Microsoft |
-| Google Search Console, rapport IA générative | Combien de fois les Aperçus IA et le Mode IA affichent vos pages | Impressions seulement : ni clics ni requêtes |
+| Google Search Console, rapport IA générative | Combien de fois les Aperçus IA et le Mode IA affichent vos pages | Impressions, et clics depuis le 1er décembre 2026 ; pas de requêtes |
 
 Les requêtes d’ancrage (grounding queries) sont les recherches qu’un assistant lance avant de répondre : elles montrent quels mots ont mené Copilot vers vos pages et font de bonnes requêtes de test. Le rapport Citations de Clarity est gratuit pour tous ses utilisateurs ([annonce de Microsoft, en anglais](https://clarity.microsoft.com/blog/citations-now-generally-available/)).
 

@@ -1,15 +1,18 @@
 ---
 title: "NIS2: does it apply to your company, and what will your clients ask?"
 seo_title: "NIS2 for small businesses: scope and what clients will ask"
-description: "NIS2 and small businesses: the size and sector tests, where France and the UK stand in October 2026, and the security questions your clients will send."
+description: "NIS2 and small businesses: the size and sector tests, where France and the UK stand in January 2027, and the security questions your clients will send."
 slug: "nis2-small-business"
 translationKey: "nis2-small-business"
 date: 2026-10-18T22:15:00+02:00
-lastmod: 2026-10-18T22:15:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "France's transposition law (loi n° 2026-1234 of 23 December 2026) and the UK Bill's last stage before Royal Assent added."
 category: "cybersecurity"
 article_type: "guide"
 keywords: ["NIS2 small business", "does NIS2 apply to my company", "NIS2 scope", "NIS2 supply chain security", "NIS2 essential and important entities", "NIS2 UK"]
-summary: "NIS2 applies to medium-sized and large organisations in 18 sectors, plus a few providers whatever their size, such as DNS and trust service providers, so most small teams are not directly covered. Your clients may be, and NIS2 makes them check their suppliers: expect questionnaires and contract clauses on multi-factor authentication, backups and incident reporting. As of 19 October 2026, France has not yet adopted its transposition law."
+summary: "NIS2 applies to medium-sized and large organisations in 18 sectors, plus a few providers whatever their size, such as DNS and trust service providers, so most small teams are not directly covered. Your clients may be, and NIS2 makes them check their suppliers: expect questionnaires and contract clauses on multi-factor authentication, backups and incident reporting. France enacted its transposition law on 23 December 2026 (loi n° 2026-1234), which leaves several details to implementing decrees."
 cover: "nis2-small-business"
 cover_alt: "The title “NIS2: does it apply to your company, and what will your clients ask?” in white on a ribbed-glass panel over a photo, with a map marked with location pins"
 related: ["security-questionnaire", "free-cybersecurity-help", "cyber-resilience-act-apps", "gdpr-data-breach", "cybersecurity-guide"]
@@ -29,7 +32,7 @@ NIS2 is the EU law that sets cybersecurity duties for the organisations the econ
 
 What does reach small teams is the supply chain. Your clients may be in scope, and NIS2 makes them check the security of the suppliers they rely on. So the useful question is often less "am I covered?" than "what will my clients ask me, and can I answer?"
 
-This guide gives you three tests for your own status, the state of play in France, the EU and the UK as of 19 October 2026, and the questions and clauses to prepare for. It is part of my {{< a key="cybersecurity-guide" >}}cybersecurity guide for small teams{{< /a >}}.
+This guide gives you three tests for your own status, the state of play in France, the EU and the UK (updated on 1 January 2027), and the questions and clauses to prepare for. It is part of my {{< a key="cybersecurity-guide" >}}cybersecurity guide for small teams{{< /a >}}.
 
 ## What NIS2 is
 
@@ -101,11 +104,11 @@ The management body approves the measures, oversees them and can be held liable 
 
 Read the list of measures again as a supplier: point 4 is the reason the other nine end up in your inbox.
 
-## Where NIS2 stands on 19 October 2026
+## Where NIS2 stands on 1 January 2027
 
 ### France
 
-France's transposition bill, the "projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité", was adopted by the Senate on 12 March 2025 and approved by a special committee of the National Assembly on 10 September 2025. The Assembly debate planned for 7 and 9 October 2026 was taken off the agenda on 6 October with no new date, and none had been reported at the time of writing. Until the law is passed and its implementing decrees are published, NIS2's duties do not yet bind companies for their activities in France.
+France's transposition bill, the "projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité", was adopted by the Senate on 12 March 2025 and approved by a special committee of the National Assembly on 10 September 2025. The law was enacted on 23 December 2026 as loi n° 2026-1234 and published in the Journal officiel on 24 December. It leaves several details to implementing decrees, so check the ANSSI's MonEspaceNIS2 portal to see what applies to you, and from when.
 
 The ANSSI, France's national cybersecurity agency, has offered voluntary pre-registration on its MonEspaceNIS2 portal since 24 November 2025, with a simulator to check whether you are likely to be in scope. Registration only becomes mandatory once the law and its decree are out. On 1 October 2026, the head of the ANSSI told MPs that the agency was considering requiring full compliance from the entities concerned by the end of 2028: an intention, not a rule.
 
@@ -115,7 +118,7 @@ Member states have moved at different speeds, so a client based elsewhere in the
 
 ### The UK
 
-NIS2 does not apply in the UK, which left the EU before the directive was adopted. The UK keeps its NIS Regulations 2018, which cover operators of essential services (energy, transport, health, drinking water, digital infrastructure) and some digital service providers (online marketplaces, search engines, cloud services). The Cyber Security and Resilience Bill would bring medium and large managed service providers into that regime for the first time. As of 19 October 2026, the Bill is still before the House of Lords and has not received Royal Assent.
+NIS2 does not apply in the UK, which left the EU before the directive was adopted. The UK keeps its NIS Regulations 2018, which cover operators of essential services (energy, transport, health, drinking water, digital infrastructure) and some digital service providers (online marketplaces, search engines, cloud services). The Cyber Security and Resilience Bill would bring medium and large managed service providers into that regime for the first time. Both Houses of Parliament agreed its final text in December 2026, and on 1 January 2027 it was awaiting Royal Assent.
 
 ## Why your clients will ask you anyway
 

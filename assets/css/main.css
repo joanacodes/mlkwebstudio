@@ -669,6 +669,11 @@ a.pchip:hover { border-color: var(--accent); }
 .post-lead { max-width: 62ch; }
 .byline { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 13px; color: var(--muted); letter-spacing: .02em; }
 .byline a { color: var(--ink); border-bottom: 1px solid var(--line-strong); } .byline a:hover { border-color: var(--orange); }
+.post-updates { display: grid; gap: 6px; max-width: 62ch; padding: 8px 0 8px 14px; border-left: 3px solid var(--orange); font-size: 14px; line-height: 1.5; color: var(--muted); }
+.post-updates strong { color: var(--ink); font-weight: 600; }
+.post-updates summary { cursor: pointer; width: fit-content; color: var(--ink); font-weight: 500; }
+.post-updates ul { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 4px; }
+.post-updates a { color: var(--ink); border-bottom: 1px solid var(--line-strong); }
 .post-cover { margin: clamp(16px, 2.5vw, 32px) auto 0; }
 @media (max-width: 640px) { .post-cover { margin-top: 0; padding-inline: 0; } }
 .post-cover__img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--slate); }

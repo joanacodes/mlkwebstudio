@@ -5,7 +5,10 @@ description: "GDPR for small business, step by step: does it apply outside the E
 slug: "gdpr-for-small-business"
 translationKey: "gdpr-guide"
 date: 2026-10-18T23:39:00+02:00
-lastmod: 2026-10-18T23:39:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Omnibus IV adopted (Regulation (EU) 2026/2835, published on 29 December 2026): under 1,000 employees, a record only for high-risk processing. Digital Omnibus status updated."
 category: "gdpr"
 article_type: "pillar"
 keywords: ["GDPR for small business", "GDPR compliance checklist", "GDPR for non-EU companies", "UK GDPR", "GDPR record of processing activities", "GDPR guide 2026"]
@@ -92,11 +95,11 @@ Consent is the basis people think of first, but for a small team it is usually t
 
 Every other step depends on knowing what you hold. Article 30 asks for a **record of processing activities**: one line per activity (client management, invoicing, newsletter, recruitment, website forms) with its purpose, the people and data concerned, who receives the data, whether it leaves the EU, how long you keep it and how you protect it.
 
-Organisations with fewer than 250 employees are exempt only for processing that is occasional, unlikely to put anyone at risk and free of sensitive or criminal-offence data. Managing clients and invoices is not occasional, so in practice most small teams keep a record, even a short one. The CNIL has published a simplified template in French, the ICO offers two basic templates on its page on [documenting processing activities](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/documentation/how-do-we-document-our-processing-activities/), and a spreadsheet does the job as well.
+Organisations with fewer than 250 employees are exempt only for processing that is occasional, unlikely to put anyone at risk and free of sensitive or criminal-offence data (this is changing: see the note on Omnibus IV below). Managing clients and invoices is not occasional, so in practice most small teams keep a record, even a short one. The CNIL has published a simplified template in French, the ICO offers two basic templates on its page on [documenting processing activities](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/documentation/how-do-we-document-our-processing-activities/), and a spreadsheet does the job as well.
 
 Note your role on each line. You are the controller when you decide why and how data is used (your own client list), and a processor when you handle it on someone else's instructions (an agency running a client's newsletter). The role decides which contracts you need in step 3.
 
-An EU simplification package proposed in May 2025, "Omnibus IV" (procedure 2025/0130(COD), not the Digital Omnibus below), would widen the 250-employee exemption: the Commission proposed a threshold of 750 employees and a record only for high-risk processing. The Parliament and the Council reached a provisional agreement in June 2026, but as of 19 October 2026 it has not been formally adopted, so the 250 rule still applies.
+An EU simplification package proposed in May 2025, "Omnibus IV" (procedure 2025/0130(COD), not the Digital Omnibus below), widens the 250-employee exemption: the Commission had proposed a threshold of 750 employees and a record only for high-risk processing. It was adopted as Regulation (EU) 2026/2835, published in the Official Journal on 29 December 2026: organisations with fewer than 1,000 employees will only need a record of processing that is likely to result in a high risk. It enters into force on 18 January 2027, the twentieth day after publication; until then the 250 rule applies.
 
 ## Step 2: fix your cookie banner, privacy policy and legal notice
 
@@ -164,7 +167,7 @@ For a small team, a complaint more often ends in a formal notice to comply than 
 
 ## What is changing: the Digital Omnibus and the UK's 2025 Act
 
-In the EU, the Digital Omnibus is a European Commission proposal of 19 November 2025 that would amend the GDPR and the cookie rules: a narrower test of what counts as personal data, cookie refusal in one click, legitimate interest as a basis for developing AI, and breach notification within 96 hours, only when the risk is high. As of 19 October 2026 it is still a proposal: EU governments have no negotiating position yet (a vote planned for October was postponed) and the European Parliament is at committee stage. Until it is adopted, today's rules apply, the 72-hour deadline included. {{< a key="digital-omnibus-gdpr" >}}What the Digital Omnibus could change{{< /a >}} follows it.
+In the EU, the Digital Omnibus is a European Commission proposal of 19 November 2025 that would amend the GDPR and the cookie rules: a narrower test of what counts as personal data, cookie refusal in one click, legitimate interest as a basis for developing AI, and breach notification within 96 hours, only when the risk is high. It is still a proposal: EU governments agreed their negotiating position on 21 October 2026, and the European Parliament is still at committee stage. Until it is adopted, today's rules apply, the 72-hour deadline included. {{< a key="digital-omnibus-gdpr" >}}What the Digital Omnibus could change{{< /a >}} follows it.
 
 In the UK, the Data (Use and Access) Act 2025 amends the UK GDPR, the Data Protection Act 2018 and PECR rather than replacing them. Most of its data protection changes have applied since 5 February 2026, including the analytics exemption and PECR fines of up to £17.5 million or 4% of worldwide turnover; the complaints duty followed on 19 June 2026. On 30 September 2026, the ICO became the Information Commission, though it is still known as the ICO. {{< a key="uk-gdpr-data-use-access-act" >}}What changed in UK GDPR{{< /a >}} lists the rest.
 

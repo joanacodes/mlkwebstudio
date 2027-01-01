@@ -1,15 +1,18 @@
 ---
 title: "NIS2 : votre entreprise est-elle concernée, et que vont vous demander vos clients ?"
 seo_title: "NIS2 PME : votre entreprise est-elle concernée ?"
-description: "NIS2 et PME : critères de taille et de secteur, transposition en France au 19 octobre 2026, et les questions de sécurité que vos clients vont vous poser."
+description: "NIS2 et PME : critères de taille et de secteur, loi française de transposition du 23 décembre 2026, et les questions de sécurité que vos clients vont vous poser."
 slug: "nis2-pme-entreprises-concernees"
 translationKey: "nis2-small-business"
 date: 2026-10-18T22:15:00+02:00
-lastmod: 2026-10-18T22:15:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Loi française de transposition (loi n° 2026-1234 du 23 décembre 2026) et dernière étape du projet de loi britannique avant la sanction royale ajoutées."
 category: "cybersecurity"
 article_type: "guide"
 keywords: ["NIS2 PME", "NIS2 entreprises concernées", "directive NIS2 TPE", "NIS2 fournisseurs et sous-traitants", "transposition NIS2 France", "entités essentielles et importantes NIS2"]
-summary: "NIS2 vise les moyennes et grandes entreprises de 18 secteurs, plus quelques prestataires quelle que soit leur taille, comme les fournisseurs DNS : la plupart des petites équipes ne sont pas directement concernées. Vos clients peuvent l’être, et NIS2 les oblige à vérifier leurs fournisseurs : attendez-vous à des questionnaires et à des clauses (double authentification, sauvegardes, incidents). Au 19 octobre 2026, la loi française de transposition n’est pas adoptée."
+summary: "NIS2 vise les moyennes et grandes entreprises de 18 secteurs, plus quelques prestataires quelle que soit leur taille, comme les fournisseurs DNS : la plupart des petites équipes ne sont pas directement concernées. Vos clients peuvent l’être, et NIS2 les oblige à vérifier leurs fournisseurs : attendez-vous à des questionnaires et à des clauses (double authentification, sauvegardes, incidents). La loi française de transposition a été promulguée le 23 décembre 2026 (loi n° 2026-1234) ; elle renvoie plusieurs points à des décrets d’application."
 cover: "nis2-small-business"
 cover_alt: "Le titre « NIS2 : votre entreprise est-elle concernée, et que vont vous demander vos clients ? » en blanc sur un panneau de verre cannelé posé sur une photo, avec une carte parsemée d’épingles de localisation"
 related: ["security-questionnaire", "free-cybersecurity-help", "cyber-resilience-act-apps", "gdpr-data-breach", "cybersecurity-guide"]
@@ -29,7 +32,7 @@ NIS2 est la directive européenne qui impose des obligations de cybersécurité 
 
 Ce qui vous rattrape, c’est la chaîne d’approvisionnement. Vos clients peuvent être soumis à NIS2, et la directive les oblige à vérifier la sécurité de leurs fournisseurs. La question utile devient alors moins « mon entreprise est-elle concernée ? » que « que vont me demander mes clients, et saurai-je répondre ? »
 
-Ce guide vous donne trois tests pour situer votre entreprise, l’état des lieux au 19 octobre 2026, puis les questions et les clauses à préparer. Il fait partie de mon {{< a key="cybersecurity-guide" >}}guide de la cybersécurité pour les petites équipes{{< /a >}}.
+Ce guide vous donne trois tests pour situer votre entreprise, l’état des lieux (mis à jour le 1er janvier 2027), puis les questions et les clauses à préparer. Il fait partie de mon {{< a key="cybersecurity-guide" >}}guide de la cybersécurité pour les petites équipes{{< /a >}}.
 
 ## Ce qu’est NIS2
 
@@ -99,11 +102,11 @@ L’organe de direction approuve les mesures, supervise leur mise en œuvre et p
 
 Relisez la liste des mesures avec les yeux d’un fournisseur : le point 4 explique pourquoi les neuf autres finissent dans votre boîte mail.
 
-## Où en est NIS2 au 19 octobre 2026
+## Où en est NIS2 au 1er janvier 2027
 
 ### En France
 
-Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, qui transpose NIS2, a été adopté par le Sénat le 12 mars 2025, puis voté par une commission spéciale de l’Assemblée nationale le 10 septembre 2025. Son examen en séance, prévu les 7 et 9 octobre 2026, a été retiré de l’ordre du jour le 6 octobre sans nouvelle date, et aucune n’était connue au moment où j’écris. Tant que la loi n’est pas votée et ses décrets d’application publiés, les obligations de NIS2 ne s’imposent pas encore aux entreprises pour leurs activités en France.
+Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, qui transpose NIS2, a été adopté par le Sénat le 12 mars 2025, puis voté par une commission spéciale de l’Assemblée nationale le 10 septembre 2025. La loi a été promulguée le 23 décembre 2026 (loi n° 2026-1234) et publiée au Journal officiel du 24 décembre. Elle renvoie plusieurs points à des décrets d’application : suivez le portail MonEspaceNIS2 de l’ANSSI pour savoir ce qui s’applique à vous, et à partir de quand.
 
 L’ANSSI propose depuis le 24 novembre 2025 un [pré-enregistrement volontaire](https://cyber.gouv.fr/actualites/nis-2-les-entit%C3%A9s-assujetties-peuvent-se-pre-enregistrer/) sur son portail MonEspaceNIS2, avec un simulateur pour savoir si votre entreprise sera probablement concernée. L’enregistrement ne deviendra obligatoire qu’une fois la loi et son décret publiés. Le 1er octobre 2026, le directeur général de l’ANSSI a indiqué aux députés que l’agence envisageait d’exiger une conformité complète des entités concernées d’ici fin 2028 : une intention, pas une règle.
 
@@ -113,7 +116,7 @@ Les États membres avancent à des rythmes différents : un client établi aill
 
 ### Au Royaume-Uni
 
-NIS2 ne s’applique pas au Royaume-Uni, sorti de l’Union avant son adoption. Le pays garde ses NIS Regulations de 2018 et prépare le Cyber Security and Resilience Bill, qui ferait entrer pour la première fois dans ce régime les prestataires d’infogérance de taille moyenne ou grande ; au 19 octobre 2026, le texte est encore devant la Chambre des lords. Avec des clients britanniques, attendez-vous à entendre parler du label Cyber Essentials, que le NCSC, l’homologue britannique de l’ANSSI, recommande d’exiger de certains fournisseurs.
+NIS2 ne s’applique pas au Royaume-Uni, sorti de l’Union avant son adoption. Le pays garde ses NIS Regulations de 2018, et son Parlement a adopté en décembre 2026 le texte final du Cyber Security and Resilience Bill, qui fera entrer pour la première fois dans ce régime les prestataires d’infogérance de taille moyenne ou grande ; au 1er janvier 2027, il attendait encore la sanction royale (Royal Assent). Avec des clients britanniques, attendez-vous à entendre parler du label Cyber Essentials, que le NCSC, l’homologue britannique de l’ANSSI, recommande d’exiger de certains fournisseurs.
 
 ## Pourquoi vos clients vous interrogeront quand même
 

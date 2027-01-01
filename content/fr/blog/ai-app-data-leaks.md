@@ -5,7 +5,10 @@ description: "Sécurité Supabase RLS et règles Firebase : vérifiez si votre 
 slug: "securite-supabase-rls"
 translationKey: "ai-app-data-leaks"
 date: 2026-10-18T22:48:00+02:00
-lastmod: 2026-10-18T22:48:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Supabase prévoit désormais de retirer ses anciennes clés d’API début 2027."
 category: "mobile-apps"
 article_type: "tutorial"
 keywords: ["sécurité Supabase RLS", "Supabase row level security", "règles de sécurité Firebase", "Firebase mode test", "sécurité vibe coding", "Lovable Supabase sécurité"]
@@ -16,7 +19,7 @@ related: ["api-keys-mobile-apps", "mobile-app-security-checklist", "build-app-wi
 services: ["automation"]
 faq:
   - q: "Par quoi Supabase remplace-t-il les clés anon et service_role ?"
-    a: "Par des clés publishable (sb_publishable_…) pour les applications et des clés secrètes (sb_secret_…) pour les serveurs. Au 19 octobre 2026, la documentation de Supabase annonce l’abandon des anciennes clés d’ici fin 2026, sans date précise ; en attendant, elles fonctionnent tant que vous ne les désactivez pas dans Settings > API Keys."
+    a: "Par des clés publishable (sb_publishable_…) pour les applications et des clés secrètes (sb_secret_…) pour les serveurs. En janvier 2027, la documentation de Supabase annonce l’abandon des anciennes clés début 2027, sans date précise ; en attendant, elles fonctionnent tant que vous ne les désactivez pas dans Settings > API Keys."
   - q: "Les règles du mode test de Firebase expirent-elles ?"
     a: "Oui. Le mode test écrit une règle qui contient une date : jusqu’à cette date, n’importe qui peut lire et écraser vos données ; ensuite, toutes les requêtes de votre app sont refusées jusqu’à la publication de nouvelles règles. Aucun de ces deux états ne convient à des données réelles."
   - q: "Firebase App Check remplace-t-il les règles de sécurité ?"

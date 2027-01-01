@@ -5,7 +5,10 @@ description: "Check your AI visibility for free: ten prompts, a spreadsheet and 
 slug: "check-ai-visibility"
 translationKey: "check-ai-visibility"
 date: 2026-10-17T08:32:00+02:00
-lastmod: 2026-10-17T08:32:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
 category: "aio"
 article_type: "tutorial"
 keywords: ["AI visibility", "check AI visibility", "AI visibility tracker", "does ChatGPT mention my business", "brand visibility in AI search", "AI visibility tool"]
@@ -162,7 +165,7 @@ Microsoft and Google now publish some AI data about your site for free. It cover
 |---|---|---|
 | Bing Webmaster Tools, AI Performance report | How often Copilot and Bing's AI summaries cite your pages, and the grounding queries behind those citations | In preview since February 2026; sampled data, no clicks |
 | Microsoft Clarity, Citations report | How often AI answers cite your site, mainly in Copilot, over 7, 28 or 90 days | Relies on Microsoft's ecosystem |
-| Google Search Console, generative AI report | How often AI Overviews and AI Mode show your pages | Impressions only: no clicks, no queries |
+| Google Search Console, generative AI report | How often AI Overviews and AI Mode show your pages | Impressions, and clicks since 1 December 2026; no queries |
 
 Grounding queries are the searches an assistant runs before it answers. They show which words led Copilot to your pages, and they make good prompts for your own test. Clarity's Citations report is free for every Clarity user ([Microsoft's announcement](https://clarity.microsoft.com/blog/citations-now-generally-available/)).
 

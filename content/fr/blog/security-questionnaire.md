@@ -5,7 +5,10 @@ description: "Un grand compte vous envoie un questionnaire de sécurité fournis
 slug: "questionnaire-securite-fournisseur"
 translationKey: "security-questionnaire"
 date: 2026-10-18T22:12:00+02:00
-lastmod: 2026-10-18T22:12:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Loi française de transposition de NIS2, promulguée le 23 décembre 2026, ajoutée."
 category: "cybersecurity"
 article_type: "guide"
 keywords: ["questionnaire de sécurité fournisseur", "questionnaire sécurité grand compte", "évaluation cybersécurité fournisseur", "plan d’assurance sécurité", "NIS2 fournisseurs", "questionnaire sécurité PME"]
@@ -35,7 +38,7 @@ Le recevoir est plutôt bon signe : un acheteur l’envoie rarement à un fourn
 
 Un attaquant peut atteindre un grand groupe par un fournisseur qui y a déjà accès : prestataire informatique, agence qui détient des identifiants, développeur qui garde une copie de la base clients. Plusieurs textes et une norme poussent désormais le client à vous évaluer.
 
-- **NIS2** ([directive (UE) 2022/2555](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022L2555)). Son article 21, paragraphe 2, point d), impose aux entités concernées de gérer « la sécurité de la chaîne d’approvisionnement », y compris leurs relations avec leurs fournisseurs directs, et l’article 21, paragraphe 3, leur demande de tenir compte des pratiques de cybersécurité de chacun. La plupart des petites équipes restent sous les seuils de taille, mais un client concerné vous répercute l’obligation par le questionnaire et le contrat. Au 19 octobre 2026, la France n’a toujours pas adopté sa loi de transposition, attendue pour le 17 octobre 2024. Mon article sur {{< a key="nis2-small-business" >}}NIS2 et ce que vos clients vont vous demander{{< /a >}} détaille qui est concerné.
+- **NIS2** ([directive (UE) 2022/2555](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022L2555)). Son article 21, paragraphe 2, point d), impose aux entités concernées de gérer « la sécurité de la chaîne d’approvisionnement », y compris leurs relations avec leurs fournisseurs directs, et l’article 21, paragraphe 3, leur demande de tenir compte des pratiques de cybersécurité de chacun. La plupart des petites équipes restent sous les seuils de taille, mais un client concerné vous répercute l’obligation par le questionnaire et le contrat. La loi française de transposition a été promulguée le 23 décembre 2026, plus de deux ans après l’échéance du 17 octobre 2024. Mon article sur {{< a key="nis2-small-business" >}}NIS2 et ce que vos clients vont vous demander{{< /a >}} détaille qui est concerné.
 - **DORA** ([règlement (UE) 2022/2554](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R2554)), applicable depuis le 17 janvier 2025 aux banques, assureurs, entreprises d’investissement et autres entités financières. Ses articles 28 à 30 les obligent à gérer le risque lié à leurs prestataires TIC, à tenir un registre de ces contrats et à y inscrire des clauses précises, du lieu de traitement des données à l’assistance en cas d’incident. Si vous fournissez un service numérique dans la durée à une banque ou à un assureur, attendez-vous à la version longue.
 - **RGPD** ([règlement (UE) 2016/679](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679)). L’article 28, paragraphe 1, impose au responsable du traitement de ne faire appel qu’à des sous-traitants « qui présentent des garanties suffisantes » quant aux mesures techniques et organisationnelles appropriées. Le questionnaire vérifie ces garanties ; le {{< a key="gdpr-data-processing-agreement" >}}contrat de sous-traitance RGPD{{< /a >}} vous engage à les tenir. La CNIL détaille ces obligations dans son [guide du sous-traitant](https://www.cnil.fr/sites/default/files/atoms/files/rgpd-guide_sous-traitant-cnil.pdf).
 - **ISO/IEC 27001.** Un client certifié doit encadrer la sécurité dans ses relations fournisseurs (mesures 5.19 à 5.22 de l’annexe A de la version 2022), et son auditeur lui demandera comment ses fournisseurs ont été évalués.

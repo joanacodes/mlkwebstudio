@@ -1,15 +1,18 @@
 ---
 title: "Digital Omnibus : ce qui pourrait changer pour le RGPD et les cookies"
 seo_title: "Digital Omnibus RGPD : ce qui pourrait changer, et quand"
-description: "Digital Omnibus et RGPD : données personnelles, refus des cookies en un clic, IA, violations notifiées sous 96 heures, et où en est le texte en octobre 2026."
+description: "Digital Omnibus et RGPD : données personnelles, refus des cookies en un clic, IA, violations notifiées sous 96 heures, et où en est le texte en janvier 2027."
 slug: "digital-omnibus-rgpd"
 translationKey: "digital-omnibus-gdpr"
 date: 2026-10-18T21:39:00+02:00
-lastmod: 2026-10-18T21:39:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Où en est le texte, mis à jour : les États membres ont arrêté leur position le 21 octobre 2026 ; le Parlement européen pas encore."
 category: "gdpr"
 article_type: "news"
 keywords: ["Digital Omnibus RGPD", "omnibus numérique RGPD", "réforme RGPD 2026", "Digital Omnibus cookies", "notification violation 96 heures", "Digital Omnibus calendrier"]
-summary: "Le Digital Omnibus, proposé par la Commission européenne le 19 novembre 2025, modifierait le RGPD et les règles sur les cookies : définition plus étroite des données personnelles, refus des cookies en un clic, intérêt légitime pour l’IA, violations notifiées sous 96 heures et seulement en cas de risque élevé. Au 19 octobre 2026, ce n’est qu’une proposition : ni les États membres ni le Parlement européen n’ont arrêté leur position, et les règles actuelles s’appliquent."
+summary: "Le Digital Omnibus, proposé par la Commission européenne le 19 novembre 2025, modifierait le RGPD et les règles sur les cookies : définition plus étroite des données personnelles, refus des cookies en un clic, intérêt légitime pour l’IA, violations notifiées sous 96 heures et seulement en cas de risque élevé. Ce n’est encore qu’une proposition : les États membres ont arrêté leur position le 21 octobre 2026, mais pas encore le Parlement européen, et les règles actuelles s’appliquent."
 cover: "digital-omnibus-gdpr"
 cover_alt: "Le titre de l’article en blanc sur un panneau de verre cannelé, devant la photo de boîtes reliées dans un diagramme de flux"
 related: ["cookie-banner-rules", "gdpr-data-breach", "uk-gdpr-data-use-access-act", "chatgpt-gdpr-client-data", "privacy-policy-guide"]
@@ -22,29 +25,29 @@ faq:
   - q: "Faudra-t-il encore un bandeau cookies si le Digital Omnibus est adopté ?"
     a: "Très probablement, si votre site utilise du reciblage ou un suivi à des fins de publicité personnalisée : la proposition de la Commission comme le projet du Conseil le soumettent toujours au consentement. Un site qui n’utilise que des cookies strictement nécessaires et une mesure d’audience simple pour son propre compte pourrait avoir moins de demandes à faire, selon le texte final."
   - q: "Quand les changements du Digital Omnibus s’appliqueraient-ils ?"
-    a: "Seulement après un accord du Parlement européen et du Conseil sur un texte final, sa publication au Journal officiel de l’UE et l’arrivée des dates d’application qu’il fixe, qui peuvent prévoir des périodes de transition. Au 19 octobre 2026, aucune date ne peut être donnée."
+    a: "Seulement après un accord du Parlement européen et du Conseil sur un texte final, sa publication au Journal officiel de l’UE et l’arrivée des dates d’application qu’il fixe, qui peuvent prévoir des périodes de transition. Au 1er janvier 2027, aucune date ne peut être donnée."
 ---
 
 Le Digital Omnibus (« omnibus numérique » dans les documents officiels en français) est une proposition publiée par la Commission européenne le 19 novembre 2025 pour simplifier d’un coup plusieurs textes européens du numérique. Côté RGPD, il changerait la définition des données personnelles, le consentement aux cookies, la notification des violations de données et la place de l’IA.
 
-Ce n’est pas une loi. Au 19 octobre 2026, les États membres n’ont pas arrêté leur position de négociation et les commissions du Parlement européen n’ont pas voté : toutes les règles que vous appliquez aujourd’hui restent valables. Je détaille ici ce que le Digital Omnibus changerait au RGPD, où en sont les négociations et ce qu’il faut faire maintenant (peu de choses).
+Ce n’est pas une loi. Les États membres ont arrêté leur position de négociation le 21 octobre 2026, mais les commissions du Parlement européen n’ont pas encore voté : toutes les règles que vous appliquez aujourd’hui restent valables. Je détaille ici ce que le Digital Omnibus changerait au RGPD, où en sont les négociations et ce qu’il faut faire maintenant (peu de choses).
 
 Cet article fait partie de mon {{< a key="gdpr-guide" >}}guide du RGPD pour les petites équipes{{< /a >}} et concerne aussi les entreprises installées hors de l’UE, dès qu’elles y ont des clients ou des utilisateurs. C’est une information générale, pas un conseil juridique.
 
-## Digital Omnibus et RGPD : où en est le texte au 19 octobre 2026
+## Digital Omnibus et RGPD : où en est le texte au 1er janvier 2027
 
 Le texte de la Commission est la proposition [COM(2025) 837](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex:52025PC0837). Il modifierait notamment le RGPD, la directive ePrivacy (celle des cookies), le règlement sur les données (Data Act) et la directive NIS2. Il ne sera adopté que si le Parlement européen et le Conseil, où siègent les gouvernements des États membres, s’accordent sur un même texte. L’[Observatoire législatif](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0360%28COD%29) du Parlement le suit sous la référence 2025/0360(COD).
 
-| Étape | Situation au 19 octobre 2026 |
+| Étape | Situation au 1er janvier 2027 |
 |---|---|
 | Proposition de la Commission | Publiée le 19 novembre 2025 |
 | Autorités européennes de protection des données | Avis conjoint du CEPD et de l’EDPS, février 2026 |
 | Parlement européen | Commissions industrie (ITRE) et libertés civiles (LIBE) : projet de rapport du 22 juin 2026, plus de 1 750 amendements, pas encore de vote |
-| Conseil | Vote des ambassadeurs prévu le 7 octobre 2026 reporté ; aucune position de négociation confirmée |
+| Conseil | Position de négociation arrêtée le 21 octobre 2026 |
 | Négociations finales (trilogues) | Pas commencées |
 | Publication et application | Pas avant les étapes ci-dessus |
 
-Le vote du Conseil a été reporté après que la France et l’Allemagne ont demandé une meilleure protection du secret des affaires dans le volet Data Act. Dans leur avis conjoint, le Comité européen de la protection des données (CEPD) et le Contrôleur européen de la protection des données (EDPS) soutiennent certains changements et s’opposent à d’autres ; je signale leur position quand elle compte.
+Le vote du Conseil a d’abord été reporté après que la France et l’Allemagne ont demandé une meilleure protection du secret des affaires dans le volet Data Act ; sa position a ensuite été arrêtée le 21 octobre 2026. Dans leur avis conjoint, le Comité européen de la protection des données (CEPD) et le Contrôleur européen de la protection des données (EDPS) soutiennent certains changements et s’opposent à d’autres ; je signale leur position quand elle compte.
 
 ## Données personnelles : une définition appréciée entreprise par entreprise
 

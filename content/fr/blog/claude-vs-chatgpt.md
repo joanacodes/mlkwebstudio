@@ -5,7 +5,10 @@ description: "Claude ou ChatGPT pour votre entreprise : prix, fiabilité, réda
 slug: "claude-ou-chatgpt"
 translationKey: "claude-vs-chatgpt"
 date: 2026-10-17T09:01:00+02:00
-lastmod: 2026-10-17T09:01:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Fable 5.2 (9 novembre 2026) est désormais le modèle Fable de référence d’Anthropic : prix à l’API, formule Ultra et formules qui incluent Recherche mis à jour."
 category: "ai-automation"
 article_type: "comparison"
 keywords: ["Claude ou ChatGPT", "Claude vs ChatGPT", "Claude Pro ou ChatGPT Plus", "ChatGPT ou Claude pour entreprise", "Claude Fable 5.1"]
@@ -57,9 +60,9 @@ Deux réserves, pour être juste avec les deux. C’est mon expérience sur mes 
 
 {{< callout type="tip" >}}Demandez à l’assistant de lister ses sources, puis ouvrez-les. Une source qui n’existe pas, ou qui ne dit pas ce que la réponse affirme, c’est une hallucination repérée avant votre client.{{< /callout >}}
 
-### Fable 5.1 : ce que c’est et comment il est facturé
+### Fable : ce que c’est et comment il est facturé
 
-Fable 5.1 est le modèle le plus performant d’Anthropic à la date de rédaction, conçu pour les raisonnements exigeants et les tâches longues en plusieurs étapes. Il ne fait pas partie de l’usage inclus dans Pro : sur Pro, Fable passe par les **crédits d’utilisation**. Vous les activez dans la version web de Claude, sous **Paramètres > Utilisation** (Settings > Usage en anglais), section « Crédits d’utilisation », bouton **Activer**. Vous les payez d’avance avec **Ajouter des fonds** et vous fixez un plafond mensuel avec **Ajuster la limite**. Ils sont décomptés au tarif de l’API : pour Fable 5.1, 10 $ par million de tokens en entrée et 50 $ par million de tokens en sortie, à la date de rédaction. Max inclut Fable, avec sa propre limite hebdomadaire.
+Fable 5.1, conçu pour les raisonnements exigeants et les tâches longues en plusieurs étapes, était le modèle le plus performant d’Anthropic quand j’ai écrit cet article, en octobre 2026 ; depuis le 9 novembre 2026, c’est Fable 5.2, et Fable 5.1 est désormais un ancien modèle. Il ne fait pas partie de l’usage inclus dans Pro : sur Pro, Fable passe par les **crédits d’utilisation**. Vous les activez dans la version web de Claude, sous **Paramètres > Utilisation** (Settings > Usage en anglais), section « Crédits d’utilisation », bouton **Activer**. Vous les payez d’avance avec **Ajouter des fonds** et vous fixez un plafond mensuel avec **Ajuster la limite**. Ils sont décomptés au tarif de l’API : pour Fable 5.2, 8 $ par million de tokens en entrée et 40 $ par million de tokens en sortie (janvier 2027). Max et Ultra incluent Fable, dans la limite de la moitié de leur quota hebdomadaire.
 
 Les modèles inclus dans Pro (Opus, Sonnet et Haiku) suffisent pour la rédaction courante. Fable est celui à essayer sur une tâche où une erreur coûterait cher.
 
@@ -94,7 +97,7 @@ Pour séparer vos clients, servez-vous des outils d’organisation : les projet
 
 J’utilise la recherche approfondie (deep research) pour le copywriting et le SEO : pour trouver ce dont les gens se plaignent le plus, ce qui donne son angle au texte, et les mots-clés qui reviennent le plus souvent, et dans quelles niches. Pour les mots-clés eux-mêmes, je me sers de Semrush, notamment pour voir ce que les annonceurs paient pour chacun : cela montre ceux qui marchent le mieux, et je les vise en référencement naturel plutôt qu’en publicité.
 
-Dans Claude, la fonction s’appelle **Recherche** (Research dans l’interface anglaise) et elle est disponible avec les formules Pro, Max, Team et Enterprise. Activez la recherche web, cliquez sur le bouton **+** en bas à gauche de la zone de message, puis sur **Recherche**. À la date de rédaction, elle tourne sur Opus 5.5 et consomme vos limites plus vite qu’une conversation normale ; lancée depuis l’application mobile, elle ne cherche que sur le web, sans vos connecteurs comme Gmail ou Google Docs. Chez ChatGPT, l’équivalent s’appelle **Recherche approfondie** (deep research) et se lance lui aussi depuis le menu **+** de la zone de message, avec des limites qui dépendent de votre formule.
+Dans Claude, la fonction s’appelle **Recherche** (Research dans l’interface anglaise) et elle est disponible avec les formules Pro, Max, Ultra, Team et Enterprise. Activez la recherche web, cliquez sur le bouton **+** en bas à gauche de la zone de message, puis sur **Recherche**. En octobre 2026, elle tournait sur Opus 5.5 ; elle consomme vos limites plus vite qu’une conversation normale ; lancée depuis l’application mobile, elle ne cherche que sur le web, sans vos connecteurs comme Gmail ou Google Docs. Chez ChatGPT, l’équivalent s’appelle **Recherche approfondie** (deep research) et se lance lui aussi depuis le menu **+** de la zone de message, avec des limites qui dépendent de votre formule.
 
 La fiabilité compte double ici : un rapport qui invente une plainte envoie toute la page dans la mauvaise direction. Ouvrez les sources citées, vérifiez leur date et écartez tout ce que vous ne pouvez pas retrouver. Ma méthode pas à pas, avec les prompts, est dans {{< a key="deep-research-copywriting-seo" >}}Deep Research pour le copywriting et le SEO{{< /a >}}.
 

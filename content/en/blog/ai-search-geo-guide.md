@@ -5,7 +5,10 @@ description: "Generative engine optimisation (GEO) for small businesses: how Cha
 slug: "generative-engine-optimisation"
 translationKey: "ai-search-geo-guide"
 date: 2026-10-17T09:51:00+02:00
-lastmod: 2026-10-17T09:51:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
 category: "aio"
 article_type: "pillar"
 keywords: ["generative engine optimisation", "generative engine optimization", "what is GEO", "how AI search engines work", "AI search optimisation", "AIO"]
@@ -156,7 +159,7 @@ Measurement is the weakest part of GEO, so combine several free sources:
 | Tool | What it shows | Limits |
 |---|---|---|
 | Google Analytics 4 | An **AI Assistant** default channel since 13 May 2026, for visits from assistants such as ChatGPT, Gemini and Claude | Not applied to older data; visits from AI Overviews and AI Mode are not in it |
-| Google Search Console | A generative AI report, open to all sites since 31 August 2026 | Impressions only, with no clicks or queries |
+| Google Search Console | A generative AI report, open to all sites since 31 August 2026 | Impressions, and clicks since 1 December 2026; no queries |
 | Bing Webmaster Tools | An AI Performance report (preview since February 2026): citations in Copilot and the queries behind them | No clicks |
 | Microsoft Clarity | AIPlatform and PaidAIPlatform channels since August 2025, plus a Citations report | Citations mostly cover Copilot |
 

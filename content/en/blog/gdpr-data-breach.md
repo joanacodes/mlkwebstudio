@@ -5,7 +5,10 @@ description: "GDPR data breach notification, step by step: when the 72-hour cloc
 slug: "gdpr-data-breach-notification"
 translationKey: "gdpr-data-breach"
 date: 2026-10-18T21:30:00+02:00
-lastmod: 2026-10-18T21:30:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "France's NIS2 law, enacted on 23 December 2026 (loi n° 2026-1234), added."
 category: "gdpr"
 article_type: "guide"
 keywords: ["GDPR data breach notification", "personal data breach 72 hours", "report a data breach to the ICO", "GDPR Article 33", "data breach response plan", "notify individuals of a data breach"]
@@ -159,7 +162,7 @@ If the GDPR applies to you because you sell to or monitor people in the EU ({{< 
 - **Your insurer, with a second clock in France.** Since April 2023, a French insurer can only pay for losses caused by an attack on your systems if you filed a complaint within 72 hours of becoming aware of it (Code des assurances, article L12-10-1). It applies to companies and professionals, alongside the CNIL deadline.
 - **Your bank**, at once, if card data, bank details or a fraudulent transfer are involved.
 - **Your clients, if you hold their data for them.** As a processor (an agency, a freelancer, a software tool), you must tell each client without undue delay (Article 33(2)); they decide whether to notify.
-- **The NIS2 authorities, if you are in scope.** NIS2 mainly covers medium-sized and large organisations in the sectors it lists. On top of the GDPR duties, a significant incident calls for an early warning within 24 hours, a notification within 72 hours and a final report within a month (Article 23 of Directive (EU) 2022/2555). As of 19 October 2026, France has still not adopted its transposition law (the National Assembly debate planned for 7 October was postponed with no new date), and the UK, outside the EU, keeps its own NIS Regulations.
+- **The NIS2 authorities, if you are in scope.** NIS2 mainly covers medium-sized and large organisations in the sectors it lists. On top of the GDPR duties, a significant incident calls for an early warning within 24 hours, a notification within 72 hours and a final report within a month (Article 23 of Directive (EU) 2022/2555). France transposed it by a law of 23 December 2026 (loi n° 2026-1234), which leaves several details to implementing decrees, and the UK, outside the EU, keeps its own NIS Regulations.
 
 ## What to write in your breach record
 

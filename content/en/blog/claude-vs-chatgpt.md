@@ -5,7 +5,10 @@ description: "Claude vs ChatGPT for a small business: prices, accuracy, copywrit
 slug: "claude-vs-chatgpt"
 translationKey: "claude-vs-chatgpt"
 date: 2026-10-17T09:01:00+02:00
-lastmod: 2026-10-17T09:01:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Fable 5.2 (9 November 2026) is now Anthropic's top Fable model; its API prices, the Ultra plan and the plans that include Research are updated."
 category: "ai-automation"
 article_type: "comparison"
 keywords: ["Claude vs ChatGPT", "Claude vs ChatGPT for business", "Claude Pro vs ChatGPT Plus", "is Claude better than ChatGPT", "Claude Fable 5.1"]
@@ -57,9 +60,9 @@ Two caveats, to be fair to both. This is my experience on my own tasks, not a te
 
 {{< callout type="tip" >}}Ask the assistant to list its sources, then open them. A source that does not exist, or does not say what the answer claims, is a hallucination you caught before your client did.{{< /callout >}}
 
-### Fable 5.1: what it is and how it is billed
+### Fable: what it is and how it is billed
 
-Fable 5.1 is Anthropic's most capable model at the time of writing, designed for demanding reasoning and long, multi-step work. It is not part of Pro's included usage: on Pro, Fable runs on **usage credits**. You switch them on in the web version of Claude, under **Settings > Usage** (Usage credits, **Enable**), prepay an amount with **Add funds** and set a monthly cap with **Adjust limit**. They are charged at API rates, which for Fable 5.1 are $10 per million input tokens and $50 per million output tokens at the time of writing. Max includes Fable, with its own weekly limit.
+Fable 5.1, designed for demanding reasoning and long, multi-step work, was Anthropic's most capable model when I wrote this, in October 2026; since 9 November 2026 that is Fable 5.2, and Fable 5.1 is now a legacy model. It is not part of Pro's included usage: on Pro, Fable runs on **usage credits**. You switch them on in the web version of Claude, under **Settings > Usage** (Usage credits, **Enable**), prepay an amount with **Add funds** and set a monthly cap with **Adjust limit**. They are charged at API rates, which for Fable 5.2 are $8 per million input tokens and $40 per million output tokens (January 2027). Max and Ultra include Fable, up to half of their weekly limit.
 
 The models included in Pro (Opus, Sonnet and Haiku) cover everyday writing. Fable is the one to try on a task where a mistake would be expensive.
 
@@ -94,7 +97,7 @@ To keep clients apart, use the organisation tools: Claude's Projects hold the in
 
 I use deep research for copywriting and SEO: to find what people complain about most, which gives the copy its angle, and which keywords keep coming back, and in which niches. For the keywords themselves I use Semrush, in particular to see what advertisers pay for each one: that shows which ones work best, and I target those in SEO rather than in paid ads.
 
-In Claude, the feature is called **Research**, on the Pro, Max, Team and Enterprise plans. Turn on web search, click the **+** button at the bottom left of the message box, then **Research**. At the time of writing it runs on Opus 5.5 and uses your limits faster than a normal chat; started from the mobile app, it searches the web only and skips your connectors, such as Gmail or Google Docs. ChatGPT's equivalent, **Deep research**, is also started from the **+** menu of the message box, with limits that depend on your plan.
+In Claude, the feature is called **Research**, on the Pro, Max, Ultra, Team and Enterprise plans. Turn on web search, click the **+** button at the bottom left of the message box, then **Research**. In October 2026 it ran on Opus 5.5; it uses your limits faster than a normal chat; started from the mobile app, it searches the web only and skips your connectors, such as Gmail or Google Docs. ChatGPT's equivalent, **Deep research**, is also started from the **+** menu of the message box, with limits that depend on your plan.
 
 Accuracy counts twice here: a report that invents a complaint sends the whole page in the wrong direction. Open the sources the report cites, check their dates and drop anything you cannot trace. My step-by-step method, with the prompts, is in {{< a key="deep-research-copywriting-seo" >}}how to use Deep Research for copywriting and SEO{{< /a >}}.
 

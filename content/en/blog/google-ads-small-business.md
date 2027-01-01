@@ -5,7 +5,10 @@ description: "Google Ads for small business: how the auction and Quality Score w
 slug: "google-ads-for-small-business"
 translationKey: "google-ads-small-business"
 date: 2026-10-17T09:23:00+02:00
-lastmod: 2026-10-17T09:23:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Google's fee on ads shown in France rose from 2% to 3% on 1 January 2027."
 category: "marketing"
 article_type: "guide"
 keywords: ["Google Ads for small business", "Google Ads basics", "how much does Google Ads cost", "Google Ads budget", "Quality Score", "negative keywords"]
@@ -20,7 +23,7 @@ faq:
   - q: "How long does Google take to approve an ad?"
     a: "Most ads are reviewed within one business day, and some need a longer review. An approved ad can start running; one that breaks a policy is disapproved and does not show. If an ad is still under review after two full business days, check its status for a policy problem."
   - q: "Does Google charge anything on top of the clicks?"
-    a: "Yes, in some countries. At the time of writing (October 2026), Google adds a 2% surcharge to ads served in the UK (the UK DST Fee) and 2% to ads served in France, based on where the ad is shown rather than where your business is, and VAT is billed separately. [Google lists the surcharges by country](https://support.google.com/google-ads/answer/9750227?hl=en-GB)."
+    a: "Yes, in some countries. Google adds a 2% surcharge to ads served in the UK (the UK DST Fee) and, since 1 January 2027, 3% to ads served in France, based on where the ad is shown rather than where your business is, and VAT is billed separately. [Google lists the surcharges by country](https://support.google.com/google-ads/answer/9750227?hl=en-GB)."
   - q: "Can I run Google Ads myself, without an agency?"
     a: "Yes, for a small Search campaign: once the research is done, it comes down to a few ad groups, a list of negative keywords and a weekly look at the search terms. Paying someone makes sense when the budget is large enough that their time costs less than the clicks they would save you."
   - q: "What is the difference between Google Ads and a Google Business Profile?"

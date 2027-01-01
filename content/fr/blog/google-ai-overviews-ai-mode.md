@@ -5,7 +5,10 @@ description: "Aperçus IA Google et Mode IA : comment Google choisit les sites 
 slug: "apercus-ia-google"
 translationKey: "google-ai-overviews-ai-mode"
 date: 2026-10-17T08:26:00+02:00
-lastmod: 2026-10-17T08:26:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Le rapport de la Search Console sur les Aperçus IA et le Mode IA affiche désormais les clics et le taux de clics, pas seulement les impressions (depuis le 1er décembre 2026)."
 category: "aio"
 article_type: "guide"
 keywords: ["Aperçus IA Google", "Mode IA Google", "AI Overviews", "être cité dans les Aperçus IA", "rapport IA générative Search Console"]
@@ -100,7 +103,7 @@ Les visites venues des Aperçus IA et du Mode IA arrivent dans Google Analytics 
 
 ## Savoir si Google cite votre site
 
-La Search Console propose désormais des rapports de performances consacrés à l’IA générative : l’un pour la recherche, qui couvre les Aperçus IA et le Mode IA, l’autre pour l’IA générative de Discover. Google les a annoncés le 3 juin 2026 et ouverts à tous les sites le 31 août 2026. Ils n’affichent **que des impressions** : ni clics, ni taux de clics, ni position, ni requêtes. Vous pouvez filtrer par page, pays, appareil et date, ce qui suffit pour voir quelles pages Google utilise.
+La Search Console propose désormais des rapports de performances consacrés à l’IA générative : l’un pour la recherche, qui couvre les Aperçus IA et le Mode IA, l’autre pour l’IA générative de Discover. Google les a annoncés le 3 juin 2026 et ouverts à tous les sites le 31 août 2026. Depuis le 1er décembre 2026, ils affichent aussi **les clics et le taux de clics**, en plus des impressions, mais toujours sans position ni requêtes. Vous pouvez filtrer par page, pays, appareil et date, ce qui suffit pour voir quelles pages Google utilise.
 
 Les impressions et les clics des Aperçus IA et du Mode IA comptent aussi dans le type de recherche Web du rapport Performances principal, mêlés aux résultats classiques : n’additionnez donc pas les deux rapports.
 

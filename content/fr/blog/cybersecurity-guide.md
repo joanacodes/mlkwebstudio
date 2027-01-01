@@ -5,7 +5,10 @@ description: "Cybersécurité TPE PME : comptes et double authentification, fau
 slug: "cybersecurite-tpe-pme"
 translationKey: "cybersecurity-guide"
 date: 2026-10-18T23:42:00+02:00
-lastmod: 2026-10-18T23:42:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "NIS2 : loi française du 23 décembre 2026 ajoutée."
 category: "cybersecurity"
 article_type: "pillar"
 keywords: ["cybersécurité TPE PME", "cybersécurité petite entreprise", "sécurité informatique entreprise", "cybersécurité petites équipes", "hameçonnage", "guide ANSSI TPE PME"]
@@ -113,16 +116,16 @@ La loi ajoute une condition à toute indemnisation : l’assureur ne peut couvr
 
 ## Les règles : RGPD, NIS2, questionnaires clients et Cyber Resilience Act
 
-Cette partie décrit les règles telles qu’elles s’appliquent au 19 octobre 2026 ; ce n’est pas un conseil juridique, et pour une clause de contrat, un courrier de la CNIL ou une fuite de données sensibles, un avocat ou un DPO vaut la dépense.
+Cette partie décrit les règles telles qu’elles s’appliquent au 19 octobre 2026, avec la ligne NIS2 mise à jour le 1er janvier 2027 ; ce n’est pas un conseil juridique, et pour une clause de contrat, un courrier de la CNIL ou une fuite de données sensibles, un avocat ou un DPO vaut la dépense.
 
-| Texte | Qui est concerné | Ce que cela change pour une petite équipe | Situation au 19 octobre 2026 |
+| Texte | Qui est concerné | Ce que cela change pour une petite équipe | Situation |
 |---|---|---|---|
 | RGPD, articles 32 à 34 | Toute structure qui traite des données personnelles de personnes dans l’UE, y compris hors de l’UE quand elle leur propose des biens ou des services | Une sécurité adaptée au risque et la notification des violations sous 72 heures | En vigueur |
-| NIS2, [directive (UE) 2022/2555](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022L2555) | Les moyennes et grandes entreprises de 18 secteurs, plus quelques prestataires quelle que soit leur taille | Surtout indirect : vos clients concernés doivent contrôler leurs fournisseurs | Date limite de transposition dépassée depuis le 17 octobre 2024 ; loi française non adoptée |
+| NIS2, [directive (UE) 2022/2555](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022L2555) | Les moyennes et grandes entreprises de 18 secteurs, plus quelques prestataires quelle que soit leur taille | Surtout indirect : vos clients concernés doivent contrôler leurs fournisseurs | Date limite de transposition dépassée depuis le 17 octobre 2024 ; loi française promulguée le 23 décembre 2026 |
 | DORA, règlement (UE) 2022/2554 | Banques, assureurs, entreprises d’investissement et autres entités financières | Indirect : elles doivent encadrer le risque lié à leurs prestataires informatiques | Applicable depuis le 17 janvier 2025 |
 | Cyber Resilience Act, règlement (UE) 2024/2847 | Les entreprises qui fournissent un logiciel ou un produit connecté dans l’UE, payant ou gratuit, applications comprises (les sites web et les SaaS seuls sont en général hors champ) | Signaler les failles activement exploitées et les incidents graves, puis respecter des exigences de sécurité | Signalement depuis le 11 septembre 2026 ; le reste à partir du 11 décembre 2027 |
 
-Pour la plupart des petites équipes, NIS2 arrive par les clients plutôt que par le régulateur. {{< a key="nis2-small-business" >}}Mon guide NIS2{{< /a >}} explique qui est concerné, y compris certains prestataires quelle que soit leur taille, comme les fournisseurs DNS, et ce que les clients concernés vont demander : double authentification, sauvegardes, signalement des incidents. Le projet de loi de transposition, adopté par le Sénat en mars 2025, a été retiré le 6 octobre 2026 de l’ordre du jour de l’Assemblée nationale, et aucune nouvelle date n’avait été annoncée à l’heure où j’écris ces lignes ; en attendant, l’ANSSI propose un pré-enregistrement volontaire sur son portail MonEspaceNIS2.
+Pour la plupart des petites équipes, NIS2 arrive par les clients plutôt que par le régulateur. {{< a key="nis2-small-business" >}}Mon guide NIS2{{< /a >}} explique qui est concerné, y compris certains prestataires quelle que soit leur taille, comme les fournisseurs DNS, et ce que les clients concernés vont demander : double authentification, sauvegardes, signalement des incidents. La loi de transposition a été promulguée le 23 décembre 2026 (loi n° 2026-1234) et renvoie plusieurs points à des décrets d’application ; l’ANSSI propose un pré-enregistrement volontaire sur son portail MonEspaceNIS2.
 
 Ces demandes arrivent souvent sous la forme d’un {{< a key="security-questionnaire" >}}questionnaire de sécurité envoyé par un grand compte{{< /a >}}. Répondez à chaque question avec honnêteté : un « oui » avec une preuve, un « non » avec une mesure compensatoire ou une date, un « sans objet » avec la raison, puis gardez vos réponses et vos documents dans un dossier sécurité réutilisable.
 

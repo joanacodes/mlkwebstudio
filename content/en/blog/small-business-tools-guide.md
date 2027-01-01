@@ -5,7 +5,10 @@ description: "Small business marketing tools I use, job by job: design, social p
 slug: "small-business-marketing-tools"
 translationKey: "small-business-tools-guide"
 date: 2026-10-17T09:44:00+02:00
-lastmod: 2026-10-17T09:44:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Canva Pro's US price (US$144 a year) and how Fable is billed on Claude Pro updated."
 category: "tools"
 article_type: "pillar"
 keywords: ["small business marketing tools", "marketing tools for small business", "free marketing tools for small business", "best tools for small business", "small business software stack"]
@@ -39,7 +42,7 @@ Prices are for the entry paid plans shown at the time of writing (October 2026).
 
 | Job | Tool I use or recommend | Free option | Entry paid plan |
 |---|---|---|---|
-| Design | Canva, plus Affinity or Adobe for heavy work | Canva Free; Affinity is free | Canva Pro: about £100 ($120 in the US) a year |
+| Design | Canva, plus Affinity or Adobe for heavy work | Canva Free; Affinity is free | Canva Pro: about £100 ($144 in the US) a year |
 | Social media scheduling | Metricool, or Postly | Metricool: 1 brand | Metricool: about £15 ($20) a month for 5 brands, billed yearly |
 | Booking calls | YouCanBookMe | 1 booking page | About £7 ($9) a month |
 | Keyword research | Semrush | 10 requests a day | Pro: $139.95 (about £105) a month |
@@ -72,7 +75,7 @@ Staying put is a skill too: when a tool does the job, the next one has to be muc
 
 I use Canva every day for little tasks, the small visuals a business needs all the time. Not having Canva for my work would be like not having a kettle in the house. For heavy work, I move to Affinity or the Adobe suite.
 
-Canva suits anyone who makes visuals often without being a designer. The free plan covers a lot, including one Brand Kit for your colours, logos and fonts, and 5 GB of storage. Canva Pro adds the premium library and the time-savers, such as resizing a design for each network, translation and background removal. At the time of writing it costs about £100 a year for one person in the UK ($120 in the US); check your own figure on [Canva's pricing page](https://www.canva.com/pricing/). I weigh the free plan against Pro in {{< a key="canva-pro-review" >}}is Canva Pro worth it{{< /a >}}.
+Canva suits anyone who makes visuals often without being a designer. The free plan covers a lot, including one Brand Kit for your colours, logos and fonts, and 5 GB of storage. Canva Pro adds the premium library and the time-savers, such as resizing a design for each network, translation and background removal. At the time of writing it costs about £100 a year for one person in the UK ($144 in the US); check your own figure on [Canva's pricing page](https://www.canva.com/pricing/). I weigh the free plan against Pro in {{< a key="canva-pro-review" >}}is Canva Pro worth it{{< /a >}}.
 
 Canva is not the right tool for precise, heavy work such as building a brand identity, drawing a logo from scratch or laying out a long print document. Affinity, which Canva bought in 2024 and relaunched in October 2025 as one free app for Mac and Windows, covers vector, photo and layout work; its built-in Canva AI tools need a paid Canva plan. Adobe remains the safer choice when you exchange files with designers who work in Photoshop or Illustrator. I compare the three in {{< a key="canva-vs-adobe-vs-affinity" >}}Canva vs Adobe vs Affinity{{< /a >}}.
 
@@ -140,7 +143,7 @@ I use Claude. In my work, ChatGPT tends to make things up a bit too often, while
 
 For marketing, I use Research, Claude's deep research mode, for copywriting and SEO: to find what people complain about most, which gives me the words for the copy, and which keywords keep coming back, and in which niches. The method is in {{< a key="deep-research-copywriting-seo" >}}how to use Deep Research for copywriting and SEO{{< /a >}}.
 
-Research is not on the free plan. Pro costs $20 a month in the US before tax ($17 a month billed yearly) and includes it; Fable 5.1 is paid on top, through usage credits. Anthropic shows prices in your local currency where it supports it, so check [Claude's pricing page](https://claude.com/pricing) before you subscribe. For uses beyond writing, from automations to the rules on client data, see {{< a key="ai-small-business-guide" >}}AI for small business{{< /a >}}.
+Research is not on the free plan. Pro costs $20 a month in the US before tax ($17 a month billed yearly) and includes it; Fable is paid on top, through usage credits. Anthropic shows prices in your local currency where it supports it, so check [Claude's pricing page](https://claude.com/pricing) before you subscribe. For uses beyond writing, from automations to the rules on client data, see {{< a key="ai-small-business-guide" >}}AI for small business{{< /a >}}.
 
 ## AppSumo and lifetime deals: a bit like a casino
 

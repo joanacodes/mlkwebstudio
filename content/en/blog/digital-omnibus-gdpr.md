@@ -1,15 +1,18 @@
 ---
 title: "The EU’s Digital Omnibus: what could change for GDPR and cookies"
 seo_title: "Digital Omnibus GDPR: what could change and when (2026)"
-description: "Digital Omnibus GDPR changes explained: personal data, one-click cookie refusal, AI, 96-hour breach reports, and where the EU proposal stands in October 2026."
+description: "Digital Omnibus GDPR changes explained: personal data, one-click cookie refusal, AI, 96-hour breach reports, and where the EU proposal stands in January 2027."
 slug: "digital-omnibus-gdpr"
 translationKey: "digital-omnibus-gdpr"
 date: 2026-10-18T21:39:00+02:00
-lastmod: 2026-10-18T21:39:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Where the proposal stands, updated: EU governments agreed their position on 21 October 2026; the European Parliament has not yet agreed its own."
 category: "gdpr"
 article_type: "news"
 keywords: ["Digital Omnibus GDPR", "Digital Omnibus cookies", "GDPR changes 2026", "GDPR reform proposal", "Digital Omnibus status", "96-hour breach notification"]
-summary: "The Digital Omnibus is a European Commission proposal of 19 November 2025 that would amend the GDPR and the EU cookie rules: a narrower test of what counts as personal data, one-click cookie refusal, legitimate interest for AI, and breach reports within 96 hours only when the risk is high. As of 19 October 2026 it is still a proposal, with no agreed position from EU governments or the European Parliament, so today's rules still apply."
+summary: "The Digital Omnibus is a European Commission proposal of 19 November 2025 that would amend the GDPR and the EU cookie rules: a narrower test of what counts as personal data, one-click cookie refusal, legitimate interest for AI, and breach reports within 96 hours only when the risk is high. It is still a proposal: EU governments agreed their position on 21 October 2026, but the European Parliament has not yet agreed its own, so today's rules still apply."
 cover: "digital-omnibus-gdpr"
 cover_alt: "The article title in white on a ribbed-glass panel over a photo of connected boxes in a flow diagram"
 related: ["cookie-banner-rules", "gdpr-data-breach", "uk-gdpr-data-use-access-act", "chatgpt-gdpr-client-data", "privacy-policy-guide"]
@@ -22,29 +25,29 @@ faq:
   - q: "Will I still need a cookie banner if the Digital Omnibus is adopted?"
     a: "Very probably, if your site uses retargeting or tracking for personalised advertising: both the Commission's proposal and the Council's draft keep consent for it. A site that only uses strictly necessary cookies and simple statistics for its own use might need fewer consent requests, depending on the final text."
   - q: "When would the Digital Omnibus changes apply?"
-    a: "Only after the European Parliament and the Council agree on a final text, it is published in the Official Journal of the EU and the application dates it sets have arrived, which can include transition periods. As of 19 October 2026, no date can be given."
+    a: "Only after the European Parliament and the Council agree on a final text, it is published in the Official Journal of the EU and the application dates it sets have arrived, which can include transition periods. As of 1 January 2027, no date can be given."
 ---
 
 The Digital Omnibus is a proposal the European Commission published on 19 November 2025 to simplify several EU digital laws in one go. On the GDPR side, it would change what counts as personal data, how cookie consent works, when a data breach must be reported and how AI training fits in.
 
-It is not law. As of 19 October 2026, EU governments have not agreed their negotiating position and the European Parliament's committees have not voted, so every rule you follow today still applies. Below, I set out the Digital Omnibus GDPR changes one by one, where the negotiations stand and what to do now, which is not much.
+It is not law. EU governments agreed their negotiating position on 21 October 2026, but the European Parliament's committees have not voted yet, so every rule you follow today still applies. Below, I set out the Digital Omnibus GDPR changes one by one, where the negotiations stand and what to do now, which is not much.
 
 This article is part of my {{< a key="gdpr-guide" >}}GDPR guide for small teams{{< /a >}} and concerns businesses outside the EU too, as soon as they have customers or users in it. It is general information, not legal advice.
 
-## Digital Omnibus and GDPR: where the proposal stands on 19 October 2026
+## Digital Omnibus and GDPR: where the proposal stands on 1 January 2027
 
 The Commission's text is proposal [COM(2025) 837](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0837). It would amend the GDPR, the ePrivacy Directive (the cookie rules), the Data Act and the NIS2 cybersecurity directive, among others. It becomes law only once the Parliament and the Council, where member state governments sit, agree on the same text. The Parliament's [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0360%28COD%29) tracks it as procedure 2025/0360(COD).
 
-| Step | Status on 19 October 2026 |
+| Step | Status on 1 January 2027 |
 |---|---|
 | Commission proposal | Published 19 November 2025 |
 | EU data protection authorities | Joint opinion of the EDPB and the EDPS, February 2026 |
 | European Parliament | Industry (ITRE) and civil liberties (LIBE) committees: draft report of 22 June 2026, more than 1,750 amendments, no vote yet |
-| Council | Ambassadors' vote planned for 7 October 2026 postponed; no negotiating position confirmed |
+| Council | Negotiating position agreed on 21 October 2026 |
 | Final negotiations (trilogues) | Not started |
 | Publication and application | Not before the steps above |
 
-The Council's vote was postponed after France and Germany asked for stronger protection of trade secrets in the Data Act part of the package. In the Parliament, the rapporteurs, Aura Salla (EPP, Finland) and Marina Kaljurand (S&D, Estonia), have no committee vote date yet. In their joint opinion, the European Data Protection Board (EDPB) and the European Data Protection Supervisor (EDPS) back some changes and oppose others; I note their position where it matters below.
+The Council's vote was first postponed after France and Germany asked for stronger protection of trade secrets in the Data Act part of the package; its position was then agreed on 21 October 2026. In the Parliament, the rapporteurs, Aura Salla (EPP, Finland) and Marina Kaljurand (S&D, Estonia), have no committee vote date yet. In their joint opinion, the European Data Protection Board (EDPB) and the European Data Protection Supervisor (EDPS) back some changes and oppose others; I note their position where it matters below.
 
 ## Personal data: a narrower, business-by-business test
 

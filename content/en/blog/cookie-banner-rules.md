@@ -5,7 +5,10 @@ description: "Cookie banner requirements in 2026: which cookies need consent, th
 slug: "cookie-banner-requirements"
 translationKey: "cookie-banner-rules"
 date: 2026-10-18T21:06:00+02:00
-lastmod: 2026-10-18T21:06:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Digital Omnibus: EU governments agreed their position on 21 October 2026; the European Parliament has not yet agreed its own."
 category: "gdpr"
 article_type: "guide"
 keywords: ["cookie banner requirements", "cookie consent rules", "CNIL cookie guidelines", "PECR cookie rules", "reject all cookies button", "Google Consent Mode v2"]
@@ -124,7 +127,7 @@ I use Microsoft Clarity to see where visitors engage and which parts of a page m
 
 As of 19 October 2026, the rules above are the ones in force. The European Commission's Digital Omnibus, proposed in November 2025, would change several of them: more uses that need no consent, a waiting period before a site may ask again after a refusal (six months in the Commission's text, four in the Council's latest draft) and browser signals that sites would have to respect (a Council compromise text dropped these in June 2026).
 
-It is still a proposal. The vote of EU ambassadors planned for 7 October 2026 was postponed, no Council position has been confirmed since, and the Parliament's committees are still working through more than 1,750 amendments. Until a text is adopted and starts to apply, build your banner to today's rules. I follow the negotiations in my article on the {{< a key="digital-omnibus-gdpr" >}}Digital Omnibus and GDPR{{< /a >}}.
+It is still a proposal. EU governments agreed their negotiating position on 21 October 2026, but the Parliament's committees are still working through more than 1,750 amendments, so talks between the two have not started. Until a text is adopted and starts to apply, build your banner to today's rules. I follow the negotiations in my article on the {{< a key="digital-omnibus-gdpr" >}}Digital Omnibus and GDPR{{< /a >}}.
 
 ## Cookie banner checklist for 2026
 

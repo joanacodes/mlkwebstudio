@@ -5,7 +5,10 @@ description: "Website maintenance explained: the updates, backups, renewals and 
 slug: "website-maintenance-guide"
 translationKey: "website-maintenance"
 date: 2026-10-17T08:17:00+02:00
-lastmod: 2026-10-17T08:17:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "PHP 8.2 stopped receiving security fixes on 31 December 2026: move to PHP 8.3 or later."
 category: "websites"
 article_type: "guide"
 keywords: ["website maintenance", "website maintenance cost", "what does website maintenance include", "WordPress maintenance", "website maintenance checklist"]
@@ -95,9 +98,9 @@ Your site's HTTPS connection, the padlock some browsers show next to your addres
 
 If your site is on Squarespace, or on a host that installs free Let's Encrypt certificates automatically, nothing changes for you: those certificates already last well under 200 days and renew on their own. If someone installed a paid certificate by hand, ask your host or your developer to automate its renewal. An expired certificate shows visitors a full-page security warning instead of your site.
 
-### PHP 8.2 loses its security fixes on 31 December 2026
+### PHP 8.2 lost its security fixes on 31 December 2026
 
-WordPress runs on PHP, the programming language your host installs on the server. Each PHP version gets two years of full support, then two years of security fixes only. PHP 8.1 reached its end of life on 31 December 2025, and **PHP 8.2 stops receiving security fixes on 31 December 2026** ([PHP's supported versions page](https://www.php.net/supported-versions.php)).
+WordPress runs on PHP, the programming language your host installs on the server. Each PHP version gets two years of full support, then two years of security fixes only. PHP 8.1 reached its end of life on 31 December 2025, and **PHP 8.2 stopped receiving security fixes on 31 December 2026**, so a site still running it should move to PHP 8.3 or later ([PHP's supported versions page](https://www.php.net/supported-versions.php)).
 
 On WordPress, the version shows in **Tools > Site Health**, on the **Info** tab under **Server**; your hosting control panel shows it too. Before you switch to a newer version, take a backup and check that your theme and plugins support it, because one old plugin that fails on the new version can take the whole site down.
 

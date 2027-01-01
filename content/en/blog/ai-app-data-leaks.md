@@ -5,7 +5,10 @@ description: "Supabase row level security and Firebase rules decide who can read
 slug: "supabase-row-level-security"
 translationKey: "ai-app-data-leaks"
 date: 2026-10-18T22:48:00+02:00
-lastmod: 2026-10-18T22:48:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Supabase now plans to retire its legacy API keys in early 2027."
 category: "mobile-apps"
 article_type: "tutorial"
 keywords: ["Supabase row level security", "Supabase RLS", "Firebase security rules", "Firebase test mode", "vibe coding security", "Lovable Supabase security"]
@@ -16,7 +19,7 @@ related: ["api-keys-mobile-apps", "mobile-app-security-checklist", "build-app-wi
 services: ["automation"]
 faq:
   - q: "What replaced Supabase's anon and service_role keys?"
-    a: "Publishable keys (sb_publishable_…) replace the anon key in apps, and secret keys (sb_secret_…) replace service_role on servers. As of 19 October 2026, Supabase's documentation says it is deprecating the legacy keys by the end of 2026, without an exact date; in the meantime they keep working until you disable them in Settings > API Keys."
+    a: "Publishable keys (sb_publishable_…) replace the anon key in apps, and secret keys (sb_secret_…) replace service_role on servers. As of January 2027, Supabase's documentation says it is deprecating the legacy keys in early 2027, without an exact date; in the meantime they keep working until you disable them in Settings > API Keys."
   - q: "Do Firebase test-mode rules expire?"
     a: "Yes. Test mode writes a rule with a date in it: until that date, anyone can read and overwrite your data; after it, every request from your app is refused until you publish new rules. Neither state is fit for real data."
   - q: "Do I still need Security Rules if I turn on Firebase App Check?"

@@ -5,7 +5,10 @@ description: "RGPD pour TPE et PME, étape par étape : s’applique-t-il hors 
 slug: "rgpd-tpe-pme"
 translationKey: "gdpr-guide"
 date: 2026-10-18T23:39:00+02:00
-lastmod: 2026-10-18T23:39:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Omnibus IV adopté (règlement (UE) 2026/2835, publié le 29 décembre 2026) : sous 1 000 salariés, un registre seulement pour les traitements à risque élevé. État du Digital Omnibus mis à jour."
 category: "gdpr"
 article_type: "pillar"
 keywords: ["RGPD TPE PME", "mise en conformité RGPD", "RGPD petite entreprise", "registre des activités de traitement", "RGPD entreprise hors UE", "obligations RGPD"]
@@ -91,11 +94,11 @@ Le consentement est la base à laquelle on pense d’abord, mais c’est souvent
 
 Tout le reste dépend de ce que vous détenez. L’article 30 demande un **registre des activités de traitement** : une ligne par activité (gestion des clients, facturation, newsletter, recrutement, formulaires du site), avec sa finalité, les personnes et les données concernées, les destinataires, les éventuels transferts hors UE, la durée de conservation et les mesures de sécurité.
 
-Les structures de moins de 250 salariés n’en sont dispensées que pour les traitements occasionnels, sans risque pour les personnes et sans données sensibles ou relatives aux infractions. Gérer des clients et des factures n’a rien d’occasionnel : en pratique, la plupart des petites équipes tiennent un registre, même court. La CNIL a publié un modèle de registre simplifié, et son [guide pratique réalisé avec Bpifrance](https://www.cnil.fr/sites/default/files/atoms/files/bpi-cnil-rgpd_guide-tpe-pme.pdf) en 2018 en fait la première étape de son plan d’action. Un simple tableur suffit.
+Les structures de moins de 250 salariés n’en sont dispensées que pour les traitements occasionnels, sans risque pour les personnes et sans données sensibles ou relatives aux infractions (cela va changer : voir la note sur Omnibus IV plus bas). Gérer des clients et des factures n’a rien d’occasionnel : en pratique, la plupart des petites équipes tiennent un registre, même court. La CNIL a publié un modèle de registre simplifié, et son [guide pratique réalisé avec Bpifrance](https://www.cnil.fr/sites/default/files/atoms/files/bpi-cnil-rgpd_guide-tpe-pme.pdf) en 2018 en fait la première étape de son plan d’action. Un simple tableur suffit.
 
 Indiquez votre rôle sur chaque ligne : vous êtes responsable de traitement quand vous décidez pourquoi et comment les données sont utilisées (votre propre fichier clients), sous-traitant quand vous les traitez sur instruction d’un client (une agence qui gère la newsletter d’un client). Ce rôle détermine les contrats à signer à l’étape 3.
 
-Un paquet de simplification proposé en mai 2025, « Omnibus IV » (procédure 2025/0130(COD), distinct du Digital Omnibus évoqué plus bas), élargirait la dispense prévue pour les moins de 250 salariés : la Commission a proposé un seuil de 750 salariés et un registre réservé aux traitements à risque élevé. Le Parlement et le Conseil sont parvenus à un accord provisoire en juin 2026, mais au 19 octobre 2026 le texte n’a pas été formellement adopté : la règle des 250 salariés s’applique toujours.
+Un paquet de simplification proposé en mai 2025, « Omnibus IV » (procédure 2025/0130(COD), distinct du Digital Omnibus évoqué plus bas), élargit la dispense prévue pour les moins de 250 salariés : la Commission avait proposé un seuil de 750 salariés et un registre réservé aux traitements à risque élevé. Le texte a été adopté : c’est le règlement (UE) 2026/2835, publié au Journal officiel le 29 décembre 2026. Les structures de moins de 1 000 salariés n’auront plus à tenir un registre que pour les traitements susceptibles d’engendrer un risque élevé. Il entre en vigueur le 18 janvier 2027, vingt jours après sa publication ; d’ici là, la règle des 250 salariés s’applique.
 
 ## Étape 2 : bandeau cookies, politique de confidentialité et mentions légales
 
@@ -163,7 +166,7 @@ Pour une petite équipe, une plainte aboutit plus souvent à une mise en demeure
 
 ## Ce qui change : le Digital Omnibus et la loi britannique de 2025
 
-Dans l’UE, le Digital Omnibus est une proposition de la Commission européenne du 19 novembre 2025 qui modifierait le RGPD et les règles sur les cookies : définition plus étroite des données personnelles, refus des cookies en un clic, intérêt légitime pour développer l’IA, violations notifiées sous 96 heures et seulement en cas de risque élevé. Au 19 octobre 2026, ce n’est qu’une proposition : les États membres n’ont pas encore de position de négociation (un vote prévu en octobre a été reporté) et le Parlement européen en est au stade des commissions. Tant qu’il n’est pas adopté, les règles actuelles s’appliquent, délai de 72 heures compris. Je suis le dossier dans {{< a key="digital-omnibus-gdpr" >}}mon article sur le Digital Omnibus{{< /a >}}.
+Dans l’UE, le Digital Omnibus est une proposition de la Commission européenne du 19 novembre 2025 qui modifierait le RGPD et les règles sur les cookies : définition plus étroite des données personnelles, refus des cookies en un clic, intérêt légitime pour développer l’IA, violations notifiées sous 96 heures et seulement en cas de risque élevé. Ce n’est encore qu’une proposition : les États membres ont arrêté leur position de négociation le 21 octobre 2026, et le Parlement européen en est toujours au stade des commissions. Tant qu’il n’est pas adopté, les règles actuelles s’appliquent, délai de 72 heures compris. Je suis le dossier dans {{< a key="digital-omnibus-gdpr" >}}mon article sur le Digital Omnibus{{< /a >}}.
 
 Au Royaume-Uni, si vous y avez des clients, le Data (Use and Access) Act 2025 modifie le RGPD britannique, le Data Protection Act 2018 et le PECR sans les remplacer. L’essentiel de ses mesures sur les données personnelles s’applique depuis le 5 février 2026, dont l’exemption de consentement pour la mesure d’audience purement statistique et des amendes PECR portées à 17,5 millions de livres sterling ou 4 % du chiffre d’affaires mondial ; l’obligation d’accepter et de traiter soi-même les réclamations a suivi le 19 juin 2026. {{< a key="uk-gdpr-data-use-access-act" >}}Mon article sur le RGPD britannique{{< /a >}} détaille le reste.
 

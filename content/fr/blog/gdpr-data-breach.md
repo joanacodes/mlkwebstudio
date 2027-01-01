@@ -5,7 +5,10 @@ description: "Notification de violation de données à la CNIL : quand démarre
 slug: "notification-violation-donnees-cnil"
 translationKey: "gdpr-data-breach"
 date: 2026-10-18T21:30:00+02:00
-lastmod: 2026-10-18T21:30:00+02:00
+lastmod: 2027-01-01T06:20:00+01:00
+updates:
+  - date: "2027-01-01"
+    note: "Loi française de transposition de NIS2, promulguée le 23 décembre 2026 (loi n° 2026-1234), ajoutée."
 category: "gdpr"
 article_type: "guide"
 keywords: ["notification violation de données CNIL", "violation de données personnelles 72 heures", "notifier une violation de données", "article 33 RGPD", "registre des violations de données", "fuite de données que faire"]
@@ -159,7 +162,7 @@ Si le RGPD s’applique à vous parce que vous vendez à des personnes dans l’
 - **Votre assureur, avec un second délai de 72 heures.** Depuis le 24 avril 2023, l’article L12-10-1 du Code des assurances subordonne l’indemnisation des pertes causées par une cyberattaque (une atteinte à un système de traitement automatisé de données) au dépôt d’une plainte au plus tard 72 heures après que la victime en a eu connaissance. Il vise les personnes morales et les professionnels, et ce délai court en parallèle de celui de la CNIL.
 - **Votre banque**, tout de suite, si des données de carte, un RIB ou un virement frauduleux sont en jeu.
 - **Vos clients, si vous traitez leurs données pour eux.** En tant que sous-traitant (agence, freelance, éditeur de logiciel), vous devez prévenir chaque client dans les meilleurs délais (article 33.2) ; c’est lui qui décide de notifier.
-- **Les autorités NIS2, si votre entreprise entre dans le champ.** La directive NIS2 vise surtout les moyennes et grandes entreprises des secteurs qu’elle liste. En cas d’incident important, elle ajoute aux obligations du RGPD une alerte précoce sous 24 heures, une notification sous 72 heures et un rapport final dans le mois (article 23 de la directive (UE) 2022/2555). Au 19 octobre 2026, la loi française de transposition n’est toujours pas adoptée : son examen à l’Assemblée nationale, prévu les 7 et 9 octobre, a été reporté sans nouvelle date.
+- **Les autorités NIS2, si votre entreprise entre dans le champ.** La directive NIS2 vise surtout les moyennes et grandes entreprises des secteurs qu’elle liste. En cas d’incident important, elle ajoute aux obligations du RGPD une alerte précoce sous 24 heures, une notification sous 72 heures et un rapport final dans le mois (article 23 de la directive (UE) 2022/2555). La France l’a transposée par la loi n° 2026-1234 du 23 décembre 2026, qui renvoie plusieurs points à des décrets d’application.
 
 ## Ce qu’il faut écrire dans votre registre des violations
 
