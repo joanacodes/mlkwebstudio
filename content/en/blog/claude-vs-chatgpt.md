@@ -8,7 +8,7 @@ date: 2026-10-17T09:01:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Fable 5.2 (9 November 2026) is now Anthropic's top Fable model; its API prices, the Ultra plan and the plans that include Research are updated."
+    note: "Anthropic's top Fable model was Fable 5.1; since 9 November 2026 it is Fable 5.2, at $8 and $40 per million tokens instead of $10 and $50. The $200 Max 20x plan is now called Ultra."
 category: "ai-automation"
 article_type: "comparison"
 keywords: ["Claude vs ChatGPT", "Claude vs ChatGPT for business", "Claude Pro vs ChatGPT Plus", "is Claude better than ChatGPT", "Claude Fable 5.1"]

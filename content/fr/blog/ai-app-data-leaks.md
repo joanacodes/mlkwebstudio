@@ -8,7 +8,7 @@ date: 2026-10-18T22:48:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Supabase prévoit désormais de retirer ses anciennes clés d’API début 2027."
+    note: "Supabase prévoyait de retirer ses anciennes clés d’API d’ici fin 2026 ; c’est désormais prévu début 2027."
 category: "mobile-apps"
 article_type: "tutorial"
 keywords: ["sécurité Supabase RLS", "Supabase row level security", "règles de sécurité Firebase", "Firebase mode test", "sécurité vibe coding", "Lovable Supabase sécurité"]

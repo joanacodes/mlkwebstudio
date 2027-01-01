@@ -8,7 +8,7 @@ date: 2026-10-18T22:39:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Les frais de Google sur les annonces diffusées en France passent de 2 % à 3 % au 1er janvier 2027."
+    note: "Les frais de Google sur les annonces diffusées en France étaient de 2 % ; ils sont de 3 % depuis le 1er janvier 2027."
 category: "mobile-apps"
 article_type: "guide"
 keywords: ["campagne Google Ads application", "campagnes pour applications Google Ads", "publicité application mobile Google", "CPI cible", "budget Google Ads application", "Universal App Campaigns"]

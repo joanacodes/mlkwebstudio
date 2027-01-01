@@ -8,7 +8,7 @@ date: 2026-10-18T23:39:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Omnibus IV adopted (Regulation (EU) 2026/2835, published on 29 December 2026): under 1,000 employees, a record only for high-risk processing. Digital Omnibus status updated."
+    note: "Omnibus IV was waiting for formal adoption; it was published on 29 December 2026 (Regulation (EU) 2026/2835): under 1,000 employees, a record only for high-risk processing. Digital Omnibus: EU governments agreed their position on 21 October 2026."
 category: "gdpr"
 article_type: "pillar"
 keywords: ["GDPR for small business", "GDPR compliance checklist", "GDPR for non-EU companies", "UK GDPR", "GDPR record of processing activities", "GDPR guide 2026"]

@@ -8,7 +8,7 @@ date: 2026-10-18T22:15:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Loi française de transposition (loi n° 2026-1234 du 23 décembre 2026) et dernière étape du projet de loi britannique avant la sanction royale ajoutées."
+    note: "La France n’avait pas encore voté sa loi NIS2 ; elle l’a promulguée le 23 décembre 2026 (loi n° 2026-1234). Le projet de loi britannique était devant la Chambre des lords ; les deux chambres ont désormais adopté son texte final, et il attend la sanction royale."
 category: "cybersecurity"
 article_type: "guide"
 keywords: ["NIS2 PME", "NIS2 entreprises concernées", "directive NIS2 TPE", "NIS2 fournisseurs et sous-traitants", "transposition NIS2 France", "entités essentielles et importantes NIS2"]

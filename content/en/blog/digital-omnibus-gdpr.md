@@ -8,7 +8,7 @@ date: 2026-10-18T21:39:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Where the proposal stands, updated: EU governments agreed their position on 21 October 2026; the European Parliament has not yet agreed its own."
+    note: "EU governments had not agreed their position on the Digital Omnibus yet; they did on 21 October 2026. The European Parliament has not agreed its own, so nothing changes for now."
 category: "gdpr"
 article_type: "news"
 keywords: ["Digital Omnibus GDPR", "Digital Omnibus cookies", "GDPR changes 2026", "GDPR reform proposal", "Digital Omnibus status", "96-hour breach notification"]

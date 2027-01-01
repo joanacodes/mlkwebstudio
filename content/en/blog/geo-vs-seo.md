@@ -8,7 +8,7 @@ date: 2026-10-17T08:24:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
+    note: "Search Console's report on AI Overviews and AI Mode used to show impressions only; since 1 December 2026 it also shows clicks and click-through rate."
 category: "aio"
 article_type: "opinion"
 keywords: ["GEO vs SEO", "difference between GEO and SEO", "is GEO different from SEO", "GEO for small business", "AEO vs SEO"]

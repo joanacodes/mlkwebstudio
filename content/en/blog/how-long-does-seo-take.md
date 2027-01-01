@@ -8,7 +8,7 @@ date: 2026-10-17T08:00:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Google's 2026 core updates (March, May, November and December) and the clicks now shown in Search Console's AI report added."
+    note: "Google's 2026 core updates were March and May when this was written; there were also two more, in November and December. Search Console's AI report used to show impressions only; since 1 December 2026 it also shows clicks."
 category: "seo"
 article_type: "guide"
 keywords: ["how long does SEO take", "how long does SEO take to work", "SEO timeline", "how long to rank on Google", "how long for a new website to rank"]

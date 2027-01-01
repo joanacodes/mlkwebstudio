@@ -8,7 +8,7 @@ date: 2026-10-17T08:32:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Search Console's report on AI Overviews and AI Mode now shows clicks and click-through rate, not only impressions (since 1 December 2026)."
+    note: "Search Console's report on AI Overviews and AI Mode used to show impressions only; since 1 December 2026 it also shows clicks and click-through rate."
 category: "aio"
 article_type: "tutorial"
 keywords: ["AI visibility", "check AI visibility", "AI visibility tracker", "does ChatGPT mention my business", "brand visibility in AI search", "AI visibility tool"]

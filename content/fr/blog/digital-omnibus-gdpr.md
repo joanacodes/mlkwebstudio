@@ -8,7 +8,7 @@ date: 2026-10-18T21:39:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Où en est le texte, mis à jour : les États membres ont arrêté leur position le 21 octobre 2026 ; le Parlement européen pas encore."
+    note: "Les États membres n’avaient pas encore arrêté leur position sur le Digital Omnibus ; c’est fait depuis le 21 octobre 2026. Le Parlement européen n’a pas encore arrêté la sienne : rien ne change pour l’instant."
 category: "gdpr"
 article_type: "news"
 keywords: ["Digital Omnibus RGPD", "omnibus numérique RGPD", "réforme RGPD 2026", "Digital Omnibus cookies", "notification violation 96 heures", "Digital Omnibus calendrier"]

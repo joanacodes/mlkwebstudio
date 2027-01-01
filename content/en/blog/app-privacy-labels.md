@@ -8,7 +8,7 @@ date: 2026-10-18T22:54:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Digital Omnibus status updated: EU governments agreed their position on 21 October 2026."
+    note: "Digital Omnibus: EU governments had not agreed their position yet; they did on 21 October 2026. It is still not law."
 category: "mobile-apps"
 article_type: "tutorial"
 keywords: ["App Store privacy labels", "Google Play Data safety section", "App Store Connect App Privacy", "app GDPR consent", "App Tracking Transparency", "privacy manifest"]

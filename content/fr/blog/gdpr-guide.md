@@ -8,7 +8,7 @@ date: 2026-10-18T23:39:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Omnibus IV adopté (règlement (UE) 2026/2835, publié le 29 décembre 2026) : sous 1 000 salariés, un registre seulement pour les traitements à risque élevé. État du Digital Omnibus mis à jour."
+    note: "Omnibus IV attendait son adoption formelle ; il a été publié le 29 décembre 2026 (règlement (UE) 2026/2835) : sous 1 000 salariés, un registre seulement pour les traitements à risque élevé. Digital Omnibus : les États membres ont arrêté leur position le 21 octobre 2026."
 category: "gdpr"
 article_type: "pillar"
 keywords: ["RGPD TPE PME", "mise en conformité RGPD", "RGPD petite entreprise", "registre des activités de traitement", "RGPD entreprise hors UE", "obligations RGPD"]

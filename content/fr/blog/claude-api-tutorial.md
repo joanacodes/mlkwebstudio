@@ -8,7 +8,7 @@ date: 2026-10-17T09:03:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Modèles et prix mis à jour avec Claude Opus 5.6, Sonnet 5.6 et Fable 5.2 (prix d’Anthropic au 1er janvier 2027) ; les exemples de code utilisent claude-opus-5-6 ; crédits API des formules Max, Ultra et Team ajoutés."
+    note: "Les modèles actuels étaient Fable 5.1, Opus 5.5 et Sonnet 5.5 ; ce sont désormais Fable 5.2, Opus 5.6 et Sonnet 5.6, et Fable coûte 8 $ et 40 $ par million de tokens au lieu de 10 $ et 50 $. Les crédits API n’étaient inclus qu’avec les forfaits Max ; ils le sont maintenant avec Max, Ultra et Team."
 category: "ai-automation"
 article_type: "tutorial"
 keywords: ["API Claude", "clé API Claude", "API Anthropic", "tutoriel API Claude", "prix API Claude", "Claude Console"]

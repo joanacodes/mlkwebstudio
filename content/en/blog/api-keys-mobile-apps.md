@@ -8,7 +8,7 @@ date: 2026-10-18T22:51:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Firebase AI Logic: App Check enforced in all projects since 2 November 2026; delays end on 21 January 2027."
+    note: "Firebase was about to require App Check for Firebase AI Logic; it has since 2 November 2026, and delays end on 21 January 2027."
 category: "mobile-apps"
 article_type: "guide"
 keywords: ["API key security mobile app", "API key in mobile app", "hide API key in app", "OpenAI API key mobile app", "backend proxy API key", "Firebase App Check"]

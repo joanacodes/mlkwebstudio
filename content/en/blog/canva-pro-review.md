@@ -8,7 +8,7 @@ date: 2026-10-17T09:12:00+02:00
 lastmod: 2027-01-01T06:20:00+01:00
 updates:
   - date: "2027-01-01"
-    note: "Canva Pro's US price updated: US$144 a year or US$18 a month (January 2027)."
+    note: "Canva Pro's US price was US$120 a year or US$15 a month; it is now US$144 or US$18 (January 2027)."
 category: "tools"
 article_type: "guide"
 keywords: ["is Canva Pro worth it", "Canva Pro vs free", "Canva Pro price UK", "Canva free plan limits", "Canva Pro features"]
